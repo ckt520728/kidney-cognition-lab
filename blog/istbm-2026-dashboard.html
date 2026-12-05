@@ -1,0 +1,2099 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="ISTBM 2026 生物電子醫學研討會（2026-12-12，成大）會前研究儀表板：議程、講者、依已發表文獻整理的會前預讀與參考文獻。個人學習筆記，非官方內容。">
+<title>ISTBM 2026 會前研究儀表板 | 朱國大 醫師</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;700&family=Inter:wght@300;400;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<style>
+:root {
+  --bg-primary:#0a0f1e;
+  --bg-secondary:#0d1533;
+  --bg-card:#111d3c;
+  --bg-card2:#162248;
+  --teal:#4dd9cf;
+  --teal-dim:#2a9d8f;
+  --teal-light:#7ee8e2;
+  --purple:#8b5cf6;
+  --purple-light:#a78bfa;
+  --gold:#f4a261;
+  --text:#e8f4f8;
+  --text-sec:#8ba8c4;
+  --text-dim:#4a6580;
+  --border:rgba(77,217,207,0.15);
+  --shadow:0 8px 32px rgba(0,0,0,0.45);
+  --radius:12px;
+  --radius-sm:6px;
+  --tr:0.3s cubic-bezier(0.4,0,0.2,1);
+  --g1:#22c55e; --g4:#ef4444;
+}
+*,*::before,*::after { box-sizing:border-box; margin:0; padding:0; }
+[hidden] { display:none !important; }
+html { scroll-behavior:smooth; scroll-padding-top:76px; }
+body { font-family:'Noto Sans TC','Inter',sans-serif; background:var(--bg-primary); color:var(--text); line-height:1.8; overflow-x:hidden; }
+a { color:var(--teal); text-decoration:none; }
+a:hover { color:var(--teal-light); }
+button { cursor:pointer; border:none; background:none; font:inherit; color:inherit; }
+:focus-visible { outline:2px solid var(--teal-light); outline-offset:3px; border-radius:4px; }
+.skip { position:absolute; left:-999px; top:8px; background:var(--teal); color:var(--bg-primary); padding:8px 14px; border-radius:6px; z-index:2000; }
+.skip:focus { left:8px; }
+::-webkit-scrollbar { width:6px; height:6px; }
+::-webkit-scrollbar-track { background:var(--bg-primary); }
+::-webkit-scrollbar-thumb { background:var(--teal-dim); border-radius:3px; }
+
+.top-bar { position:sticky; top:0; z-index:100; background:rgba(10,15,30,0.92); backdrop-filter:blur(10px); border-bottom:1px solid var(--border); padding:12px 0; }
+.top-bar-inner { max-width:1140px; margin:0 auto; padding:0 24px; display:flex; justify-content:space-between; align-items:center; gap:16px; }
+.back-link { color:var(--text-sec); font-size:0.9rem; display:inline-flex; gap:8px; align-items:center; white-space:nowrap; }
+.nav-links { display:flex; gap:4px; overflow-x:auto; list-style:none; scrollbar-width:thin; min-width:0; }
+.top-bar-inner > * { min-width:0; }
+.top-bar nav { min-width:0; max-width:100%; overflow-x:auto; }
+p, li, a, .subtitle, .meta-item, .tl-card, .sc-body { overflow-wrap:anywhere; }
+img, svg { max-width:100%; }
+.nav-links a { padding:6px 12px; border-radius:var(--radius-sm); font-size:0.85rem; color:var(--text-sec); white-space:nowrap; display:block; }
+.nav-links a:hover { color:var(--teal); background:rgba(77,217,207,0.08); }
+
+.container { max-width:1140px; margin:0 auto; padding:0 24px; }
+section.block { padding:64px 0 8px; }
+h1 { font-size:clamp(1.7rem,3.6vw,2.5rem); line-height:1.35; margin-bottom:14px; background:linear-gradient(135deg,var(--text),var(--teal-light)); -webkit-background-clip:text; background-clip:text; color:transparent; }
+h2.sec { font-size:clamp(1.4rem,2.6vw,1.8rem); margin-bottom:8px; padding-bottom:8px; border-bottom:2px solid var(--teal); display:inline-block; }
+h2.sec span { color:var(--teal); }
+.sec-sub { color:var(--text-sec); margin:10px 0 26px; max-width:760px; font-size:0.95rem; }
+p { color:var(--text-sec); }
+.mono { font-family:'JetBrains Mono',monospace; }
+
+/* header */
+.hero { padding:56px 0 20px; border-bottom:1px solid var(--border); background:radial-gradient(ellipse 60% 60% at 20% 20%, rgba(77,217,207,0.07), transparent 70%), radial-gradient(ellipse 40% 50% at 85% 60%, rgba(139,92,246,0.07), transparent 70%); }
+.eyebrow { color:var(--teal); font-size:0.85rem; margin-bottom:12px; }
+.subtitle { color:var(--text-sec); font-size:1.02rem; max-width:860px; }
+.meta-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:12px; margin:24px 0; }
+.meta-item { background:var(--bg-card); border:1px solid var(--border); border-radius:var(--radius); padding:14px 18px; font-size:0.9rem; color:var(--text-sec); }
+.meta-item strong { display:block; color:var(--teal); font-size:0.75rem; font-weight:500; margin-bottom:2px; letter-spacing:.04em; }
+.byline { display:flex; gap:14px; align-items:center; margin:18px 0; }
+.avatar { width:48px; height:48px; border-radius:50%; background:linear-gradient(135deg,#2a9d8f,var(--purple)); display:flex; align-items:center; justify-content:center; font-weight:700; flex:none; color:#fff; }
+.byline div { font-size:0.88rem; color:var(--text-sec); line-height:1.6; }
+.byline strong { color:var(--text); }
+.notice { margin:20px 0 6px; padding:16px 20px; background:var(--bg-card); border-left:4px solid var(--gold); border-radius:8px; color:var(--text); font-size:0.95rem; }
+.notice i { color:var(--gold); margin-right:6px; }
+
+/* controls */
+.tag { display:inline-block; font-size:0.74rem; padding:3px 12px; border-radius:20px; background:rgba(77,217,207,0.08); color:var(--teal); border:1px solid rgba(77,217,207,0.22); margin:2px 4px 2px 0; }
+.tag.pre { background:rgba(244,162,97,0.12); color:var(--gold); border-color:rgba(244,162,97,0.35); }
+.tag.neg { background:rgba(239,68,68,0.1); color:#fca5a5; border-color:rgba(239,68,68,0.35); }
+.chip { display:inline-flex; align-items:center; gap:8px; padding:7px 16px; border-radius:22px; border:1px solid var(--border); background:var(--bg-card); color:var(--text-sec); font-size:0.88rem; transition:var(--tr); }
+.chip:hover { border-color:var(--teal); color:var(--text); }
+.chip[aria-pressed="true"] { background:rgba(77,217,207,0.14); border-color:var(--teal); color:var(--teal-light); }
+.chip .dot { width:10px; height:10px; border-radius:50%; flex:none; }
+.chip-row { display:flex; flex-wrap:wrap; gap:8px; margin-bottom:16px; }
+
+/* agenda */
+.timeline { list-style:none; position:relative; border-left:2px solid var(--border); margin-left:8px; }
+.tl-item { position:relative; padding:0 0 14px 24px; }
+.tl-item::before { content:''; position:absolute; left:-7px; top:16px; width:12px; height:12px; border-radius:50%; background:var(--bg-primary); border:2px solid var(--teal); }
+.tl-item.break::before, .tl-item.admin::before { border-color:var(--text-dim); }
+.tl-item.poster::before { border-color:var(--gold); }
+.tl-card { display:grid; grid-template-columns:118px 1fr; gap:6px 18px; background:var(--bg-card); border:1px solid var(--border); border-radius:var(--radius); padding:12px 18px; color:var(--text); width:100%; text-align:left; }
+a.tl-card:hover { border-color:var(--teal); background:var(--bg-card2); }
+.tl-item.break .tl-card, .tl-item.admin .tl-card { background:transparent; border-style:dashed; padding:8px 18px; }
+.tl-time { font-family:'JetBrains Mono',monospace; font-size:0.82rem; color:var(--teal); padding-top:3px; }
+.tl-sess { font-size:0.74rem; color:var(--text-dim); letter-spacing:.03em; }
+.tl-title { font-weight:500; line-height:1.5; }
+.tl-who { font-size:0.84rem; color:var(--text-sec); margin-top:2px; }
+.tl-item.break .tl-title, .tl-item.admin .tl-title { color:var(--text-sec); font-weight:400; font-size:0.9rem; }
+
+/* themes */
+.map-wrap { background:var(--bg-card); border:1px solid var(--border); border-radius:16px; padding:10px; margin-bottom:16px; }
+.map-wrap svg { width:100%; height:auto; display:block; }
+.node { cursor:pointer; }
+.node:focus-visible { outline:none; }
+.node:focus-visible .node-ring { stroke:#fff; stroke-width:3; }
+.node-ring { transition:var(--tr); }
+.node:hover .node-ring { stroke-width:3; }
+.node text { fill:var(--text); font-family:'Noto Sans TC','Inter',sans-serif; pointer-events:none; }
+.node .en { fill:var(--text-sec); font-size:10.5px; }
+.node .zh { font-size:14px; font-weight:500; }
+.node .cnt { font-size:11px; fill:var(--text-sec); }
+
+/* controls bar */
+.search-row { display:flex; gap:12px; flex-wrap:wrap; align-items:center; margin-bottom:14px; }
+.search { flex:1 1 280px; position:relative; }
+.search input { width:100%; background:var(--bg-card); border:1px solid var(--border); border-radius:10px; padding:11px 16px 11px 40px; color:var(--text); font:inherit; }
+.search input:focus { outline:2px solid var(--teal); border-color:transparent; }
+.search i { position:absolute; left:14px; top:50%; transform:translateY(-50%); color:var(--text-dim); }
+.btn { display:inline-flex; align-items:center; gap:8px; padding:9px 18px; border-radius:var(--radius-sm); border:1px solid var(--teal); color:var(--teal); font-size:0.88rem; font-weight:500; transition:var(--tr); }
+.btn:hover { background:rgba(77,217,207,0.1); }
+.count { color:var(--text-sec); font-size:0.85rem; }
+
+/* speaker cards */
+.cards { display:grid; gap:20px; }
+.scard { background:var(--bg-card); border:1px solid var(--border); border-radius:var(--radius); box-shadow:var(--shadow); overflow:hidden; scroll-margin-top:84px; }
+.scard.flash { animation:flash 1.4s ease; }
+@keyframes flash { 0%,100% { border-color:var(--border); } 30% { border-color:var(--teal); box-shadow:0 0 0 3px rgba(77,217,207,0.25); } }
+.sc-head { display:flex; gap:18px; padding:22px 24px; align-items:flex-start; }
+.sc-av { width:60px; height:60px; border-radius:50%; background:linear-gradient(135deg,#2a9d8f,var(--purple)); display:flex; align-items:center; justify-content:center; font-weight:700; font-size:1.15rem; flex:none; color:#fff; font-family:'Inter',sans-serif; }
+.sc-id { flex:1; min-width:0; }
+.sc-name { font-size:1.28rem; line-height:1.4; color:var(--text); }
+.sc-name .zh { color:var(--teal-light); font-size:1.05rem; margin-left:6px; font-weight:400; }
+.sc-aff { color:var(--text-sec); font-size:0.9rem; }
+.sc-talk { margin-top:10px; color:var(--text); font-weight:500; }
+.sc-sess { font-size:0.82rem; color:var(--text-sec); margin-top:2px; }
+.sc-sess .mono { color:var(--teal); }
+.sc-links { margin-top:10px; font-size:0.85rem; display:flex; flex-wrap:wrap; gap:6px 16px; color:var(--text-sec); }
+.sc-links a i { margin-right:5px; font-size:0.8em; }
+.todo { color:var(--text-dim); }
+.toggle { width:100%; padding:11px 24px; border-top:1px solid var(--border); background:rgba(77,217,207,0.04); color:var(--teal); font-size:0.88rem; display:flex; justify-content:space-between; align-items:center; }
+.toggle:hover { background:rgba(77,217,207,0.09); }
+.toggle i { transition:transform var(--tr); }
+.toggle[aria-expanded="true"] i { transform:rotate(180deg); }
+.sc-body { padding:6px 24px 26px; border-top:1px solid var(--border); }
+.sc-body h3 { font-size:1.05rem; color:var(--teal-light); margin:24px 0 10px; }
+.label { display:inline-block; font-size:0.78rem; padding:4px 12px; border-radius:6px; background:rgba(244,162,97,0.12); color:var(--gold); border:1px solid rgba(244,162,97,0.35); margin-bottom:10px; }
+.summary { color:var(--text-sec); line-height:1.95; }
+.cite { font-family:'JetBrains Mono',monospace; font-size:0.72em; vertical-align:super; color:var(--teal); margin:0 1px; }
+.callout { margin:18px 0; padding:14px 18px; background:var(--bg-card2); border-left:4px solid var(--g4); border-radius:8px; color:var(--text-sec); font-size:0.92rem; }
+.callout.ok { border-left-color:var(--teal); }
+.callout.gold { border-left-color:var(--gold); }
+.callout strong { color:var(--text); }
+ul.plain { padding-left:22px; color:var(--text-sec); }
+ul.plain li { margin-bottom:10px; }
+ul.plain li::marker { color:var(--teal); }
+ol.plain { padding-left:24px; color:var(--text-sec); }
+ol.plain li { margin-bottom:10px; }
+ol.plain li::marker { color:var(--teal); }
+.paper { font-size:0.9rem; }
+.paper .note { display:block; color:var(--text-dim); font-size:0.84rem; margin-top:2px; }
+.paper em { color:var(--text); font-style:normal; }
+.gloss span { display:inline-block; margin:3px 6px 3px 0; padding:4px 12px; border-radius:6px; background:var(--bg-card2); border:1px solid var(--border); font-size:0.82rem; color:var(--text-sec); }
+.gloss b { color:var(--teal-light); font-weight:500; }
+
+/* grid blocks */
+.grid2 { display:grid; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); gap:20px; }
+.card { background:var(--bg-card); border:1px solid var(--border); border-radius:var(--radius); padding:22px 24px; box-shadow:var(--shadow); }
+.card h3 { font-size:1.08rem; color:var(--text); margin-bottom:2px; }
+.card .aff { color:var(--text-sec); font-size:0.88rem; margin-bottom:10px; }
+.card p, .card li { font-size:0.9rem; }
+.mod-list { list-style:none; display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:12px; }
+.mod-list li { background:var(--bg-card); border:1px solid var(--border); border-radius:var(--radius); padding:12px 18px; font-size:0.9rem; color:var(--text-sec); }
+.mod-list strong { color:var(--text); display:block; font-weight:500; }
+
+/* kidney brain */
+.kb { border:1px solid rgba(139,92,246,0.35); border-radius:16px; background:linear-gradient(135deg,rgba(77,217,207,0.05),rgba(139,92,246,0.07)); padding:26px 26px 20px; }
+.kb .own { display:inline-block; font-size:0.78rem; padding:3px 12px; border-radius:6px; background:rgba(139,92,246,0.18); color:var(--purple-light); border:1px solid rgba(139,92,246,0.4); margin-bottom:12px; }
+.kb-cols { display:grid; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); gap:18px; margin-top:16px; }
+.kb-col { background:var(--bg-card); border-radius:var(--radius); padding:18px 20px; border-top:3px solid var(--teal); }
+.kb-col.hyp { border-top-color:var(--gold); }
+.kb-col h3 { font-size:1rem; margin-bottom:10px; color:var(--text); }
+.kb-col li { font-size:0.88rem; margin-bottom:10px; }
+.ev { font-family:'JetBrains Mono',monospace; font-size:0.7rem; color:var(--teal); border:1px solid rgba(77,217,207,0.3); border-radius:4px; padding:1px 6px; margin-right:6px; white-space:nowrap; }
+.hyp .ev { color:var(--gold); border-color:rgba(244,162,97,0.4); }
+
+/* post meeting */
+.post { border:1px dashed var(--text-dim); border-radius:var(--radius); padding:22px 26px; background:rgba(17,29,60,0.5); }
+
+/* refs */
+.refs h3 { font-size:1rem; color:var(--teal-light); margin:26px 0 10px; }
+.refs ol { list-style:none; padding:0; }
+.refs li { position:relative; padding:0 0 12px 54px; font-size:0.86rem; color:var(--text-sec); scroll-margin-top:84px; }
+.refs li .rid { position:absolute; left:0; top:0; font-family:'JetBrains Mono',monospace; font-size:0.72rem; color:var(--teal); background:rgba(77,217,207,0.1); border-radius:12px; padding:1px 8px; }
+.refs li:target { background:rgba(77,217,207,0.08); border-radius:6px; }
+.refs li em { color:var(--text); font-style:italic; }
+
+footer.site { margin-top:70px; padding:30px 0 60px; border-top:1px solid var(--border); color:var(--text-dim); font-size:0.86rem; text-align:center; }
+footer.site p { color:var(--text-dim); max-width:820px; margin:0 auto 10px; }
+footer.site strong { color:var(--text-sec); }
+
+@media (max-width:640px) {
+  .container, .top-bar-inner { padding:0 16px; }
+  .tl-card { grid-template-columns:1fr; gap:2px; }
+  .sc-head { padding:18px 16px; gap:12px; }
+  .sc-av { width:48px; height:48px; font-size:1rem; }
+  .sc-body { padding:4px 16px 22px; }
+  .toggle { padding:11px 16px; }
+  .top-bar-inner { flex-direction:column; align-items:flex-start; gap:6px; }
+  .nav-links { max-width:100%; }
+  .kb { padding:18px 16px; }
+  .node .zh { font-size:16px; }
+  .node .en { font-size:13px; }
+  .node .cnt { font-size:13px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior:auto; }
+  *,*::before,*::after { animation:none !important; transition:none !important; }
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">跳至主要內容</a>
+
+<div class="top-bar">
+  <div class="top-bar-inner">
+    <a href="../index.html" class="back-link"><i class="fas fa-arrow-left" aria-hidden="true"></i> 返回首頁</a>
+    <nav aria-label="頁內導覽">
+      <ul class="nav-links">
+        <li><a href="#agenda">議程</a></li>
+        <li><a href="#themes">五大主題</a></li>
+        <li><a href="#speakers">講者</a></li>
+        <li><a href="#related">相關研究者</a></li>
+        <li><a href="#kidney-brain">腎–腦軸</a></li>
+        <li><a href="#post">會後更新</a></li>
+        <li><a href="#references">參考文獻</a></li>
+      </ul>
+    </nav>
+  </div>
+</div>
+
+<header class="hero">
+  <div class="container">
+    <div class="eyebrow mono" id="eyebrow"></div>
+    <h1 id="h-title"></h1>
+    <p class="subtitle" id="h-sub"></p>
+    <div class="meta-grid" id="h-meta"></div>
+    <div class="byline"><div class="avatar" aria-hidden="true">朱</div><div id="h-by"></div></div>
+    <div class="notice" role="note" id="h-notice"></div>
+  </div>
+</header>
+
+<main id="main" class="container">
+
+  <section class="block" id="agenda" aria-labelledby="agenda-h">
+    <h2 class="sec" id="agenda-h">議程<span> Agenda</span></h2>
+    <p class="sec-sub">點選任一場演講，跳至該講者卡片。時間與場次依官方議程整理，最新資訊以 <a href="https://istbm.tw/" target="_blank" rel="noopener">istbm.tw</a> 為準。</p>
+    <ol class="timeline" id="timeline"></ol>
+  </section>
+
+  <section class="block" id="themes" aria-labelledby="themes-h">
+    <h2 class="sec" id="themes-h">五大主題地圖<span> Theme map</span></h2>
+    <p class="sec-sub">點選主題節點（或下方標籤）即可篩選下方的講者卡片；再點一次取消篩選。</p>
+    <div class="map-wrap"><svg id="theme-svg" viewBox="0 0 760 440" role="group" aria-label="五大主題地圖，可點選篩選講者"></svg></div>
+    <div class="chip-row" id="theme-chips" role="group" aria-label="主題篩選"></div>
+  </section>
+
+  <section class="block" id="speakers" aria-labelledby="speakers-h">
+    <h2 class="sec" id="speakers-h">講者卡片<span> Speakers</span></h2>
+    <p class="sec-sub">依議程順序排列。每位講者的「會前預讀」皆依已發表文獻整理，不是講者本人的內容，也不含任何未發表資料。</p>
+    <div class="search-row">
+      <div class="search"><i class="fas fa-search" aria-hidden="true"></i><input id="q" type="search" placeholder="搜尋關鍵字（姓名、題目、疾病、術語…）" aria-label="搜尋講者卡片"></div>
+      <button class="btn" id="expand-all" type="button" aria-pressed="false"><i class="fas fa-expand-alt" aria-hidden="true"></i> <span>全部展開</span></button>
+      <button class="btn" id="reset" type="button"><i class="fas fa-rotate-left" aria-hidden="true"></i> 清除篩選</button>
+    </div>
+    <p class="count" id="count" role="status" aria-live="polite"></p>
+    <div class="cards" id="cards"></div>
+    <p id="empty" class="sec-sub" hidden>沒有符合的講者，請調整關鍵字或主題篩選。</p>
+  </section>
+
+  <section class="block" id="related" aria-labelledby="related-h">
+    <h2 class="sec" id="related-h">相關研究者<span> Related researchers</span></h2>
+    <p class="sec-sub">與 Keynote I（Vörös 實驗室）相關的研究者，僅列單位與論文連結，依已核對的出版物署名整理。</p>
+    <div class="grid2" id="related-grid"></div>
+  </section>
+
+  <section class="block" id="moderators" aria-labelledby="mods-h">
+    <h2 class="sec" id="mods-h">主持人<span> Moderators</span></h2>
+    <p class="sec-sub">僅列姓名與單位。</p>
+    <ul class="mod-list" id="mod-list"></ul>
+  </section>
+
+  <section class="block" id="kidney-brain" aria-labelledby="kb-h">
+    <h2 class="sec" id="kb-h">我們的視角：腎–腦軸<span> Kidney–brain axis</span></h2>
+    <div class="kb" id="kb"></div>
+  </section>
+
+  <section class="block" id="post" aria-labelledby="post-h">
+    <h2 class="sec" id="post-h">會後更新<span> After the Meeting</span></h2>
+    <div class="post" id="post-box"></div>
+  </section>
+
+  <section class="block refs" id="references" aria-labelledby="refs-h">
+    <h2 class="sec" id="refs-h">參考文獻<span> References</span></h2>
+    <p class="sec-sub">僅收錄已通過第二位查核者以 PubMed／DOI 核對的文獻（Verified Citation）。預印本另行標示。</p>
+    <div id="ref-list"></div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="container">
+    <p id="f-unofficial"></p>
+    <p><strong>非診斷工具／非醫療建議。</strong>本頁內容為依已發表文獻整理的科普與學習筆記，不能取代專業醫療判斷；任何治療決策請諮詢您的醫師。</p>
+    <p id="f-asof"></p>
+    <p><a href="../index.html">← 返回首頁</a></p>
+  </div>
+</footer>
+
+<script>
+/* =====================================================================
+   DATA — 會後可直接更新此物件（議程、講者、文獻、會後更新）
+   Public layer only. 資料整理日期見 meta.asOf。
+   ===================================================================== */
+const DATA = {
+  meta: {
+    title: "ISTBM 2026 生物電子醫學研討會 · 會前研究儀表板",
+    date: "2026-12-12",
+    venue: "成大旺宏館 1F 國際會議廳（NCKU 旺宏館 1F International Conference Hall），台南",
+    theme: "Integrating Medicine and Electronic Engineering for Smart Health",
+    byline: "朱國大 醫師 · 腎臟科暨認知神經科學研究",
+    official: "https://istbm.tw/",
+    notice: "本頁為個人會前學習筆記，非 ISTBM／CTBM 官方內容；議程與最新資訊以官網 https://istbm.tw/ 為準",
+    asOf: "2026-12-05"
+  },
+
+  themes: [
+    { id: "chips",    zh: "神經晶片與疾病模型",     en: "Neural chips & disease models",            color: "#4dd9cf" },
+    { id: "pain",     zh: "痠與疼痛",               en: "Soreness & pain",                         color: "#f4a261" },
+    { id: "vascular", zh: "神經血管",               en: "Neurovascular",                           color: "#ef4444" },
+    { id: "regen",    zh: "神經再生與非侵入式平台", en: "Neuroregeneration & noninvasive platforms", color: "#a78bfa" },
+    { id: "aging",    zh: "健康老化與邊緣 AI",      en: "Healthy aging & edge AI",                 color: "#22c55e" }
+  ],
+
+  /* type: talk | admin | break | poster ; sp = speaker id (card) */
+  agenda: [
+    { time: "09:00–09:20", type: "admin",  session: "Registration", title: "Registration & Coffee" },
+    { time: "09:20–09:35", type: "talk",   session: "Opening Remarks", title: "CTBM Vision: Bioelectronic Medicine for Aging and Chronic Disease Translation", sp: "shen" },
+    { time: "09:35–10:20", type: "talk",   session: "Keynote I", title: "Neuron Microcircuits on A Chip for Disease Models And Biocomputing", sp: "voros", mod: "President Meng-Ru Shen, NCKU" },
+    { time: "10:20–10:50", type: "talk",   session: "Session I – Neurosensory Mechanisms of Soreness and Pain", title: "Sng medicine, a paradigm shift from pain medicine", sp: "chen", mod: "President Meng-Ru Shen, NCKU" },
+    { time: "10:50–11:20", type: "break",  session: "Break", title: "Group Photo & Coffee Break" },
+    { time: "11:20–11:50", type: "talk",   session: "Session II – Bioelectronic Modulation for Chronic Pain", title: "Revisiting Effect of Ultrahigh Frequency Electrical Stimulation (UHF-Stim) on Chronic Pain", sp: "wen", mod: "Prof. Jung-Shun Lee, NCKU" },
+    { time: "11:50–13:15", type: "poster", session: "Poster Session & Lunch", title: "Young Investigator Poster Session & Lunch" },
+    { time: "13:15–14:00", type: "talk",   session: "Keynote II", title: "From Blood Flow to Brain Intelligence: The Next Frontier in Neurovascular Medicine", sp: "liebeskind", mod: "Prof. Wentai Liu, UCLA, USA" },
+    { time: "14:00–14:30", type: "talk",   session: "Session III – Neuroregeneration", title: "Nerve Stimulation Using Biodegradable Electronic Platforms", sp: "koo", mod: "Prof. Yuan-Yu Hsueh, NCKU" },
+    { time: "14:30–14:50", type: "break",  session: "Break", title: "Coffee Break" },
+    { time: "14:50–15:20", type: "talk",   session: "Session IV – Noninvasive Bioelectronic Platforms", title: "Non-Invasive Acoustic Control Over CRISPR-Cas Machinery", sp: "liu", mod: "Prof. Ching-Hsiang Fan, NCKU" },
+    { time: "15:20–15:50", type: "talk",   session: "Session V – Healthy Aging & Preventive Health", title: "Integrating Neuromodulation Chip with Edge-AI Computation for Brain Health", sp: "hchen", mod: "Prof. Shuenn-Yuh Lee, NCKU" },
+    { time: "15:50–16:00", type: "talk",   session: "Closing Remarks", title: "Strategic Next Steps & Collaboration Follow-up", sp: "shen" }
+  ],
+
+  speakers: [
+    {
+      id: "shen", initials: "MS", name: "Meng-Ru Shen", zh: "沈孟儒", themes: ["aging"],
+      aff: "President and Chair Professor, College of Medicine, National Cheng Kung University（成大校長；ISTBM 2026 大會主席）",
+      talk: "CTBM Vision: Bioelectronic Medicine for Aging and Chronic Disease Translation",
+      talk2: "Closing: Strategic Next Steps & Collaboration Follow-up",
+      session: "Opening Remarks 09:20–09:35；Closing Remarks 15:50–16:00",
+      moderator: "—（致詞）；另擔任 Keynote I 與 Session I 的主持人",
+      note: "開場與閉幕為致詞而非研究演講，故本卡片為輕量版；其研究以癌症與藥物開發為主，本人未見生物電子裝置相關發表。",
+      links: [
+        { t: "ISTBM 大會主席頁", u: "https://istbm.tw/index.php?inter=conference_chair&cId=1" },
+        { t: "NCKU Pure 個人頁", u: "https://researchoutput.ncku.edu.tw/en/persons/meng-ru-shen/" }
+      ],
+      summary: "成功大學前瞻生物電子醫學研究中心（CTBM）是結合醫學、電機工程、資訊科學與材料科學的校級研究中心，研究方向包括神經訊號分析、生理電訊號感測、微奈米電子裝置、人工智慧輔助診斷與智慧穿戴 [S1]。依學校公告，該中心於2026年1月起正式列為校級中心 [S7]。沈孟儒校長在公開場合曾指出，人口高齡化與醫療成本上升等問題，需要超越單一醫學或工程領域的跨域解方，並以CTBM作為代表 [S5]。研討會背景文件也強調，臨床需求應引導技術發展，並把生物模型與工程工具連結到臨床應用 [S9]。校長本人的研究以癌症與藥物開發為主，包括紫杉醇引起之周邊神經病變的神經保護藥物 [S11][S12][S13]。可預期開場將說明中心願景、國際合作（日本、法國 [S4][S5]，另有與捷克馬薩里克大學合作之報導 [S6]），閉幕則討論後續合作 [S8]。以上為推論，實際內容以現場為準。",
+      papers: ["S11", "S12", "S13", "S14"],
+      paperNotes: { S14: "沈孟儒為 7 位作者中的第 4 位（紫杉醇相關認知功能受損，小鼠研究）" },
+      questions: [
+        "CTBM 將如何在其研究方向中優先處理高齡與慢性疾病的適應症（例如合併認知退化的慢性腎臟病）？與成大醫院之間的臨床轉譯路徑是否已有明確規劃？",
+        "在東京、格勒諾勃與布爾諾（Brno）的合作中，哪一項在 2026 年之後已有具體的聯合生物電子專案或共聘計畫？"
+      ],
+      glossary: [["Bioelectronic medicine","生物電子醫學"],["Neuromodulation","神經調控"],["Translational research","轉譯研究"],["Chemotherapy-induced peripheral neuropathy","化療引起之周邊神經病變"],["Neuroprotective agent","神經保護藥物"]]
+    },
+    {
+      id: "voros", initials: "JV", name: "János Vörös", zh: "", themes: ["chips"],
+      aff: "Professor of Bioelectronics, head of the Laboratory of Biosensors and Bioelectronics (LBB), Institute for Biomedical Engineering, ETH Zurich / University of Zurich",
+      talk: "Neuron Microcircuits on A Chip for Disease Models And Biocomputing",
+      session: "Keynote I · 09:35–10:20",
+      moderator: "President Meng-Ru Shen, NCKU",
+      links: [
+        { t: "LBB 實驗室", u: "https://lbb.ethz.ch/" },
+        { t: "ORCID 0000-0001-6054-6230", u: "https://orcid.org/0000-0001-6054-6230" }
+      ],
+      summary: "依已發表文獻推測，Vörös 實驗室的核心做法是「由下而上」建構神經迴路：以微製程的 PDMS 微結構引導神經元與軸突的位置，再置於高密度 CMOS 微電極陣列（HD-MEA）上，進行電刺激與記錄 [V1][V3][V5]。團隊以人類 iPSC 神經元與大鼠膠質細胞組成單向迴路，並以氯化鎂作為概念驗證的藥物測試 [V4]。研究也能隔離出數百對單一神經元配對，維持記錄超過百日，再結合 Hodgkin-Huxley 模型推估 AMPA 與 NMDA 受體的變化，屬概念驗證階段 [V8]。在生物運算方面，拓樸受控的網路已能執行 NAND、OR 等基本布林運算，論文並比較頻率編碼與脈衝時序編碼 [V7]；另有預印本（預印本，未經同儕審查；v2 於 2026-10-16 更新）以強化學習在閉環中尋找刺激模式 [V14]。在疾病模型方面，另一篇預印本（預印本，未經同儕審查）指出膠質母細胞瘤會使體外神經網路逐步重組 [V13]。長時間穩定記錄則靠開源培養與記錄系統支撐 [V9][V10]。上述研究多為體外細胞模型，尚非臨床治療；實際演講內容以講者所述為準。",
+      papers: ["V1", "V4", "V7", "V8", "V13"],
+      paperNotes: { V7: "Küchler 與 Vulić 為共同第一作者；Vörös 為最後作者暨通訊作者", V8: "概念驗證階段的體外平台與模型" },
+      questions: [
+        "對臨床醫師而言：晶片上神經微迴路的哪些讀值（例如突觸受體變化 [V8]，或預印本 [V13] 中膠質母細胞瘤造成的網路變化）最接近未來可能成為病人生物標記的指標？",
+        "這些晶片目前主要使用神經元與膠質細胞；若要加入其他細胞類型（例如血管、免疫或腎臟來源的訊號因子），以測試周邊器官對神經迴路的影響，需要做到什麼？",
+        "就生物電子醫學而言：預印本 [V14] 的閉環刺激方法，能否由「在培養皿中尋找刺激模式」轉化為「為神經調控裝置選擇刺激參數」？體外到體內的轉換有哪些限制？"
+      ],
+      glossary: [["HD-MEA","高密度微電極陣列"],["iPSC","誘導性多能幹細胞"],["Network-on-chip","晶片上神經網路"],["Microfluidic channel (PDMS)","微流道"],["Bottom-up neuroscience","由下而上神經科學"],["Biocomputing","生物運算"],["Closed-loop stimulation","閉環刺激"],["Disease model","疾病模型"],["Glioblastoma","膠質母細胞瘤"]]
+    },
+    {
+      id: "chen", initials: "CC", name: "Chih-Cheng Chen", zh: "陳志成", themes: ["pain"],
+      aff: "Institute of Biomedical Sciences (IBMS), Academia Sinica, Taipei",
+      talk: "Sng medicine, a paradigm shift from pain medicine",
+      session: "Session I – Neurosensory Mechanisms of Soreness and Pain · 10:20–10:50",
+      moderator: "President Meng-Ru Shen, NCKU",
+      note: "「Sng」依議程原樣保留，指台語的「痠」（soreness），與疼痛（pain）區分。",
+      links: [],
+      summary: "臨床上「痠」與「痛」常被混為一談，但陳志成團隊主張兩者並不相同。他們借用台語擬聲詞 Sng（痠），提出「痠覺（sngception）」，指體感神經系統感知組織酸化的功能：可與痛覺部分重疊，也可能傳遞抗痛、本體感覺甚至癢覺訊號 [C2][C3]。實驗室長期研究酸感應離子通道（ASIC）：在小鼠纖維肌痛樣模型中，P 物質於 ASIC3 神經元具抗痛作用，ASIC1b 為痠痛慢性化所需 [C5][C7]；心理壓力經 LPC16:0 活化 ASIC3，病人亦見類似氧化壓力訊號 [C4]。近期發現本體感覺神經元也表現 ASIC3：小鼠中僅刪除其 Asic3 即可消除酸誘發的慢性痛覺過敏，而人體肌肉酸化引起酸感而非疼痛 [C1][C9]。此概念亦延伸至針灸得氣 [C10]、帶狀疱疹 [C12] 與語言文化 [C13]；葡萄糖增生療法與治療性超音波的止痛效果，在小鼠中與 ASIC 及 P 物質有關 [C6][C17]。據此推測，「Sng medicine」可能主張把痠視為獨立、可評估的體感；實際內容以講者為準。",
+      papers: ["C2", "C1", "C4", "C5", "C10"],
+      paperNotes: { C1: "小鼠實驗加上少量人體肌肉酸化研究", C10: "假說／觀點性文章（針灸得氣的生物標記）" },
+      questions: [
+        "在人體中，痠（sng）與疼痛在評量量表上能多可靠地區分？痠的分數能否預測誰會發展成慢性肌肉疼痛？",
+        "若本體感覺受器的 ASIC3 驅動了酸誘發的慢性化，電刺激或超音波刺激肌肉傳入神經，預期會改善還是惡化？本體感覺訓練又如何？",
+        "臨床上的痠評估或生物標記需要長什麼樣子，才能指引針灸、增生療法或神經調控的劑量？"
+      ],
+      glossary: [["Sng","痠"],["Sngception","痠覺"],["Nociception","痛覺（傷害感受）"],["ASIC","酸感應離子通道"],["Proprioceptor","本體感覺受器"],["Fibromyalgia","纖維肌痛症"],["Substance P","P 物質"],["De qi","得氣"],["DRG","背根神經節"]]
+    },
+    {
+      id: "wen", initials: "YW", name: "Yeong-Ray Wen", zh: "溫永銳", themes: ["pain"],
+      aff: "National Chung Hsing University（依議程）",
+      affNote: "NCHU 僅見於議程；其已發表論文署名單位另見中國醫藥大學（CMU）／中國醫藥大學附設醫院等，建議向主辦單位確認。",
+      talk: "Revisiting Effect of Ultrahigh Frequency Electrical Stimulation (UHF-Stim) on Chronic Pain",
+      session: "Session II – Bioelectronic Modulation for Chronic Pain · 11:20–11:50",
+      moderator: "Prof. Jung-Shun Lee, NCKU",
+      links: [],
+      safety: "<strong>安全性提醒：</strong>首次人體先導研究（UHF 背根神經節刺激）納入十例，兩位未完成研究，八位出現不良事件（多為局部疼痛，一例為硬脊膜穿刺後頭痛）[W3]。屬單臂、開放標示、短期觀察、無假刺激對照，證據層級有限；其餘證據來自大鼠。",
+      summary: "慢性疼痛的脊髓刺激，長期以傳統低頻刺激為主。10 kHz 高頻脊髓刺激在隨機對照試驗中，背部與腿部疼痛的反應率優於傳統刺激，且不引發異樣感 [F1][F2]。作用機轉方面，大鼠研究顯示 kHz 刺激未見訊號上傳至背柱核，推測以脊髓節段機轉為主 [F3]；小鼠研究則提出涉及 TRPV1、NMDA 受體與膠質細胞的路徑 [F4][F5]。\n\n溫永銳醫師早年在哈佛大學研究脊髓微膠細胞與星狀膠質細胞的 p38、JNK 訊號如何啟動並維持神經痛 [W10][W11][W12]，其後在中國醫藥大學進行脈衝射頻機轉與方案研究 [W4][W5][W6]。近年工作把頻率推到 500 kHz：大鼠脊神經損傷模型中，每秒 2 次、內含 500 kHz 正弦波的脈衝式超高頻脊髓刺激可提高機械痛閾值，並降低皮質誘發電位的 C 成分 [W1][W2]。首次人體先導研究以相近參數刺激背根神經節，納入十例，兩位未完成研究，八位出現不良事件（多為局部疼痛，一例硬脊膜穿刺後頭痛）；疼痛評分於植入後第 2 天由 6.4 降至 2.9，但屬單臂、開放標示、短期觀察 [W3]。\n\n本場演講可能回顧這些證據；實際內容以講者現場報告為準。",
+      papers: ["W1", "W2", "W3", "W5", "W12"],
+      paperNotes: { W1: "大鼠神經損傷模型；推測為本場演講的主要基礎", W3: "首次人體先導研究：單臂、開放標示，10 例中 2 例未完成、8 例出現不良事件", W5: "大鼠脈衝射頻（PRF）方案與植入之行為調查，非機轉論文" },
+      questions: [
+        "W3 中載波為 500 kHz、以 2 Hz 脈衝給予、每次 5 分鐘。您認為哪個參數（載波頻率、脈寬、工作週期、振幅）承載了止痛效果？是否已分別測試？",
+        "大鼠資料顯示 pUHF-SCS 後皮質 C 成分反應降低。在脊髓層級（背角或膠質細胞）是否也看到效果？與 10 kHz SCS 提出的節段性機轉相比如何？",
+        "若進行第一個對照的人體 UHF-DRG 或 UHF-SCS 試驗，考量先導研究為開放標示、僅一天導線，您會選擇怎樣的假刺激設計、終點與追蹤期？"
+      ],
+      glossary: [["Spinal cord stimulation (SCS)","脊髓刺激"],["UHF-Stim","超高頻電刺激"],["DRG stimulation","背根神經節刺激"],["Paresthesia","異樣感（麻刺感）"],["Mechanical allodynia","機械性觸摸痛"],["Pulsed radiofrequency (PRF)","脈衝射頻"],["Microglia / astrocyte","微膠細胞／星狀膠質細胞"],["Sng","痠"]]
+    },
+    {
+      id: "liebeskind", initials: "DL", name: "David S. Liebeskind", zh: "", themes: ["vascular"],
+      aff: "University of Southern California (USC), co-director of the USC Neurovascular Center；先前任職 UCLA（2023–2025 年論文署名）",
+      affNote: "現職職稱各來源不一，請以官方頁面為準。",
+      talk: "From Blood Flow to Brain Intelligence: The Next Frontier in Neurovascular Medicine",
+      session: "Keynote II · 13:15–14:00",
+      moderator: "Prof. Wentai Liu, UCLA, USA",
+      links: [
+        { t: "Keck Medicine of USC 醫師頁", u: "https://www.keckmedicine.org/provider/david-sigmund-liebeskind/" },
+        { t: "ORCID 0000-0002-5109-8736", u: "https://orcid.org/0000-0002-5109-8736" }
+      ],
+      safety: "<strong>陰性結果提醒：</strong>CREST-H（CREST-2 試驗的子研究，Liebeskind 為最後作者）的主要結果為陰性：不同灌流延遲程度之間並無差異的認知效果（交互作用 P=0.40）[L10]。",
+      summary: "Liebeskind 教授長期研究腦血管疾病，核心概念是「側支循環」：主要動脈阻塞時，備用血管能否持續供血，與缺血組織能承受多久有關 [L1][L4]。在血栓取出術的大型試驗資料分析中，側支分級與治療後的臨床結果相關 [L7][L9]。他也討論先進影像與人工智慧的角色 [L8][L13]，並在一篇評論中質疑深度學習究竟是真正的深度，還是「表面的洞察」[L6]；近年亦探討腦靜脈容量與組織保護 [L11]。\n\n2026 年 JAMA 的 CREST-H 子研究（他為最後作者）納入無症狀頸動脈狹窄 70% 以上的患者，以達峰時間延遲分層，比較血管重建對認知的影響；主要結果為陰性，不同灌流延遲程度之間並無差異的認知效果（交互作用 P=0.40）[L10]。他另撰文討論神經血管醫材與藥物的創新路徑 [L14]。「腦智能」的確切定義，需待演講當日確認。",
+      papers: ["L1", "L4", "L7", "L10", "L11"],
+      paperNotes: { L10: "主要結果為陰性（交互作用 P=0.40）；試驗設計歸功於試驗研究者", L7: "DAWN 試驗之次分析" },
+      questions: [
+        "您所稱「腦智能（brain intelligence）」是影像衍生指標、資料科學模型，還是以裝置為基礎的閉環？進入臨床前需要什麼驗證？",
+        "CREST-H 中以達峰時間延遲衡量的血流動力學受損，能否作為慢性腎臟病（小血管損傷與認知退化並存）病人的篩選或監測指標？",
+        "靜脈容量或側支狀態，是否暗示可由神經調控或其他生物電子介入來增加腦血流的生理標的？"
+      ],
+      glossary: [["Collateral circulation","側支循環"],["Hypoperfusion","灌流不足"],["Time-to-peak (TTP) delay","達峰時間延遲"],["Endovascular thrombectomy","血管內血栓取出術"],["Imaging core laboratory","影像核心實驗室"],["Intracranial atherosclerosis","顱內動脈粥樣硬化"],["Cerebral hemodynamics","腦血流動力學"],["Venous capacity","靜脈容量"],["Decision support","決策支援"]]
+    },
+    {
+      id: "koo", initials: "JK", name: "Jahyun Koo", zh: "", themes: ["regen"],
+      aff: "School of Biomedical Engineering, Korea University, Seoul",
+      affNote: "職級各來源不一，請以官方頁面為準。曾與美國西北大學 John Rogers 團隊共同發表。",
+      talk: "Nerve Stimulation Using Biodegradable Electronic Platforms",
+      session: "Session III – Neuroregeneration · 14:00–14:30",
+      moderator: "Prof. Yuan-Yu Hsueh, NCKU",
+      links: [
+        { t: "Korea University Pure 個人頁", u: "https://pure.korea.ac.kr/en/persons/jahyun-koo/" },
+        { t: "ORCID 0000-0003-1503-0731", u: "https://orcid.org/0000-0003-1503-0731" }
+      ],
+      summary: "周邊神經受傷後，即使經手術修復，功能常恢復不完整。已有研究指出，在神經修復處附近給予電刺激可加速功能恢復，但這類刺激多限於手術中進行，難以持續 [K1]。高麗大學的 Jahyun Koo 曾以第一作者身分，與美國西北大學 John Rogers 團隊共同發表一套無線、可程式化、完全可被人體吸收的電子系統，在囓齒類神經損傷模型中進行重複電刺激，並觀察到神經再生與功能恢復改善 [K1]。這類裝置完成任務後會自行溶解，因此不需二次手術取出。\n\n後續研究處理了封裝壽命 [K3]、組織貼附 [K5] 與體液屏障 [K13]，概念也用於其他器官，如可吸收的無導線心律調節器 [K4]；這些是合作團隊成果，Koo 為共同作者。\n\n之後在高麗大學，他的實驗室發展可吸收電子的材料與生物相容性 [K10][K11]，並以 3D 列印製作多通道水凝膠神經導管，在大鼠坐骨神經缺損模型中測試 [K7]；也參與電療綜述 [K8] 與大鼠應力性尿失禁無線刺激研究 [K9]。目前證據多來自動物模型。",
+      papers: ["K1", "K3", "K7", "K8", "K11"],
+      paperNotes: { K1: "第一作者；囓齒類模型", K3: "合作團隊成果，Koo 為 33 位作者中的第 3 位", K7: "最後作者（Koo 實驗室）；大鼠坐骨神經缺損模型", K8: "最後作者來自 NCKU" },
+      questions: [
+        "神經再生需要怎樣的刺激排程（次數、時長）？在比囓齒類更大的動物，裝置壽命如何與之匹配？",
+        "人體轉譯最大的限制是哪一項：封裝壽命、無線供電深度，或降解產物的法規證據？",
+        "如何將結構性導管 [K7] 與可吸收刺激器整合在單一植入物中？最大障礙為何？"
+      ],
+      glossary: [["Bioresorbable electronics","可生物吸收電子元件"],["Transient electronics","暫態（可自溶）電子元件"],["Peripheral nerve injury","周邊神經損傷"],["Nerve guidance conduit","神經導管"],["Electroceutical","電療藥物（電子藥）"],["Wireless power transfer","無線電力傳輸"],["Encapsulation","封裝"],["Biocompatibility","生物相容性"],["Sciatic nerve gap model","坐骨神經缺損模型"]]
+    },
+    {
+      id: "liu", initials: "PL", name: "Pei Liu", zh: "", themes: ["regen"],
+      aff: "Assistant Professor, School of Chemistry, Chemical Engineering and Biotechnology (CCEB), Nanyang Technological University, Singapore（依 NTU 簡介，2025 年 12 月任職）",
+      talk: "Non-Invasive Acoustic Control Over CRISPR-Cas Machinery",
+      session: "Session IV – Noninvasive Bioelectronic Platforms · 14:50–15:20",
+      moderator: "Prof. Ching-Hsiang Fan, NCKU",
+      links: [
+        { t: "NTU DR-NTU 簡介", u: "https://dr.ntu.edu.sg/entities/person/Liu-Pei" },
+        { t: "ORCID 0009-0002-4785-4735", u: "https://orcid.org/0009-0002-4785-4735" }
+      ],
+      summary: "Pei Liu 博士目前任職於新加坡南洋理工大學，依其公開簡介，實驗室關注以熱、超音波與光等非侵入式物理刺激來控制基因與細胞治療。已發表文獻顯示，Pei Liu 博士在史丹佛大學期間提出以超音波「遙控」CRISPR 的策略：將改造後的 dCas12a 及其效應蛋白置於熱休克啟動子之下，聚焦超音波使目標組織局部升溫，即可啟動基因活化或鹼基編輯，並能以單一嚮導 RNA 陣列同時調控多個內源基因，也可在初代 T 細胞中運作 [P1]。小鼠實驗中，高強度聚焦超音波成功在植入細胞內啟動報告基因表現 [P1]。這與經典「聲遺傳學」不同：後者多以低強度超音波活化表達機械敏感通道的神經元 [P9]；另有團隊獨立發展聚焦超音波誘導的 CRISPR 並用於癌症免疫療法 [P8]。對臨床醫師而言，超音波可深入組織並造成局部升溫 [P8]，使基因與細胞療法有機會在指定部位被啟動。加熱的安全範圍、遞送載體與長期穩定性，以及最新（含南洋理工大學時期）的工作，需待會中說明。",
+      papers: ["P1", "P3", "P2", "P8", "P9"],
+      paperNotes: { P1: "核心已發表工作（Stanford 時期）；為本場演講最可能的基礎", P8: "背景文獻：其他團隊的獨立研究", P9: "背景文獻：經典聲遺傳學（C. elegans）" },
+      questions: [
+        "熱觸發的 CRISPR 在深部組織需要多大的升溫與持續時間？如何將基礎（洩漏）表現與熱休克壓力反應控制在臨床可接受的範圍？",
+        "熱開關與機械敏感通道的聲遺傳學，各自在哪些面向較佔優勢（速度、深度、細胞類型、重複給藥）？兩者能否結合？",
+        "從此平台走向腦或器官疾病，遞送與安全上有哪些障礙（AAV 或細胞載體、Cas 蛋白免疫原性、誘導鹼基編輯器時的脫靶編輯）？您會先選哪個適應症？"
+      ],
+      glossary: [["Sonogenetics","聲遺傳學"],["Focused ultrasound (FUS)","聚焦超音波"],["Mechanosensitive channel","機械敏感通道"],["Heat shock promoter","熱休克啟動子"],["Base editing","鹼基編輯"],["dCas12a","去活化 Cas12a"],["Guide RNA array","嚮導 RNA 陣列"],["Voltage-sensitive dye","電壓敏感染料"]]
+    },
+    {
+      id: "hchen", initials: "HC", name: "Hsin Chen", zh: "陳新", themes: ["aging"],
+      aff: "Professor, Department of Electrical Engineering, National Tsing Hua University (NTHU), Hsinchu",
+      talk: "Integrating Neuromodulation Chip with Edge-AI Computation for Brain Health",
+      session: "Session V – Healthy Aging & Preventive Health · 15:20–15:50",
+      moderator: "Prof. Shuenn-Yuh Lee, NCKU",
+      links: [
+        { t: "NTHU Scholars 個人頁", u: "https://scholars.nthu.edu.tw/esploro/profile/hsin_chen" }
+      ],
+      summary: "陳新教授任職於國立清華大學電機工程學系，長期從事神經工程與生醫積體電路研究。其早期工作聚焦於以類比超大型積體電路（VLSI）實現隨機、機率式的神經模型 [H1][H2]，後來轉向可植入的神經記錄與刺激系統，例如在大鼠身上研究深腦刺激（DBS）機制的無電池植入式介面 [H3][H4]。近年發表的相關工作包括：針對帕金森氏症大鼠模型中被視為病態腦活動指標的高電壓紡錘波（HVS），發展運算量低、可在線學習的偵測演算法與適合嵌入式實作的小波方法 [H7][H8]，以及神經訊號分類的硬體運算單元 [H6]；另有多通道閉迴路神經調控器，目標是兼顧治療與診斷 [H5]。在帕金森氏症大鼠中，閉迴路深腦刺激顯示有望抑制病態活動並降低刺激劑量 [H9]。閉迴路代表只在偵測到異常時才給予刺激；「邊緣運算（edge AI）」為本文的說明用語，指判斷直接在植入或穿戴晶片上完成。演講實際內容，須待當日確認。",
+      papers: ["H5", "H9", "H8", "H4", "H7"],
+      paperNotes: { H9: "帕金森氏症大鼠模型；未見人體研究", H5: "會議論文（VLSI Technology Symposium 2018）；最接近「神經調控晶片」題目的已發表工作（編輯判斷）" },
+      questions: [
+        "晶片在人類或較大動物模型中偵測的生物標記，除了大鼠的 HVS 之外還有什麼？偵測器如何對照臨床症狀驗證？",
+        "晶片上偵測相較持續刺激可節省多少功耗與延遲？哪些失效模式（偽陰性）對病人安全重要？",
+        "相同的「記錄＋偵測」架構能否追蹤慢性腎臟病病人的認知或睡眠相關腦狀態？電極與法規上有哪些障礙？"
+      ],
+      glossary: [["Closed-loop neuromodulation","閉迴路神經調控"],["Edge AI","邊緣人工智慧（邊緣運算）"],["System-on-chip (SoC)","系統單晶片"],["Deep brain stimulation (DBS)","深腦刺激"],["High-voltage spindle (HVS)","高電壓紡錘波"],["Neuromorphic","神經形態（類神經）"],["Biomarker","生物標記"],["Implantable microsystem","植入式微系統"]]
+    }
+  ],
+
+  related: [
+    {
+      name: "Joël Küchler",
+      aff: "Laboratory of Biosensors and Bioelectronics (LBB), Institute for Biomedical Engineering, ETH Zurich（依出版物署名；Vörös 實驗室）",
+      attach: "voros",
+      text: "與 Vulić 為 Vörös 實驗室「神經網路邏輯運算」論文的共同第一作者（Vörös 為最後作者），亦列名於 [V1]、[V5]、[V6]、[V8] 等論文。學生身分與詳細職稱尚未核實。",
+      links: [
+        { t: "代表論文（V7，PMID 40357001）", u: "https://pubmed.ncbi.nlm.nih.gov/40357001/" },
+        { t: "Google Scholar（僅提供連結）", u: "https://scholar.google.com/citations?user=KkeCeuMAAAAJ" }
+      ]
+    },
+    {
+      name: "Karan Ahuja",
+      aff: "LBB, Institute for Biomedical Engineering, ETH Zurich；另署名 Stem Cell Institute Leuven, KU Leuven（依出版物署名）",
+      attach: "voros",
+      text: "為 Vörös 實驗室膠質母細胞瘤預印本 [V13]（預印本，未經同儕審查）8 位作者中的第 3 位，署名 LBB／ETH；另為 MyeliMAP（Lab on a Chip 2026，PMID 41664646）第一作者，該文署名 KU Leuven 與 ETH 雙重單位，Vörös 並非該文作者。",
+      links: [
+        { t: "預印本 V13（DOI）", u: "https://doi.org/10.64898/2026.07.16.738125" },
+        { t: "MyeliMAP（PMID 41664646）", u: "https://pubmed.ncbi.nlm.nih.gov/41664646/" },
+        { t: "Google Scholar（僅提供連結）", u: "https://scholar.google.com/citations?user=BRcP1qQAAAAJ" }
+      ]
+    }
+  ],
+
+  moderators: [
+    { name: "President Meng-Ru Shen", aff: "NCKU", sessions: "Keynote I；Session I" },
+    { name: "Prof. Jung-Shun Lee", aff: "NCKU", sessions: "Session II" },
+    { name: "Prof. Wentai Liu", aff: "UCLA, USA", sessions: "Keynote II" },
+    { name: "Prof. Yuan-Yu Hsueh", aff: "NCKU", sessions: "Session III" },
+    { name: "Prof. Ching-Hsiang Fan", aff: "NCKU", sessions: "Session IV" },
+    { name: "Prof. Shuenn-Yuh Lee", aff: "NCKU", sessions: "Session V" }
+  ],
+
+  kidneyBrain: {
+    lead: "慢性腎臟病（CKD）的認知功能障礙負擔高；尿毒素、血管損傷、發炎與血腦屏障受損是被提出的機轉，但多數證據來自關聯性研究與動物實驗。以下將「已有的證據」與「我們的假說」分開呈現。",
+    evidence: [
+      { tag: "關聯・人類", text: "50 項研究、25,289 位 CKD 病人的統合分析：認知功能障礙合併盛行率 40%（95% CI 33–46）；血液透析 53%、腹膜透析 39%、非透析 CKD 32%、腎臟移植 26%。屬觀察性資料，糖尿病、高血壓、年齡等共同危險因子會造成混淆。", refs: ["KB2"] },
+      { tag: "動物", text: "大鼠 CKD 模型與 AhR 基因剔除小鼠：尿毒素經 AhR 活化破壞血腦屏障，並與認知受損相關。人體因果證據不足。", refs: ["KB5"] },
+      { tag: "動物", text: "迷走神經刺激於缺血前 24 小時給予，可保護小鼠腎臟缺血再灌流損傷（需 α7nAChR 陽性脾細胞）；超音波預處理亦有類似保護，需脾臟、CD4+ T 細胞與 α7nAChR。兩者皆為「預處理」，並非治療已發生的急性腎損傷。", refs: ["KB8", "KB9"] },
+      { tag: "先例・人類", text: "SetPoint 迷走神經刺激用於類風濕性關節炎：RESET-RA（n=242，雙盲、假刺激對照）3 個月 ACR20 為 35.2% 對 24.2%（P=0.0209）；相關嚴重不良事件 1.6%，發生於手術期。FDA PMA P240039 決定日期為 2025-07-30（FDA 頁面於 2026-12-05 查閱，使用前請重新確認；本頁未查證台灣 TFDA 狀態）。這是裝置神經調控的先例，並非對腎臟或腦的證據。", refs: ["KB20", "KB23"] },
+      { tag: "先例・人類", text: "腎動脈去神經術治療高血壓：10 項假手術對照試驗（2,478 位病人）統合，24 小時收縮壓 −4.4 mmHg、診間收縮壓 −6.6 mmHg。僅為腎臟神經調控的裝置先例，不代表對腦有益。", refs: ["KB25"] },
+      { tag: "小型・人類", text: "透析病人的經顱直流電刺激（tDCS）僅有小型研究：血液透析病人運動皮質 tDCS 的隨機假刺激對照探索試驗（n=30）對血壓／心率安全可行，組間無顯著差異；末期腎病疼痛的 tDCS 亦有小型隨機試驗。針對認知結果的研究：未找到。", refs: ["KB27", "KB28", "KB29"] }
+    ],
+    hypotheses: [
+      { tag: "假說", text: "神經調控（迷走神經刺激、脾臟超音波等）能否保護 CKD 或透析病人的認知或腎臟：尚未被檢驗，只能視為可檢驗的假說。" },
+      { tag: "假說", text: "本次研討會技術的可能對接點（皆為我們的推想）：脾臟超音波預處理（動物證據見上）、邊緣 AI 晶片感測發炎／自主神經／腦電訊號、可吸收刺激器做免二次手術的暫時性刺激、晶片神經元模型測試尿毒素或細胞激素的神經效應、以腦血流影像作為介入讀值。" },
+      { tag: "假說", text: "初步研究議程：建立 CKD＋認知的動物模型測試迷走神經刺激或超音波；以 IL-6、TNF、心率變異度、腦血流為生物標記；於血液透析病人進行首次人體可行性研究。" }
+    ],
+    limits: "限制與尚未涵蓋之處：目前檢索未找到人體迷走神經刺激或脾臟超音波用於 AKI／CKD 的試驗（檢索範圍有限，尚未查 ClinicalTrials.gov）；CKD 與失智發生風險的大型世代資料、CKD 特異的腦血流與小血管 MRI 研究、CKD 病人的系統性發炎與腦部結果之間的原始研究，本頁尚未涵蓋。以上為作者個人觀點，並非研討會或任何講者的內容。"
+  },
+
+  postMeeting: {
+    status: "待更新",
+    note: "研討會於 2026-12-12 舉行。會後我會依個人的聽講筆記與（經講者同意可公開的）資訊更新本頁：補上實際演講重點、修正會前預讀中的推論，並增列新的已發表文獻。未經講者同意的簡報與未發表結果，不會公開於本頁。",
+    items: []  /* 會後填入：{ date, title, text } */
+  },
+
+  /* 由查核通過（verification 以 PASS 開頭）的 citations 產生 */
+  refs: {
+ "W1": {
+  "a": "Yang CT et al.",
+  "t": "Novel Pulsed Ultrahigh-frequency Spinal Cord Stimulation Inhibits Mechanical Hypersensitivity and Brain Neuronal Activity in Rats after Nerve Injury",
+  "j": "Anesthesiology",
+  "y": "2023",
+  "doi": "10.1097/ALN.0000000000004680",
+  "pmid": "37428715"
+ },
+ "W2": {
+  "a": "Yang CT et al.",
+  "t": "Establishing an Electrophysiological Recording Platform for Epidural Spinal Cord Stimulation in Neuropathic Pain Rats",
+  "j": "Journal of Pain Research",
+  "y": "2025",
+  "doi": "10.2147/JPR.S489420",
+  "pmid": "39872090"
+ },
+ "W3": {
+  "a": "Lee SY et al.",
+  "t": "A pilot study of novel ultrahigh-frequency dorsal root ganglia stimulation for chronic lower limb pain: Focusing on safety and feasibility",
+  "j": "Pain Practice",
+  "y": "2025",
+  "doi": "10.1111/papr.13436",
+  "pmid": "39560335"
+ },
+ "W4": {
+  "a": "Huang RY et al.",
+  "t": "Rapid and Delayed Effects of Pulsed Radiofrequency on Neuropathic Pain: Electrophysiological, Molecular, and Behavioral Evidence Supporting Long-Term Depression",
+  "j": "Pain Physician",
+  "y": "2017",
+  "pmid": "28158164"
+ },
+ "W5": {
+  "a": "Huang RY et al.",
+  "t": "Behavioral Survey of Effects of Pulsed Radiofrequency on Neuropathic and Nociceptive Pain in Rats: Treatment Profile and Device Implantation",
+  "j": "Neuromodulation",
+  "y": "2021",
+  "doi": "10.1111/ner.13169",
+  "pmid": "32558126"
+ },
+ "W6": {
+  "a": "Lin ML et al.",
+  "t": "Pulsed radiofrequency inhibited activation of spinal mitogen-activated protein kinases and ameliorated early neuropathic pain in rats",
+  "j": "European Journal of Pain",
+  "y": "2014",
+  "doi": "10.1002/j.1532-2149.2013.00419.x",
+  "pmid": "25493301"
+ },
+ "W7": {
+  "a": "Lin WT et al.",
+  "t": "Effects of low amplitude pulsed radiofrequency stimulation with different waveform in rats for neuropathic pain",
+  "j": "Annu Int Conf IEEE EMBC",
+  "y": "2013",
+  "doi": "10.1109/EMBC.2013.6610319",
+  "pmid": "24110506"
+ },
+ "W8": {
+  "a": "Chang JH et al.",
+  "t": "Ovarian Hormone-dependent and Spinal ERK Activation-regulated Nociceptive Hypersensitivity in Female Rats with Acid Injection-induced Chronic Widespread Muscle Pain",
+  "j": "Scientific Reports",
+  "y": "2019",
+  "doi": "10.1038/s41598-019-39472-z",
+  "pmid": "30816240"
+ },
+ "W9": {
+  "a": "Chang JH et al.",
+  "t": "Role of ERK in gender difference of fibromyalgia pain",
+  "j": "Molecular Pain",
+  "y": "2024",
+  "doi": "10.1177/17448069241261940",
+  "pmid": "38818809"
+ },
+ "W10": {
+  "a": "Wen YR et al.",
+  "t": "Microglia: a promising target for treating neuropathic and postoperative pain, and morphine tolerance",
+  "j": "J Formos Med Assoc",
+  "y": "2011",
+  "doi": "10.1016/S0929-6646(11)60074-0",
+  "pmid": "21783017"
+ },
+ "W11": {
+  "a": "Zhuang ZY et al.",
+  "t": "A peptide c-Jun N-terminal kinase (JNK) inhibitor blocks mechanical allodynia after spinal nerve ligation: respective roles of JNK activation in primary sensory neurons and spinal astrocytes for neuropathic pain development and maintenance",
+  "j": "J Neurosci",
+  "y": "2006",
+  "doi": "10.1523/JNEUROSCI.5290-05.2006",
+  "pmid": "16571763"
+ },
+ "W12": {
+  "a": "Wen YR et al.",
+  "t": "Nerve conduction blockade in the sciatic nerve prevents but does not reverse the activation of p38 MAPK in spinal microglia in the rat spared nerve injury model",
+  "j": "Anesthesiology",
+  "y": "2007",
+  "doi": "10.1097/01.anes.0000270759.11086.e7",
+  "pmid": "17667577"
+ },
+ "W13": {
+  "a": "Wen YR et al.",
+  "t": "Activation of p38 MAPK in spinal microglia contributes to incision-induced mechanical allodynia",
+  "j": "Anesthesiology",
+  "y": "2009",
+  "doi": "10.1097/ALN.0b013e318190bc16",
+  "pmid": "19104183"
+ },
+ "W14": {
+  "a": "Gao YJ et al.",
+  "t": "The JNK1 in spinal astrocytes is required for the maintenance of bilateral mechanical allodynia under a persistent inflammatory pain condition",
+  "j": "Pain",
+  "y": "2010",
+  "doi": "10.1016/j.pain.2009.11.017",
+  "pmid": "20022176"
+ },
+ "W15": {
+  "a": "Han DS et al.",
+  "t": "The definition of sng: The expert consensus by the sng taxonomy Task force of the Taiwan sng Society",
+  "j": "J Formos Med Assoc",
+  "y": "2026",
+  "doi": "10.1016/j.jfma.2025.04.016",
+  "pmid": "40287370"
+ },
+ "W16": {
+  "a": "Satyanarayanan SK et al.",
+  "t": "miR-200a-3p modulates gene expression in comorbid pain and depression: Molecular implication for central sensitization",
+  "j": "Brain Behav Immun",
+  "y": "2019",
+  "doi": "10.1016/j.bbi.2019.08.190",
+  "pmid": "31479730"
+ },
+ "W17": {
+  "a": "Suter MR et al.",
+  "t": "Do glial cells control pain?",
+  "j": "Neuron Glia Biology",
+  "y": "2007",
+  "doi": "10.1017/S1740925X08000100",
+  "pmid": "18504511"
+ },
+ "W18": {
+  "a": "Ji RR et al.",
+  "t": "Possible role of spinal astrocytes in maintaining chronic pain sensitization: review of current evidence with focus on bFGF/JNK pathway",
+  "j": "Neuron Glia Biology",
+  "y": "2006",
+  "doi": "10.1017/S1740925X07000403",
+  "pmid": "17710215"
+ },
+ "W19": {
+  "a": "Hsu SF et al.",
+  "t": "Spinal p38 activity and analgesic effect after low- and high-intensity electroacupuncture stimulation in a plantar incision rat model",
+  "j": "Life Sciences",
+  "y": "2015",
+  "doi": "10.1016/j.lfs.2015.01.035",
+  "pmid": "25744405"
+ },
+ "F1": {
+  "a": "Kapural L et al.",
+  "t": "Novel 10-kHz High-frequency Therapy (HF10 Therapy) Is Superior to Traditional Low-frequency Spinal Cord Stimulation for the Treatment of Chronic Back and Leg Pain: The SENZA-RCT Randomized Controlled Trial",
+  "j": "Anesthesiology",
+  "y": "2015",
+  "doi": "10.1097/ALN.0000000000000774",
+  "pmid": "26218762"
+ },
+ "F2": {
+  "a": "Kapural L et al.",
+  "t": "Comparison of 10-kHz High-Frequency and Traditional Low-Frequency SCS for Chronic Back and Leg Pain: 24-Month Results From a Multicenter RCT",
+  "j": "Neurosurgery",
+  "y": "2016",
+  "doi": "10.1227/NEU.0000000000001418",
+  "pmid": "27584814"
+ },
+ "F3": {
+  "a": "Song Z et al.",
+  "t": "Efficacy of kilohertz-frequency and conventional spinal cord stimulation in rat models of different pain conditions",
+  "j": "Neuromodulation",
+  "y": "2014",
+  "doi": "10.1111/ner.12161",
+  "pmid": "24612269"
+ },
+ "F4": {
+  "a": "Fang K et al.",
+  "t": "Kilohertz high-frequency electrical stimulation ameliorate hyperalgesia by modulating TRPV1 and NMDAR2B signaling pathways in CCI mice",
+  "j": "Molecular Pain",
+  "y": "2024",
+  "doi": "10.1177/17448069231225810",
+  "pmid": "38148592"
+ },
+ "F5": {
+  "a": "Fang K et al.",
+  "t": "Kilohertz High-Frequency Electrical Stimulation Effectively Mitigates Hyperalgesia in Mice With Neuropathic Pain Through Regulation of the CaMKII/NMDAR2B Signaling Pathway",
+  "j": "Neuromodulation",
+  "y": "2025",
+  "doi": "10.1016/j.neurom.2025.03.071",
+  "pmid": "40243981"
+ },
+ "F6": {
+  "a": "Finch P et al.",
+  "t": "High-Frequency Peripheral Nerve Stimulation for Craniofacial Pain",
+  "j": "Prog Neurol Surg",
+  "y": "2020",
+  "doi": "10.1159/000509665",
+  "pmid": "32906137"
+ },
+ "C1": {
+  "a": "Lee CH et al.",
+  "t": "A role for proprioceptors in sngception",
+  "j": "Science Advances",
+  "y": "2025",
+  "doi": "10.1126/sciadv.abc5219",
+  "pmid": "39888990"
+ },
+ "C2": {
+  "a": "Lin JH et al.",
+  "t": "Sensing acidosis: nociception or sngception?",
+  "j": "Journal of Biomedical Science",
+  "y": "2018",
+  "doi": "10.1186/s12929-018-0486-5",
+  "pmid": "30486810"
+ },
+ "C3": {
+  "a": "Hung CH et al.",
+  "t": "Acidosis-related pain and its receptors as targets for chronic pain",
+  "j": "Pharmacology & Therapeutics",
+  "y": "2023",
+  "doi": "10.1016/j.pharmthera.2023.108444",
+  "pmid": "37210007"
+ },
+ "C4": {
+  "a": "Hung CH et al.",
+  "t": "Activation of acid-sensing ion channel 3 by lysophosphatidylcholine 16:0 mediates psychological stress-induced fibromyalgia-like pain",
+  "j": "Annals of the Rheumatic Diseases",
+  "y": "2020",
+  "doi": "10.1136/annrheumdis-2020-218329",
+  "pmid": "32907805"
+ },
+ "C5": {
+  "a": "Lin CC et al.",
+  "t": "An antinociceptive role for substance P in acid-induced chronic muscle pain",
+  "j": "Proceedings of the National Academy of Sciences USA",
+  "y": "2012",
+  "doi": "10.1073/pnas.1108903108",
+  "pmid": "22084095"
+ },
+ "C6": {
+  "a": "Han DS et al.",
+  "t": "A role for substance P and acid-sensing ion channel 1a in prolotherapy with dextrose-mediated analgesia in a mouse model of chronic muscle pain",
+  "j": "Pain",
+  "y": "2022",
+  "doi": "10.1097/j.pain.0000000000002440",
+  "pmid": "34382604"
+ },
+ "C7": {
+  "a": "Chang CT et al.",
+  "t": "Involvement of Acid-Sensing Ion Channel 1b in the Development of Acid-Induced Chronic Muscle Pain",
+  "j": "Frontiers in Neuroscience",
+  "y": "2019",
+  "doi": "10.3389/fnins.2019.01247",
+  "pmid": "31824248"
+ },
+ "C8": {
+  "a": "Hsu WH et al.",
+  "t": "ASIC3-dependent metabolomics profiling of serum and urine in a mouse model of fibromyalgia",
+  "j": "Scientific Reports",
+  "y": "2019",
+  "doi": "10.1038/s41598-019-48315-w",
+  "pmid": "31431652"
+ },
+ "C9": {
+  "a": "Lee CH et al.",
+  "t": "Role of proprioceptors in chronic musculoskeletal pain",
+  "j": "Experimental Physiology",
+  "y": "2024",
+  "doi": "10.1113/EP090989",
+  "pmid": "37417654"
+ },
+ "C10": {
+  "a": "Sun WZ et al.",
+  "t": "When sng meets acupuncture - a paradigm-shift biomarker for translational research",
+  "j": "Journal of Traditional and Complementary Medicine",
+  "y": "2025",
+  "doi": "10.1016/j.jtcme.2024.07.008",
+  "pmid": "39807263"
+ },
+ "C11": {
+  "a": "Chi CH et al.",
+  "t": "Insights into the therapeutic targeting of ASIC3 in pain: hurdles for clinical development",
+  "j": "Expert Opinion on Therapeutic Targets",
+  "y": "2026",
+  "doi": "10.1080/14728222.2026.2682785",
+  "pmid": "42212569"
+ },
+ "C12": {
+  "a": "Lin JH et al.",
+  "t": "Sng is a common symptom of herpes zoster associated with postherpetic pain",
+  "j": "Journal of the Formosan Medical Association",
+  "y": "2026",
+  "doi": "10.1016/j.jfma.2026.08.042",
+  "pmid": "42665547"
+ },
+ "C13": {
+  "a": "Huang S et al.",
+  "t": "Sourness in the flesh: cultural shaping of somatic experience in Mandarin Chinese",
+  "j": "Anthropology & Medicine",
+  "y": "2026",
+  "doi": "10.1080/13648470.2026.2687241",
+  "pmid": "42808221"
+ },
+ "C14": {
+  "a": "Lee HH et al.",
+  "t": "Myalgia! Where does it come from?",
+  "j": "Acta Neurologica Taiwanica",
+  "y": "2023",
+  "pmid": "37967833"
+ },
+ "C15": {
+  "a": "Reimers C et al.",
+  "t": "Identification of a cono-RFamide from the venom of Conus textile that targets ASIC3 and enhances muscle pain",
+  "j": "Proceedings of the National Academy of Sciences USA",
+  "y": "2017",
+  "doi": "10.1073/pnas.1616232114",
+  "pmid": "28396446"
+ },
+ "C16": {
+  "a": "Cheng YR et al.",
+  "t": "Probing the Effect of Acidosis on Tether-Mode Mechanotransduction of Proprioceptors",
+  "j": "International Journal of Molecular Sciences",
+  "y": "2023",
+  "doi": "10.3390/ijms241612783",
+  "pmid": "37628964"
+ },
+ "C17": {
+  "a": "Han DS et al.",
+  "t": "Involvement of ASIC3 and Substance P in Therapeutic Ultrasound-Mediated Analgesia in Mouse Models of Fibromyalgia",
+  "j": "The Journal of Pain",
+  "y": "2023",
+  "doi": "10.1016/j.jpain.2023.04.003",
+  "pmid": "37054767"
+ },
+ "C18": {
+  "a": "Chien YC et al.",
+  "t": "Lacking ASIC1a in ASIC4-positive amygdala/bed nucleus of the stria terminalis (BNST) neurons reduces anxiety and innate fear in mice",
+  "j": "Journal of Biomedical Science",
+  "y": "2025",
+  "doi": "10.1186/s12929-025-01138-6",
+  "pmid": "40264173"
+ },
+ "C19": {
+  "a": "Yen YT et al.",
+  "t": "Role of acid-sensing ion channel 3 in sub-acute-phase inflammation",
+  "j": "Molecular Pain",
+  "y": "2009",
+  "doi": "10.1186/1744-8069-5-1",
+  "pmid": "19126241"
+ },
+ "C20": {
+  "a": "Lin YW et al.",
+  "t": "Identification and characterization of a subset of mouse sensory neurons that express acid-sensing ion channel 3",
+  "j": "Neuroscience",
+  "y": "2008",
+  "doi": "10.1016/j.neuroscience.2007.10.020",
+  "pmid": "18082972"
+ },
+ "S1": {
+  "a": "NCKU Research Output (Pure)",
+  "t": "前瞻生物電子醫學研究中心 - 國立成功大學",
+  "j": "Research NCKU",
+  "y": "2026",
+  "url": "https://researchoutput.ncku.edu.tw/zh/organisations/centerfortransformativebioelectronicmedicine/"
+ },
+ "S2": {
+  "a": "ISTBM 2026 organisers",
+  "t": "Conference Chair - Meng-Ru Shen",
+  "j": "istbm.tw",
+  "y": "2026",
+  "url": "https://istbm.tw/index.php?inter=conference_chair&cId=1"
+ },
+ "S3": {
+  "a": "NCKU College of Medicine",
+  "t": "2026 International Symposium on Transformative Bioelectronic Medicine announcement (last updated 2026-10-28)",
+  "j": "med.ncku.edu.tw",
+  "y": "2026",
+  "url": "https://med.ncku.edu.tw/p/406-1015-307284,r2041.php?Lang=zh-tw"
+ },
+ "S4": {
+  "a": "NCKU OSSD",
+  "t": "Taiwan France Synergy, NCKU and UGA Launch Flagship Collaboration in Smart Medicine and Healthcare (Newsletter issue 8, 2026-07-03)",
+  "j": "NCKU Highlight Newsletter",
+  "y": "2026",
+  "url": "https://ossd.ncku.edu.tw/newsletter-content-en/ncku-newsletter-2026-issue08_02"
+ },
+ "S5": {
+  "a": "NCKU Office of International Affairs / News Center",
+  "t": "NCKU President Shen Leads Delegation to Science Tokyo to Strengthen Strategic Partnership (2025-09-09)",
+  "j": "web.ncku.edu.tw",
+  "y": "2025",
+  "url": "https://web.ncku.edu.tw/p/404-1000-287146.php?Lang=en"
+ },
+ "S6": {
+  "a": "NCKU Office of International Affairs / News Center",
+  "t": "成大攜手馬薩里克大學　前瞻科研世界鏈結（僅確認標題，內文未讀）",
+  "j": "web.ncku.edu.tw",
+  "y": "2026",
+  "url": "https://web.ncku.edu.tw/p/406-1000-309323,r3988.php?Lang=zh-tw"
+ },
+ "S7": {
+  "a": "NCKU Office of Research and Development",
+  "t": "生物醫學轉譯領域 校級研究中心清單（CTBM 於 115-01-07 核定，編制外）",
+  "j": "ord.ncku.edu.tw",
+  "y": "2026",
+  "url": "https://ord.ncku.edu.tw/article-links29.html"
+ },
+ "S8": {
+  "a": "ISTBM 2026 organisers",
+  "t": "Program",
+  "j": "istbm.tw",
+  "y": "2026",
+  "url": "https://istbm.tw/index.php?inter=program&pId=1"
+ },
+ "S9": {
+  "a": "ISTBM 2026 organisers",
+  "t": "Background and Purpose",
+  "j": "istbm.tw",
+  "y": "2026",
+  "url": "https://istbm.tw/index.php?inter=about&aId=1"
+ },
+ "S10": {
+  "a": "NCKU Research Output (Pure)",
+  "t": "Meng-Ru Shen - profile",
+  "j": "Research NCKU",
+  "y": "2026",
+  "url": "https://researchoutput.ncku.edu.tw/en/persons/meng-ru-shen/"
+ },
+ "S11": {
+  "a": "Chen YF et al.",
+  "t": "Discovery of Potential Neuroprotective Agents against Paclitaxel-Induced Peripheral Neuropathy",
+  "j": "J Med Chem",
+  "y": "2022",
+  "doi": "10.1021/acs.jmedchem.1c01912",
+  "pmid": "35234475"
+ },
+ "S12": {
+  "a": "Chen LH et al.",
+  "t": "Targeting interleukin-20 alleviates paclitaxel-induced peripheral neuropathy",
+  "j": "Pain",
+  "y": "2020",
+  "doi": "10.1097/j.pain.0000000000001831",
+  "pmid": "32068666"
+ },
+ "S13": {
+  "a": "Chen YF et al.",
+  "t": "Minoxidil is a potential neuroprotective drug for paclitaxel-induced peripheral neuropathy",
+  "j": "Sci Rep",
+  "y": "2017",
+  "doi": "10.1038/srep45366",
+  "pmid": "28349969"
+ },
+ "S14": {
+  "a": "Sung PS et al.",
+  "t": "Memantine Protects against Paclitaxel-Induced Cognitive Impairment through Modulation of Neurogenesis and Inflammation in Mice",
+  "j": "Cancers (Basel)",
+  "y": "2021",
+  "doi": "10.3390/cancers13164177",
+  "pmid": "34439331"
+ },
+ "KB1": {
+  "a": "Etgen T et al.",
+  "t": "Chronic kidney disease and cognitive impairment: a systematic review and meta-analysis",
+  "j": "Am J Nephrol",
+  "y": "2012",
+  "doi": "10.1159/000338135",
+  "pmid": "22555151"
+ },
+ "KB2": {
+  "a": "Zhang J et al.",
+  "t": "Prevalence of cognitive impairment and its predictors among chronic kidney disease patients: A systematic review and meta-analysis",
+  "j": "PLoS One",
+  "y": "2024",
+  "doi": "10.1371/journal.pone.0304762",
+  "pmid": "38829896"
+ },
+ "KB3": {
+  "a": "Shea YF et al.",
+  "t": "Prevalence of cognitive impairment among peritoneal dialysis patients: a systematic review and meta-analysis",
+  "j": "Clin Exp Nephrol",
+  "y": "2019",
+  "doi": "10.1007/s10157-019-01762-1",
+  "pmid": "31250148"
+ },
+ "KB4": {
+  "a": "Andrews TD et al.",
+  "t": "Uremic Toxins, CKD, and Cognitive Dysfunction",
+  "j": "J Am Soc Nephrol",
+  "y": "2025",
+  "doi": "10.1681/ASN.0000000675",
+  "pmid": "40009460"
+ },
+ "KB5": {
+  "a": "Bobot M et al.",
+  "t": "Uremic Toxic Blood-Brain Barrier Disruption Mediated by AhR Activation Leads to Cognitive Impairment during Experimental Renal Dysfunction",
+  "j": "J Am Soc Nephrol",
+  "y": "2020",
+  "doi": "10.1681/ASN.2019070728",
+  "pmid": "32527975"
+ },
+ "KB6": {
+  "a": "Faucher Q et al.",
+  "t": "Blood-brain barrier perturbations by uremic toxins: Key contributors in chronic kidney disease-induced neurological disorders?",
+  "j": "Eur J Pharm Sci",
+  "y": "2023",
+  "doi": "10.1016/j.ejps.2023.106462",
+  "pmid": "37169097"
+ },
+ "KB7": {
+  "a": "Bobot M",
+  "t": "[Cognitive impairment and the blood-brain barrier in chronic kidney disease: role of the uremic toxins]",
+  "j": "Nephrol Ther",
+  "y": "2023",
+  "doi": "10.1684/ndt.2023.51",
+  "pmid": "38059844"
+ },
+ "KB8": {
+  "a": "Inoue T et al.",
+  "t": "Vagus nerve stimulation mediates protection from kidney ischemia-reperfusion injury through alpha7nAChR+ splenocytes",
+  "j": "J Clin Invest",
+  "y": "2016",
+  "doi": "10.1172/JCI83658",
+  "pmid": "27088805"
+ },
+ "KB9": {
+  "a": "Gigliotti JC et al.",
+  "t": "Ultrasound prevents renal ischemia-reperfusion injury by stimulating the splenic cholinergic anti-inflammatory pathway",
+  "j": "J Am Soc Nephrol",
+  "y": "2013",
+  "doi": "10.1681/ASN.2013010084",
+  "pmid": "23907510"
+ },
+ "KB10": {
+  "a": "Inoue T et al.",
+  "t": "Neuroimmune Control of Acute Kidney Injury and Inflammation",
+  "j": "Nephron",
+  "y": "2015",
+  "doi": "10.1159/000438496",
+  "pmid": "26376049"
+ },
+ "KB11": {
+  "a": "Hasegawa S et al.",
+  "t": "Neuroimmune interactions and kidney disease",
+  "j": "Kidney Res Clin Pract",
+  "y": "2019",
+  "doi": "10.23876/j.krcp.19.014",
+  "pmid": "31422643"
+ },
+ "KB12": {
+  "a": "Hering D et al.",
+  "t": "Autonomic nervous system in acute kidney injury",
+  "j": "Clin Exp Pharmacol Physiol",
+  "y": "2017",
+  "doi": "10.1111/1440-1681.12694",
+  "pmid": "28116780"
+ },
+ "KB13": {
+  "a": "Hull TD et al.",
+  "t": "New Ultrasound Techniques Promise Further Advances in AKI and CKD",
+  "j": "J Am Soc Nephrol",
+  "y": "2017",
+  "doi": "10.1681/ASN.2017060647",
+  "pmid": "28923914"
+ },
+ "KB14": {
+  "a": "Goggins E et al.",
+  "t": "Neuroimmune Control of Inflammation in Acute Kidney Injury and Multiorgan Dysfunction",
+  "j": "J Am Soc Nephrol",
+  "y": "2025",
+  "doi": "10.1681/ASN.0000000813",
+  "pmid": "40622772"
+ },
+ "KB15": {
+  "a": "Deng S et al.",
+  "t": "Vagus nerve stimulation attenuates acute kidney injury induced by hepatic ischemia/reperfusion injury in rats",
+  "j": "Sci Rep",
+  "y": "2022",
+  "doi": "10.1038/s41598-022-26231-w",
+  "pmid": "36522408"
+ },
+ "KB16": {
+  "a": "Lai Y et al.",
+  "t": "Vagus nerve stimulation protects against acute liver injury induced by renal ischemia reperfusion via antioxidant stress and anti-inflammation",
+  "j": "Biomed Pharmacother",
+  "y": "2019",
+  "doi": "10.1016/j.biopha.2019.109062",
+  "pmid": "31177065"
+ },
+ "KB17": {
+  "a": "Singh P et al.",
+  "t": "Vagus nerve stimulation: A targeted approach for reducing tissue-specific ischemic reperfusion injury",
+  "j": "Biomed Pharmacother",
+  "y": "2025",
+  "doi": "10.1016/j.biopha.2025.117898",
+  "pmid": "39923406"
+ },
+ "KB18": {
+  "a": "Nunes NS et al.",
+  "t": "Therapeutic ultrasound attenuates DSS-induced colitis through the cholinergic anti-inflammatory pathway",
+  "j": "EBioMedicine",
+  "y": "2019",
+  "doi": "10.1016/j.ebiom.2019.06.033",
+  "pmid": "31253515"
+ },
+ "KB19": {
+  "a": "Koopman FA et al.",
+  "t": "Vagus nerve stimulation inhibits cytokine production and attenuates disease severity in rheumatoid arthritis",
+  "j": "Proc Natl Acad Sci U S A",
+  "y": "2016",
+  "doi": "10.1073/pnas.1605635113",
+  "pmid": "27382171"
+ },
+ "KB20": {
+  "a": "Tesser JRP et al.",
+  "t": "Vagus nerve-mediated neuroimmune modulation for rheumatoid arthritis: a pivotal randomized controlled trial.",
+  "j": "Nat Med",
+  "y": "2026",
+  "doi": "10.1038/s41591-025-04114-7",
+  "pmid": "41429981"
+ },
+ "KB21": {
+  "a": "Peterson D et al.",
+  "t": "Clinical safety and feasibility of a novel implantable neuroimmune modulation device for the treatment of rheumatoid arthritis: initial results from the randomized, double-blind, sham-controlled RESET-RA study.",
+  "j": "Bioelectron Med",
+  "y": "2024",
+  "doi": "10.1186/s42234-023-00138-x",
+  "pmid": "38475923"
+ },
+ "KB22": {
+  "a": "Tesser J et al.",
+  "t": "Vagus Nerve-Mediated Neuroimmune Modulation for Rheumatoid Arthritis following Tumor Necrosis Factor Inhibitor Treatment: a Post-hoc Analysis of RESET-RA.",
+  "j": "Arthritis Rheumatol",
+  "y": "2026",
+  "doi": "10.1002/art.70413",
+  "pmid": "43110442"
+ },
+ "KB23": {
+  "a": "U.S. FDA, CDRH",
+  "t": "PMA P240039 SetPoint System (SetPoint Medical)；決定日期 2025-07-30",
+  "j": "FDA PMA database（查閱日 2026-12-05）",
+  "y": "2025",
+  "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?ID=P240039"
+ },
+ "KB24": {
+  "a": "Fisher NDL et al.",
+  "t": "Renal denervation for hypertension",
+  "j": "Nat Rev Cardiol",
+  "y": "2025",
+  "doi": "10.1038/s41569-024-01104-z",
+  "pmid": "39743561"
+ },
+ "KB25": {
+  "a": "Vukadinovic D et al.",
+  "t": "Effects of Catheter-Based Renal Denervation in Hypertension: A Systematic Review and Meta-Analysis",
+  "j": "Circulation",
+  "y": "2024",
+  "doi": "10.1161/CIRCULATIONAHA.124.069709",
+  "pmid": "39355923"
+ },
+ "KB26": {
+  "a": "Azizi M et al.",
+  "t": "Ultrasound renal denervation for hypertension resistant to a triple medication pill (RADIANCE-HTN TRIO)",
+  "j": "Lancet",
+  "y": "2021",
+  "doi": "10.1016/S0140-6736(21)00788-1",
+  "pmid": "34010611"
+ },
+ "KB27": {
+  "a": "Pegado R et al.",
+  "t": "Safety and feasibility of transcranial direct current stimulation in end-stage renal disease patients undergoing hemodialysis: an exploratory study",
+  "j": "J Bras Nefrol",
+  "y": "2024",
+  "doi": "10.1590/2175-8239-JBN-2024-0010en",
+  "pmid": "39051759"
+ },
+ "KB28": {
+  "a": "Quintiliano A et al.",
+  "t": "Transcranial Direct Current Stimulation (tDCS): Pain Management in End-Stage Renal Disease - Report of an Early Randomized Controlled Trial",
+  "j": "J Pain Symptom Manage",
+  "y": "2022",
+  "doi": "10.1016/j.jpainsymman.2022.05.018",
+  "pmid": "35640767"
+ },
+ "KB29": {
+  "a": "Mendes EF et al.",
+  "t": "Transcranial direct current stimulation over motor cortex improves pain in end stage renal disease a randomized controlled trial",
+  "j": "Sci Rep",
+  "y": "2025",
+  "doi": "10.1038/s41598-025-96415-7",
+  "pmid": "40593133"
+ },
+ "KB30": {
+  "a": "Dias DR et al.",
+  "t": "Effect of Transcranial Direct Current Stimulation Protocol for Treating Depression Among Hemodialysis Patients: A Proof-of-Concept Trial",
+  "j": "J ECT",
+  "y": "2016",
+  "doi": "10.1097/YCT.0000000000000273",
+  "pmid": "26397150"
+ },
+ "KB31": {
+  "a": "Van Zyl J et al.",
+  "t": "Delivery of an at-home transcranial direct current stimulation intervention to mitigate pain in patients with end-stage kidney disease receiving hemodialysis",
+  "j": "Front Pain Res",
+  "y": "2023",
+  "doi": "10.3389/fpain.2023.1132625",
+  "pmid": "37092011"
+ },
+ "KB32": {
+  "a": "Han DS et al.",
+  "t": "The definition of sng: The expert consensus by the sng taxonomy Task force of the Taiwan sng Society",
+  "j": "J Formos Med Assoc",
+  "y": "2026",
+  "doi": "10.1016/j.jfma.2025.04.016",
+  "pmid": "40287370"
+ },
+ "KB33": {
+  "a": "Lee CH et al.",
+  "t": "A role for proprioceptors in sngception",
+  "j": "Sci Adv",
+  "y": "2025",
+  "doi": "10.1126/sciadv.abc5219",
+  "pmid": "39888990"
+ },
+ "KB35": {
+  "a": "Markus HS et al.",
+  "t": "Cerebral small vessel disease: Recent advances and future directions",
+  "j": "Int J Stroke",
+  "y": "2023",
+  "doi": "10.1177/17474930221144911",
+  "pmid": "36575578"
+ },
+ "KB36": {
+  "a": "Koopman FA et al.",
+  "t": "Balancing the autonomic nervous system to reduce inflammation in rheumatoid arthritis",
+  "j": "J Intern Med",
+  "y": "2017",
+  "doi": "10.1111/joim.12626",
+  "pmid": "28547815"
+ },
+ "K1": {
+  "a": "Koo J et al.",
+  "t": "Wireless bioresorbable electronic system enables sustained nonpharmacological neuroregenerative therapy",
+  "j": "Nature Medicine",
+  "y": "2018",
+  "doi": "10.1038/s41591-018-0196-2",
+  "pmid": "30297910"
+ },
+ "K2": {
+  "a": "Koo J et al.",
+  "t": "Wirelessly controlled, bioresorbable drug delivery device with active valves that exploit electrochemically triggered crevice corrosion",
+  "j": "Science Advances",
+  "y": "2020",
+  "doi": "10.1126/sciadv.abb1093",
+  "pmid": "32923633"
+ },
+ "K3": {
+  "a": "Choi YS et al.",
+  "t": "Stretchable, dynamic covalent polymers for soft, long-lived bioresorbable electronic stimulators designed to facilitate neuromuscular regeneration",
+  "j": "Nature Communications",
+  "y": "2020",
+  "doi": "10.1038/s41467-020-19660-6",
+  "pmid": "33239608"
+ },
+ "K4": {
+  "a": "Choi YS et al.",
+  "t": "Fully implantable and bioresorbable cardiac pacemakers without leads or batteries",
+  "j": "Nature Biotechnology",
+  "y": "2021",
+  "doi": "10.1038/s41587-021-00948-x",
+  "pmid": "34183859"
+ },
+ "K5": {
+  "a": "Yang Q et al.",
+  "t": "Photocurable bioresorbable adhesives as functional interfaces between flexible bioelectronic devices and soft biological tissues",
+  "j": "Nature Materials",
+  "y": "2021",
+  "doi": "10.1038/s41563-021-01051-x",
+  "pmid": "34326506"
+ },
+ "K6": {
+  "a": "Kang SK et al.",
+  "t": "Advanced Materials and Devices for Bioresorbable Electronics",
+  "j": "Accounts of Chemical Research",
+  "y": "2018",
+  "doi": "10.1021/acs.accounts.7b00548",
+  "pmid": "29664613"
+ },
+ "K7": {
+  "a": "Maeng W-Y et al.",
+  "t": "3D printed biodegradable hydrogel-based multichannel nerve conduits mimicking peripheral nerve fascicules",
+  "j": "Materials Today Bio",
+  "y": "2025",
+  "doi": "10.1016/j.mtbio.2025.101514",
+  "pmid": "39944532"
+ },
+ "K8": {
+  "a": "Maeng et al.",
+  "t": "Electroceuticals for peripheral nerve regeneration",
+  "j": "Biofabrication",
+  "y": "2022",
+  "doi": "10.1088/1758-5090/ac8baa",
+  "pmid": "35995036"
+ },
+ "K9": {
+  "a": "Song et al.",
+  "t": "The Efficacy of Minimally Invasive Implantable Wireless Electrical Stimulation for the Treatment of Stress Urinary Incontinence in a Rat Model",
+  "j": "International Neurourology Journal",
+  "y": "2026",
+  "doi": "10.5213/inj.2652012.006",
+  "pmid": "42252646"
+ },
+ "K10": {
+  "a": "Kim et al.",
+  "t": "Isotropic conductive paste for bioresorbable electronics",
+  "j": "Materials Today Bio",
+  "y": "2023",
+  "doi": "10.1016/j.mtbio.2023.100541",
+  "pmid": "36647537"
+ },
+ "K11": {
+  "a": "Hong et al.",
+  "t": "Biocompatible design of bioresorbable electronics and materials",
+  "j": "Biomedical Engineering Letters",
+  "y": "2026",
+  "doi": "10.1007/s13534-026-00576-x",
+  "pmid": "42080038"
+ },
+ "K12": {
+  "a": "Guo et al.",
+  "t": "Advanced Materials in Wireless, Implantable Electrical Stimulators That Offer Rapid Rates of Bioresorption for Peripheral Nerve Regeneration",
+  "j": "Advanced Functional Materials",
+  "y": "2021",
+  "doi": "10.1002/adfm.202102724",
+  "pmid": "36189172"
+ },
+ "K13": {
+  "a": "Hu et al.",
+  "t": "Ultrathin, Transferred Layers of Silicon Oxynitrides as Tunable Biofluid Barriers for Bioresorbable Electronic Implants",
+  "j": "Advanced Materials",
+  "y": "2024",
+  "doi": "10.1002/adma.202307782",
+  "pmid": "38303684"
+ },
+ "K14": {
+  "a": "Kim et al.",
+  "t": "Soft, conformal tissue-electrode interfaces for bioelectronic devices: material, fabrication strategies, and applications",
+  "j": "Biomedical Engineering Letters",
+  "y": "2025",
+  "doi": "10.1007/s13534-025-00491-7",
+  "pmid": "41280143"
+ },
+ "L1": {
+  "a": "Liebeskind DS",
+  "t": "Collateral circulation",
+  "j": "Stroke",
+  "y": "2003",
+  "doi": "10.1161/01.STR.0000086465.41263.06",
+  "pmid": "12881609"
+ },
+ "L2": {
+  "a": "Liebeskind DS",
+  "t": "Collaterals in acute stroke: beyond the clot",
+  "j": "Neuroimaging Clin N Am",
+  "y": "2005",
+  "doi": "10.1016/j.nic.2005.08.012",
+  "pmid": "16360589"
+ },
+ "L3": {
+  "a": "Liebeskind DS et al.",
+  "t": "Collateral circulation in symptomatic intracranial atherosclerosis",
+  "j": "J Cereb Blood Flow Metab",
+  "y": "2011",
+  "doi": "10.1038/jcbfm.2010.224",
+  "pmid": "21157476"
+ },
+ "L4": {
+  "a": "Shuaib A et al.",
+  "t": "Collateral blood vessels in acute ischaemic stroke: a potential therapeutic target",
+  "j": "Lancet Neurol",
+  "y": "2011",
+  "doi": "10.1016/S1474-4422(11)70195-8",
+  "pmid": "21939900"
+ },
+ "L5": {
+  "a": "Bang OY et al.",
+  "t": "Collateral Circulation in Ischemic Stroke: Assessment Tools and Therapeutic Strategies",
+  "j": "Stroke",
+  "y": "2015",
+  "doi": "10.1161/STROKEAHA.115.010508",
+  "pmid": "26451027"
+ },
+ "L6": {
+  "a": "Liebeskind DS",
+  "t": "Artificial intelligence in stroke care: Deep learning or superficial insight?",
+  "j": "EBioMedicine",
+  "y": "2018",
+  "doi": "10.1016/j.ebiom.2018.08.031",
+  "pmid": "30145103"
+ },
+ "L7": {
+  "a": "Liebeskind DS et al.",
+  "t": "Collateral Circulation in Thrombectomy for Stroke After 6 to 24 Hours in the DAWN Trial",
+  "j": "Stroke",
+  "y": "2022",
+  "doi": "10.1161/STROKEAHA.121.034471",
+  "pmid": "34727737"
+ },
+ "L8": {
+  "a": "Liebeskind DS et al.",
+  "t": "Imaging Advances in Stroke: Use of Advanced Neurovascular Imaging or Disruptive Innovation With Artificial Intelligence?",
+  "j": "Stroke",
+  "y": "2023",
+  "doi": "10.1161/STROKEAHA.123.042308",
+  "pmid": "36815458"
+ },
+ "L9": {
+  "a": "Liebeskind DS et al.",
+  "t": "Collaterals at angiography guide clinical outcomes after endovascular stroke therapy in HERMES",
+  "j": "J Neurointerv Surg",
+  "y": "2025",
+  "doi": "10.1136/jnis-2024-021808",
+  "pmid": "38991735"
+ },
+ "L10": {
+  "a": "Marshall RS et al.",
+  "t": "Revascularization in Asymptomatic Carotid Artery Stenosis With Hemodynamic Impairment and Cognitive Outcomes: The CREST-H Substudy of the CREST-2 Randomized Clinical Trial",
+  "j": "JAMA",
+  "y": "2026",
+  "doi": "10.1001/jama.2026.13384",
+  "pmid": "42747834"
+ },
+ "L11": {
+  "a": "Favruzzo F et al.",
+  "t": "Quantifying Venous Capacity to Evaluate Potential Cytoprotection in Acute Ischemic Stroke",
+  "j": "J Stroke",
+  "y": "2025",
+  "doi": "10.5853/jos.2025.01081",
+  "pmid": "40955114"
+ },
+ "L12": {
+  "a": "Fukuda KA et al.",
+  "t": "Evaluation of Collateral Circulation in Patients with Acute Ischemic Stroke",
+  "j": "Radiol Clin North Am",
+  "y": "2023",
+  "doi": "10.1016/j.rcl.2023.01.002",
+  "pmid": "36931760"
+ },
+ "L13": {
+  "a": "Abdollahifard S et al.",
+  "t": "Performance Metrics, Algorithms, and Applications of Artificial Intelligence in Vascular and Interventional Neurology: A Review of Basic Elements",
+  "j": "Neurol Clin",
+  "y": "2024",
+  "doi": "10.1016/j.ncl.2024.03.001",
+  "pmid": "38937033"
+ },
+ "L14": {
+  "a": "Liebeskind DS et al.",
+  "t": "Neurovascular Innovation at the FDA: Pivotal Strategies to Effectively Modernize the Realization of Diagnostic, Drug, and Device Products",
+  "j": "Stroke Vasc Interv Neurol",
+  "y": "2025",
+  "doi": "10.1161/SVIN.125.001806",
+  "pmid": "41573707"
+ },
+ "L15": {
+  "a": "Liebeskind DS et al.",
+  "t": "Brainstorming Entrepreneurship in Brain Health",
+  "j": "Stroke Vasc Interv Neurol",
+  "y": "2026",
+  "doi": "10.1161/SVIN.125.001991",
+  "pmid": "41816521"
+ },
+ "H1": {
+  "a": "Chen H et al.",
+  "t": "Continuous-valued probabilistic behavior in a VLSI generative model",
+  "j": "IEEE Trans Neural Netw",
+  "y": "2006",
+  "doi": "10.1109/TNN.2006.873278",
+  "pmid": "16722178"
+ },
+ "H2": {
+  "a": "Chen H et al.",
+  "t": "Real-time simulation of biologically realistic stochastic neurons in VLSI",
+  "j": "IEEE Trans Neural Netw",
+  "y": "2010",
+  "doi": "10.1109/TNN.2010.2049028",
+  "pmid": "20570768"
+ },
+ "H3": {
+  "a": "Lin YP et al.",
+  "t": "An implantable microsystem for long-term study on the mechanism of deep brain stimulation",
+  "j": "2013 IEEE Biomedical Circuits and Systems Conference (BioCAS)",
+  "y": "2013",
+  "doi": "10.1109/BIOCAS.2013.6679692"
+ },
+ "H4": {
+  "a": "Lin YP et al.",
+  "t": "A Battery-Less, Implantable Neuro-Electronic Interface for Studying the Mechanisms of Deep Brain Stimulation in Rat Models",
+  "j": "IEEE Trans Biomed Circuits Syst",
+  "y": "2016",
+  "doi": "10.1109/TBCAS.2015.2403282",
+  "pmid": "25838526"
+ },
+ "H5": {
+  "a": "Chen H et al.",
+  "t": "Development of a Multisite, Closed-loop Neuromodulator for the Theranosis of Neural Degenerative Diseases",
+  "j": "2018 IEEE Symposium on VLSI Technology",
+  "y": "2018",
+  "doi": "10.1109/VLSIT.2018.8510647"
+ },
+ "H6": {
+  "a": "Chen YC et al.",
+  "t": "Two-Dimensional Multiply-Accumulator for Classification of Neural Signals",
+  "j": "IEEE Access",
+  "y": "2018",
+  "doi": "10.1109/ACCESS.2018.2814625"
+ },
+ "H7": {
+  "a": "Chen YC et al.",
+  "t": "Optimization and Implementation of Wavelet-based Algorithms for Detecting High-voltage Spindles in Neuron Signals",
+  "j": "ACM Trans Embed Comput Syst",
+  "y": "2019",
+  "doi": "10.1145/3329864"
+ },
+ "H8": {
+  "a": "Perumal R et al.",
+  "t": "A Computationally-Efficient, Online-Learning Algorithm for Detecting High-Voltage Spindles in the Parkinsonian Rats",
+  "j": "Ann Biomed Eng",
+  "y": "2020",
+  "doi": "10.1007/s10439-020-02680-0",
+  "pmid": "33200261"
+ },
+ "H9": {
+  "a": "Perumal R et al.",
+  "t": "High-precision and efficient suppression of pathological brain activity in Parkinsonian rats via a closed-loop deep brain stimulation approach",
+  "j": "Deep Brain Stimulation",
+  "y": "2025",
+  "doi": "10.1016/j.jdbs.2025.06.001"
+ },
+ "H10": {
+  "a": "Hsu WY et al.",
+  "t": "Design Considerations for Implantable Neural Circuits and Systems",
+  "j": "Handbook of Neuroengineering (Springer)",
+  "y": "2023",
+  "doi": "10.1007/978-981-16-5540-1_19"
+ },
+ "H11": {
+  "a": "Chen YC et al.",
+  "t": "An active, flexible carbon nanotube microelectrode array for recording electrocorticograms",
+  "j": "J Neural Eng",
+  "y": "2011",
+  "doi": "10.1088/1741-2560/8/3/034001",
+  "pmid": "21474876"
+ },
+ "H12": {
+  "a": "Chang CH et al.",
+  "t": "A CMOS neuroelectronic interface based on two-dimensional transistor arrays with monolithically-integrated circuitry",
+  "j": "Biosens Bioelectron",
+  "y": "2009",
+  "doi": "10.1016/j.bios.2008.09.007",
+  "pmid": "18951013"
+ },
+ "P1": {
+  "a": "Liu P et al.",
+  "t": "Sonogenetic control of multiplexed genome regulation and base editing",
+  "j": "Nature Communications",
+  "y": "2023",
+  "doi": "10.1038/s41467-023-42249-8",
+  "pmid": "37852951"
+ },
+ "P2": {
+  "a": "Liu P et al.",
+  "t": "Electrophysiology, Unplugged: Imaging Membrane Potential with Fluorescent Indicators",
+  "j": "Accounts of Chemical Research",
+  "y": "2020",
+  "doi": "10.1021/acs.accounts.9b00514",
+  "pmid": "31834772"
+ },
+ "P3": {
+  "a": "Liu P et al.",
+  "t": "Fluorogenic Targeting of Voltage-Sensitive Dyes to Neurons",
+  "j": "Journal of the American Chemical Society",
+  "y": "2017",
+  "doi": "10.1021/jacs.7b07047",
+  "pmid": "29154543"
+ },
+ "P4": {
+  "a": "Grenier V et al.",
+  "t": "Spying on Neuronal Membrane Potential with Genetically Targetable Voltage Indicators",
+  "j": "Journal of the American Chemical Society",
+  "y": "2019",
+  "doi": "10.1021/jacs.8b11997",
+  "pmid": "30628785"
+ },
+ "P5": {
+  "a": "Ortiz G et al.",
+  "t": "Synthesis of Sulfonated Carbofluoresceins for Voltage Imaging",
+  "j": "Journal of the American Chemical Society",
+  "y": "2019",
+  "doi": "10.1021/jacs.9b01261",
+  "pmid": "30978010"
+ },
+ "P6": {
+  "a": "Deal PE et al.",
+  "t": "Covalently Tethered Rhodamine Voltage Reporters for High Speed Functional Imaging in Brain Tissue",
+  "j": "Journal of the American Chemical Society",
+  "y": "2020",
+  "doi": "10.1021/jacs.9b12265",
+  "pmid": "31829585"
+ },
+ "P7": {
+  "a": "Ortiz G et al.",
+  "t": "A silicon-rhodamine chemical-genetic hybrid for far red voltage imaging from defined neurons in brain slice",
+  "j": "RSC Chemical Biology",
+  "y": "2021",
+  "doi": "10.1039/d1cb00156f",
+  "pmid": "34977574"
+ },
+ "P8": {
+  "a": "Wu Y et al.",
+  "t": "Ultrasound Control of Genomic Regulatory Toolboxes for Cancer Immunotherapy",
+  "j": "Nature Communications",
+  "y": "2024",
+  "doi": "10.1038/s41467-024-54477-7",
+  "pmid": "39617755"
+ },
+ "P9": {
+  "a": "Ibsen S et al.",
+  "t": "Sonogenetics is a non-invasive approach to activating neurons in Caenorhabditis elegans",
+  "j": "Nature Communications",
+  "y": "2015",
+  "doi": "10.1038/ncomms9264",
+  "pmid": "26372413"
+ },
+ "P10": {
+  "a": "Wang H-C et al.",
+  "t": "Genetically encoded mediators for sonogenetics and their applications in neuromodulation",
+  "j": "Frontiers in Cellular Neuroscience",
+  "y": "2023",
+  "doi": "10.3389/fncel.2023.1326279",
+  "pmid": "38188668"
+ },
+ "V1": {
+  "a": "Duru J et al.",
+  "t": "Engineered Biological Neural Networks on High Density CMOS Microelectrode Arrays",
+  "j": "Frontiers in Neuroscience",
+  "y": "2022",
+  "doi": "10.3389/fnins.2022.829884",
+  "pmid": "35264928"
+ },
+ "V2": {
+  "a": "Girardin S et al.",
+  "t": "Topologically controlled circuits of human iPSC-derived neurons for electrophysiology recordings",
+  "j": "Lab on a Chip",
+  "y": "2022",
+  "doi": "10.1039/d1lc01110c",
+  "pmid": "35253810"
+ },
+ "V3": {
+  "a": "Ihle SJ et al.",
+  "t": "An experimental paradigm to investigate stimulation dependent activity in topologically constrained neuronal networks",
+  "j": "Biosensors and Bioelectronics",
+  "y": "2022",
+  "doi": "10.1016/j.bios.2021.113896",
+  "pmid": "35032845"
+ },
+ "V4": {
+  "a": "Girardin S et al.",
+  "t": "Engineering circuits of human iPSC-derived neurons and rat primary glia",
+  "j": "Frontiers in Neuroscience",
+  "y": "2023",
+  "doi": "10.3389/fnins.2023.1103437",
+  "pmid": "37250404"
+ },
+ "V5": {
+  "a": "Duru J et al.",
+  "t": "Investigation of the input-output relationship of engineered neural networks using high-density microelectrode arrays",
+  "j": "Biosensors and Bioelectronics",
+  "y": "2023",
+  "doi": "10.1016/j.bios.2023.115591",
+  "pmid": "37634421"
+ },
+ "V6": {
+  "a": "Vulić K et al.",
+  "t": "Impact of microchannel width on axons for brain-on-chip applications",
+  "j": "Lab on a Chip",
+  "y": "2024",
+  "doi": "10.1039/d4lc00440j",
+  "pmid": "39440578"
+ },
+ "V7": {
+  "a": "Küchler J et al.",
+  "t": "Engineered biological neuronal networks as basic logic operators",
+  "j": "Frontiers in Computational Neuroscience",
+  "y": "2025",
+  "doi": "10.3389/fncom.2025.1559936",
+  "pmid": "40357001"
+ },
+ "V8": {
+  "a": "Amos G et al.",
+  "t": "An integrated in vitro platform and biophysical modeling approach for studying synaptic transmission in isolated neuronal pairs",
+  "j": "iScience",
+  "y": "2026",
+  "doi": "10.1016/j.isci.2026.115488",
+  "pmid": "42016309"
+ },
+ "V9": {
+  "a": "Maurer B et al.",
+  "t": "A Water Compartment Cell Culture Lid Enables Stable Longitudinal Recording of Neuronal Networks In Vitro",
+  "j": "Advanced Science",
+  "y": "2026",
+  "doi": "10.1002/advs.78463",
+  "pmid": "42977542"
+ },
+ "V10": {
+  "a": "Maurer B et al.",
+  "t": "Inkube: an all-in-one solution for neuron culturing, electrophysiology, and fluidic exchange",
+  "j": "Lab on a Chip",
+  "y": "2026",
+  "doi": "10.1039/d5lc00971e",
+  "pmid": "41766565"
+ },
+ "V11": {
+  "a": "Clément BF et al.",
+  "t": "An in vitro platform for characterizing axonal electrophysiology of individual human iPSC-derived nociceptors",
+  "j": "Biosensors and Bioelectronics",
+  "y": "2025",
+  "doi": "10.1016/j.bios.2025.117418",
+  "pmid": "40215890"
+ },
+ "V13": {
+  "a": "Amos G et al.",
+  "t": "Progressive neuronal network reorganisation in glioblastoma drives pathological activity in vitro",
+  "j": "bioRxiv",
+  "y": "2026",
+  "doi": "10.64898/2026.07.16.738125",
+  "pre": true
+ },
+ "V14": {
+  "a": "Maurer B et al.",
+  "t": "A reinforcement learning framework for goal-directed stimulation of engineered neuronal networks",
+  "j": "bioRxiv（v2 2026-10-16）",
+  "y": "2026",
+  "doi": "10.64898/2026.04.14.718383",
+  "pre": true
+ },
+ "V15": {
+  "a": "Nakatsuka N et al.",
+  "t": "Sensing serotonin secreted from human serotonergic neurons using aptamer-modified nanopipettes",
+  "j": "Molecular Psychiatry",
+  "y": "2021",
+  "doi": "10.1038/s41380-021-01066-5",
+  "pmid": "33767349"
+ },
+ "V16": {
+  "a": "Frutiger A et al.",
+  "t": "Nonspecific Binding-Fundamental Concepts and Consequences for Biosensing Applications",
+  "j": "Chemical Reviews",
+  "y": "2021",
+  "doi": "10.1021/acs.chemrev.1c00044",
+  "pmid": "34105942"
+ },
+ "V17": {
+  "a": "Amos G et al.",
+  "t": "Engineering an in vitro retinothalamic nerve model",
+  "j": "Frontiers in Neuroscience",
+  "y": "2024",
+  "doi": "10.3389/fnins.2024.1396966",
+  "pmid": "38835836"
+ },
+ "V18": {
+  "a": "Mateus JC et al.",
+  "t": "Nanoscale Patterning of In Vitro Neuronal Circuits",
+  "j": "ACS Nano",
+  "y": "2022",
+  "doi": "10.1021/acsnano.1c10750",
+  "pmid": "35404570"
+ }
+}
+};
+
+/* =====================================================================
+   App
+   ===================================================================== */
+(function () {
+  "use strict";
+  const $ = (s, el) => (el || document).querySelector(s);
+  const esc = (s) => String(s == null ? "" : s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  const ext = (u, t, icon) => `<a href="${esc(u)}" target="_blank" rel="noopener">${icon ? `<i class="fas ${icon}" aria-hidden="true"></i>` : ""}${esc(t)}</a>`;
+  const REFS = DATA.refs;
+  const spById = Object.fromEntries(DATA.speakers.map((s) => [s.id, s]));
+  const themeById = Object.fromEntries(DATA.themes.map((t) => [t.id, t]));
+
+  function citeHtml(text) {
+    return esc(text).replace(/\[([A-Z]+\d+)\]/g, (m, id) => REFS[id] ? `<a class="cite" href="#ref-${id}" title="${esc(REFS[id].t)}">[${id}]</a>` : m);
+  }
+  function paraHtml(text) { return text.split("\n\n").map((p) => `<p class="summary">${citeHtml(p)}</p>`).join(""); }
+  function refLink(r) {
+    if (r.doi) return `https://doi.org/${r.doi}`;
+    if (r.pmid) return `https://pubmed.ncbi.nlm.nih.gov/${r.pmid}/`;
+    return r.url || "";
+  }
+  function refBody(r) {
+    const link = refLink(r);
+    const ids = [r.doi ? `DOI ${r.doi}` : "", r.pmid ? `PMID ${r.pmid}` : ""].filter(Boolean).join(" · ");
+    return `${esc(r.a)} <em>${esc(r.t)}</em>. ${esc(r.j)}${r.y ? ". " + esc(r.y) : ""}. ` +
+      (r.pre ? `<span class="tag pre">預印本，未經同儕審查</span> ` : "") +
+      (link ? `<a href="${esc(link)}" target="_blank" rel="noopener">${esc(ids || "連結")}</a>` : "");
+  }
+
+  /* ---- header ---- */
+  const M = DATA.meta;
+  document.title = "ISTBM 2026 會前研究儀表板 | 朱國大 醫師";
+  $("#eyebrow").textContent = "2026 / 12 / 12 · ISTBM 2026 · PRE-MEETING STUDY GUIDE";
+  $("#h-title").textContent = M.title;
+  $("#h-sub").textContent = `2026-12-12（六）｜${M.venue}｜主題：${M.theme}`;
+  $("#h-meta").innerHTML =
+    `<div class="meta-item"><strong>日期</strong>${esc(M.date)}（週六）09:00–16:00</div>` +
+    `<div class="meta-item"><strong>地點</strong>${esc(M.venue)}</div>` +
+    `<div class="meta-item"><strong>主題 THEME</strong>${esc(M.theme)}</div>` +
+    `<div class="meta-item"><strong>官方資訊</strong><a href="${esc(M.official)}" target="_blank" rel="noopener">${esc(M.official)}</a></div>`;
+  $("#h-by").innerHTML = `<strong>${esc(M.byline.split(" · ")[0])}</strong><br>${esc(M.byline.split(" · ")[1])}`;
+  $("#h-notice").innerHTML = '<i class="fas fa-circle-info" aria-hidden="true"></i>' + esc(M.notice).replace(esc(M.official), '<a href="' + esc(M.official) + '" target="_blank" rel="noopener">' + esc(M.official) + '</a>');
+  $("#f-unofficial").innerHTML = `${esc("本頁為個人會前學習筆記，非 ISTBM／CTBM／成大官方內容，亦未使用其標誌。官方議程與最新資訊請見")} <a href="${esc(M.official)}" target="_blank" rel="noopener">${esc(M.official)}</a>。`;
+  $("#f-asof").textContent = `資料整理日期：${M.asOf}。預印本文獻皆標示「預印本，未經同儕審查」；講者簡歷與單位以官方頁面為準。`;
+
+  /* ---- agenda ---- */
+  $("#timeline").innerHTML = DATA.agenda.map((a) => {
+    const inner = `<span class="tl-time">${esc(a.time)}</span><span><span class="tl-sess">${esc(a.session)}</span><br><span class="tl-title">${esc(a.title)}</span>` +
+      (a.sp ? `<br><span class="tl-who">${esc(spById[a.sp].name)}${a.mod ? " · 主持：" + esc(a.mod) : ""}</span>` : "") + `</span>`;
+    return `<li class="tl-item ${esc(a.type === "talk" ? "talk" : a.type)}">` +
+      (a.sp ? `<a class="tl-card" href="#sp-${esc(a.sp)}" data-jump="${esc(a.sp)}" aria-label="${esc(a.time + " " + a.title + "，跳至講者卡片")}">${inner}</a>` : `<div class="tl-card">${inner}</div>`) + `</li>`;
+  }).join("");
+
+  /* ---- speaker cards ---- */
+  function paperHtml(id, notes) {
+    const r = REFS[id]; if (!r) return "";
+    return `<li class="paper"><a class="cite" href="#ref-${id}" style="vertical-align:baseline">[${id}]</a> ${refBody(r)}${notes && notes[id] ? `<span class="note">${esc(notes[id])}</span>` : ""}</li>`;
+  }
+  function cardHtml(s) {
+    const tags = s.themes.map((t) => `<span class="tag" style="border-color:${themeById[t].color}55;color:${themeById[t].color}">${esc(themeById[t].zh)}</span>`).join("");
+    const links = s.links.length
+      ? s.links.map((l) => ext(l.u, l.t, "fa-arrow-up-right-from-square")).join("")
+      : "";
+    return `<article class="scard" id="sp-${s.id}" data-id="${s.id}" aria-labelledby="n-${s.id}">
+      <div class="sc-head">
+        <div class="sc-av" aria-hidden="true">${esc(s.initials)}</div>
+        <div class="sc-id">
+          <h3 class="sc-name" id="n-${s.id}">${esc(s.name)}${s.zh ? `<span class="zh">${esc(s.zh)}</span>` : ""}</h3>
+          <div class="sc-aff">${esc(s.aff)}${s.affNote ? `<br><span class="todo">${esc(s.affNote)}</span>` : ""}</div>
+          <div class="sc-talk">${esc(s.talk)}</div>
+          ${s.talk2 ? `<div class="sc-talk" style="font-weight:400;color:var(--text-sec)">${esc(s.talk2)}</div>` : ""}
+          <div class="sc-sess"><span class="mono">${esc(s.session)}</span> · 主持：${esc(s.moderator)}</div>
+          <div style="margin-top:8px">${tags}</div>
+          ${links ? `<div class="sc-links">${links}</div>` : ""}
+          ${s.note ? `<p style="font-size:0.84rem;margin-top:8px;color:var(--text-dim)">${esc(s.note)}</p>` : ""}
+        </div>
+      </div>
+      <button class="toggle" type="button" aria-expanded="false" aria-controls="b-${s.id}"><span>展開：會前預讀、重點論文、提問與術語</span><i class="fas fa-chevron-down" aria-hidden="true"></i></button>
+      <div class="sc-body" id="b-${s.id}" hidden>
+        <h3>會前預讀 Lecture Summary</h3>
+        <span class="label"><i class="fas fa-book-open" aria-hidden="true"></i> 會前預讀：依已發表文獻整理，非講者內容</span>
+        ${s.safety ? `<div class="callout">${citeHtml(s.safety.replace(/<\/?strong>/g, "")).replace(/^([^：]+：)/, "<strong>$1</strong>")}</div>` : ""}
+        ${paraHtml(s.summary)}
+        <h3>重點論文 Key papers</h3>
+        <ul class="plain">${s.papers.map((id) => paperHtml(id, s.paperNotes)).join("")}</ul>
+        <h3>想問講者的問題 Questions to ask</h3>
+        <ol class="plain">${s.questions.map((q) => `<li>${citeHtml(q)}</li>`).join("")}</ol>
+        <h3>術語 Glossary</h3>
+        <div class="gloss">${s.glossary.map((g) => `<span><b>${esc(g[0])}</b> · ${esc(g[1])}</span>`).join("")}</div>
+      </div>
+    </article>`;
+  }
+  $("#cards").innerHTML = DATA.speakers.map(cardHtml).join("");
+
+  const state = { theme: null, q: "" };
+  const haystack = {};
+  DATA.speakers.forEach((s) => {
+    haystack[s.id] = [s.name, s.zh, s.aff, s.talk, s.talk2, s.session, s.moderator, s.summary, s.questions.join(" "),
+      s.glossary.map((g) => g.join(" ")).join(" "), s.papers.map((p) => REFS[p] ? REFS[p].t + " " + REFS[p].a : "").join(" "),
+      s.themes.map((t) => themeById[t].zh + " " + themeById[t].en).join(" ")].join(" ").toLowerCase();
+  });
+
+  function apply() {
+    const q = state.q.trim().toLowerCase();
+    let n = 0;
+    DATA.speakers.forEach((s) => {
+      const okT = !state.theme || s.themes.includes(state.theme);
+      const okQ = !q || q.split(/\s+/).every((w) => haystack[s.id].includes(w));
+      const show = okT && okQ;
+      $("#sp-" + s.id).hidden = !show;
+      if (show) n++;
+    });
+    $("#count").textContent = `顯示 ${n} / ${DATA.speakers.length} 位講者` + (state.theme ? `｜主題：${themeById[state.theme].zh}` : "") + (q ? `｜關鍵字：${state.q.trim()}` : "");
+    $("#empty").hidden = n > 0;
+    document.querySelectorAll("#theme-chips .chip").forEach((c) => c.setAttribute("aria-pressed", String(c.dataset.theme === state.theme)));
+    document.querySelectorAll("#theme-svg .node").forEach((c) => c.setAttribute("aria-pressed", String(c.dataset.theme === state.theme)));
+    document.querySelectorAll("#theme-svg .node-ring").forEach((r) => {
+      const on = r.parentNode.dataset.theme === state.theme;
+      r.setAttribute("fill-opacity", on ? "0.38" : state.theme ? "0.07" : "0.16");
+    });
+  }
+  function setTheme(id) { state.theme = state.theme === id ? null : id; apply(); }
+
+  /* ---- theme chips + SVG ---- */
+  $("#theme-chips").innerHTML = DATA.themes.map((t) => `<button class="chip" type="button" data-theme="${t.id}" aria-pressed="false"><span class="dot" style="background:${t.color}"></span>${esc(t.zh)}<small style="color:var(--text-dim)">${esc(t.en)}</small></button>`).join("");
+  document.querySelectorAll("#theme-chips .chip").forEach((c) => c.addEventListener("click", () => setTheme(c.dataset.theme)));
+
+  /* split a long English label into two balanced lines (never truncate) */
+  function splitEn(s) {
+    if (s.length <= 24) return [s];
+    const w = s.split(" "); let best = 1, bd = 1e9;
+    for (let i = 1; i < w.length; i++) { const d = Math.abs(w.slice(0, i).join(" ").length - w.slice(i).join(" ").length); if (d < bd) { bd = d; best = i; } }
+    return [w.slice(0, best).join(" "), w.slice(best).join(" ")];
+  }
+  (function buildSvg() {
+    const cx = 380, cy = 225, R = 150, rx = 112;
+    let g = `<defs><radialGradient id="hub" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#162248"/><stop offset="1" stop-color="#0d1533"/></radialGradient></defs>`;
+    const pts = DATA.themes.map((t, i) => {
+      const a = -Math.PI / 2 + (i * 2 * Math.PI) / DATA.themes.length;
+      return { t, x: cx + Math.cos(a) * (R + 62) * 1.25, y: cy + Math.sin(a) * (R + 10) };
+    });
+    pts.forEach((p) => { g += `<line x1="${cx}" y1="${cy}" x2="${p.x.toFixed(1)}" y2="${p.y.toFixed(1)}" stroke="${p.t.color}" stroke-opacity="0.35" stroke-width="1.5" stroke-dasharray="4 5"/>`; });
+    g += `<circle cx="${cx}" cy="${cy}" r="52" fill="url(#hub)" stroke="rgba(77,217,207,0.4)"/><text x="${cx}" y="${cy - 4}" text-anchor="middle" fill="#4dd9cf" font-size="14" font-weight="700" font-family="Inter,sans-serif">ISTBM</text><text x="${cx}" y="${cy + 14}" text-anchor="middle" fill="#8ba8c4" font-size="11" font-family="Inter,sans-serif">2026</text>`;
+    pts.forEach((p) => {
+      const who = DATA.speakers.filter((s) => s.themes.includes(p.t.id));
+      const enL = splitEn(p.t.en);
+      const label = `${p.t.zh}（${p.t.en}），${who.length} 位講者：${who.map((s) => s.name).join("、")}`;
+      g += `<g class="node" data-theme="${p.t.id}" role="button" tabindex="0" aria-pressed="false" aria-label="${esc(label)}">
+        <ellipse class="node-ring" cx="${p.x.toFixed(1)}" cy="${p.y.toFixed(1)}" rx="${rx - 12}" ry="46" fill="${p.t.color}" fill-opacity="0.16" stroke="${p.t.color}" stroke-width="1.6"/>
+        <text class="zh" x="${p.x.toFixed(1)}" y="${(p.y - (enL[1] ? 14 : 8)).toFixed(1)}" text-anchor="middle">${esc(p.t.zh)}</text>
+        <text class="en" x="${p.x.toFixed(1)}" y="${(p.y + (enL[1] ? 5 : 7)).toFixed(1)}" text-anchor="middle">${esc(enL[0])}</text>${enL[1] ? `<text class="en" x="${p.x.toFixed(1)}" y="${(p.y + 20).toFixed(1)}" text-anchor="middle">${esc(enL[1])}</text>` : ""}
+        <text class="cnt" x="${p.x.toFixed(1)}" y="${(p.y + (enL[1] ? 36 : 25)).toFixed(1)}" text-anchor="middle">${who.map((s) => s.initials).join(" · ")}</text>
+      </g>`;
+    });
+    $("#theme-svg").innerHTML = g;
+    document.querySelectorAll("#theme-svg .node").forEach((n) => {
+      n.addEventListener("click", () => setTheme(n.dataset.theme));
+      n.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); setTheme(n.dataset.theme); } });
+    });
+  })();
+
+  /* ---- expand / collapse ---- */
+  function setOpen(card, open) {
+    const b = $(".toggle", card), body = $(".sc-body", card);
+    b.setAttribute("aria-expanded", String(open));
+    $("span", b).textContent = open ? "收合" : "展開：會前預讀、重點論文、提問與術語";
+    body.hidden = !open;
+  }
+  document.querySelectorAll(".scard").forEach((c) => $(".toggle", c).addEventListener("click", () => setOpen(c, $(".toggle", c).getAttribute("aria-expanded") !== "true")));
+  const expBtn = $("#expand-all");
+  expBtn.addEventListener("click", () => {
+    const open = expBtn.getAttribute("aria-pressed") !== "true";
+    expBtn.setAttribute("aria-pressed", String(open));
+    $("span", expBtn).textContent = open ? "全部收合" : "全部展開";
+    document.querySelectorAll(".scard").forEach((c) => setOpen(c, open));
+  });
+  $("#q").addEventListener("input", (e) => { state.q = e.target.value; apply(); });
+  $("#reset").addEventListener("click", () => { state.theme = null; state.q = ""; $("#q").value = ""; apply(); });
+
+  /* ---- jump from agenda ---- */
+  function jump(id) {
+    if (state.theme || state.q) { state.theme = null; state.q = ""; $("#q").value = ""; apply(); }
+    const card = $("#sp-" + id); if (!card) return;
+    setOpen(card, true);
+    card.scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "start" });
+    card.classList.remove("flash"); void card.offsetWidth; card.classList.add("flash");
+    const h = $(".sc-name", card); h.setAttribute("tabindex", "-1"); h.focus({ preventScroll: true });
+    history.replaceState(null, "", "#sp-" + id);
+  }
+  document.querySelectorAll("[data-jump]").forEach((a) => a.addEventListener("click", (e) => { e.preventDefault(); jump(a.dataset.jump); }));
+
+  /* ---- related, moderators ---- */
+  $("#related-grid").innerHTML = DATA.related.map((r) => `<div class="card"><h3>${esc(r.name)}</h3><div class="aff">${esc(r.aff)}</div><p>${citeHtml(r.text)}</p><p style="margin-top:8px">${r.links.map((l) => ext(l.t === "" ? l.u : l.u, l.t, "fa-arrow-up-right-from-square")).join(" &nbsp;·&nbsp; ")}</p><p style="margin-top:8px;font-size:0.82rem"><a href="#sp-${esc(r.attach)}" data-jump="${esc(r.attach)}">→ 連結至 ${esc(spById[r.attach].name)} 講者卡片</a></p></div>`).join("");
+  $("#mod-list").innerHTML = DATA.moderators.map((m) => `<li><strong>${esc(m.name)}</strong>${esc(m.aff)} · ${esc(m.sessions)}</li>`).join("");
+  document.querySelectorAll("#related-grid [data-jump]").forEach((a) => a.addEventListener("click", (e) => { e.preventDefault(); jump(a.dataset.jump); }));
+
+  /* ---- kidney-brain ---- */
+  const KB = DATA.kidneyBrain;
+  const kbRefs = (rs) => (rs || []).map((id) => `<a class="cite" href="#ref-${id}">[${id}]</a>`).join("");
+  $("#kb").innerHTML = `<span class="own"><i class="fas fa-user-doctor" aria-hidden="true"></i> 作者視角（朱國大 醫師）· 非講者內容</span>
+    <p style="color:var(--text)">${esc(KB.lead)}</p>
+    <div class="kb-cols">
+      <div class="kb-col"><h3><i class="fas fa-flask" aria-hidden="true"></i> 已有的證據（附出處）</h3><ul class="plain" style="list-style:none;padding:0">${KB.evidence.map((e) => `<li><span class="ev">${esc(e.tag)}</span>${esc(e.text)} ${kbRefs(e.refs)}</li>`).join("")}</ul></div>
+      <div class="kb-col hyp"><h3><i class="fas fa-lightbulb" aria-hidden="true"></i> 我們的假說（尚未驗證）</h3><ul class="plain" style="list-style:none;padding:0">${KB.hypotheses.map((e) => `<li><span class="ev">${esc(e.tag)}</span>${esc(e.text)}</li>`).join("")}</ul></div>
+    </div>
+    <div class="callout gold" style="margin-top:18px">${esc(KB.limits)}</div>`;
+
+  /* ---- post meeting ---- */
+  const P = DATA.postMeeting;
+  $("#post-box").innerHTML = `<p><span class="tag pre">${esc(P.status)}</span></p><p style="margin-top:8px">${esc(P.note)}</p>` +
+    (P.items.length ? `<ul class="plain" style="margin-top:12px">${P.items.map((i) => `<li><strong>${esc(i.date)}</strong> ${esc(i.title)}：${esc(i.text)}</li>`).join("")}</ul>` : "");
+
+  /* ---- references ---- */
+  const groups = [
+    ["S", "Opening / Closing Remarks（沈孟儒；官方網頁與論文）"], ["V", "Keynote I（Vörös）"], ["C", "Session I（C.-C. Chen）"],
+    ["W", "Session II（Wen）：講者論文"], ["F", "Session II（Wen）：領域背景文獻（非講者作品）"], ["L", "Keynote II（Liebeskind）"],
+    ["K", "Session III（Koo）"], ["P", "Session IV（Pei Liu）"], ["H", "Session V（Hsin Chen）"], ["KB", "腎–腦軸"]
+  ];
+  const idKey = (id) => id.match(/^[A-Z]+/)[0];
+  $("#ref-list").innerHTML = groups.map(([k, name]) => {
+    const ids = Object.keys(REFS).filter((id) => idKey(id) === k).sort((a, b) => parseInt(a.replace(/\D/g, "")) - parseInt(b.replace(/\D/g, "")));
+    if (!ids.length) return "";
+    return `<h3>${esc(name)}</h3><ol>${ids.map((id) => `<li id="ref-${id}"><span class="rid">${id}</span>${refBody(REFS[id])}</li>`).join("")}</ol>`;
+  }).join("");
+
+  apply();
+  if (location.hash.startsWith("#sp-")) { const id = location.hash.slice(4); if (spById[id]) setTimeout(() => jump(id), 0); }
+})();
+</script>
+</body>
+</html>
