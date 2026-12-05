@@ -180,7 +180,7 @@ code {
 
 <p>模型像推理核心；harness 則像作業系統，負責工具調度、記憶、排程、安全邊界與容錯。Windows 上的 20 個坑，表面上是安裝問題，實際上是在配置一套能讓 agent 真正工作的外殼。</p>
 
-<h2>一、安裝層：不要把 Linux 指令硬搬到 Windows</h2>
+<h2>安裝層：不要把 Linux 指令硬搬到 Windows</h2>
 
 <p>安裝階段最常見的卡點，是把錯誤歸因到 Hermes 本身。實際上，很多狀況只是 Windows 語境沒有被轉換好。例如 <code>sudo</code>、<code>systemd</code>、某些 shell 串接語法，在 Windows 上不是不能做，而是要換成 PowerShell 與相對應的啟動方式。</p>
 
@@ -190,7 +190,7 @@ code {
   <strong>安裝層的心法：</strong>看到文件裡出現 <code>sudo</code>、<code>systemd</code>、背景服務或自動啟動時，先停一下，把它翻譯成 Windows 上實際可控的操作。這通常比反覆重裝更省時間。
 </div>
 
-<h2>二、模型層：改 Main Model 只是第一步</h2>
+<h2>模型層：改 Main Model 只是第一步</h2>
 
 <p>第二層是模型路由。為了控制成本或測試免費模型，很多人會把預設模型改成 Gemini 或 OpenRouter 上的 free model。問題是，Hermes 不只用一個 Main Model。它還可能在 summarization、triage、compression、vision、MCP routing 等 auxiliary tasks 中呼叫其他模型。</p>
 
@@ -215,7 +215,7 @@ code {
 </table>
 </div>
 
-<h2>三、工作流層：Dashboard 是儀表板，對話才是主軸</h2>
+<h2>工作流層：Dashboard 是儀表板，對話才是主軸</h2>
 
 <p>第三層是最容易被誤解的地方。Dashboard 看起來像一般 SaaS 產品，所以直覺上會想在上面按按鈕、建任務、Run now。但 Hermes 的任務回報不是單純的 UI 狀態，它牽涉到「任務從哪裡被觸發」以及「結果要回到哪個 channel」。</p>
 
@@ -230,13 +230,13 @@ code {
   <strong>工作流層的心法：</strong>如果你在 Dashboard 點到第三次仍然不成功，先不要繼續點。回到 Telegram 或 CLI，用自然語言建立任務，讓 agent 自己處理參數與回報路徑。
 </div>
 
-<h2>四、資料來源：指定 API，不要只說搜尋網路</h2>
+<h2>資料來源：指定 API，不要只說搜尋網路</h2>
 
 <p>當我把 Hermes 用在每日研究 brief 時，另一個重要教訓是資料來源。若只是要求 agent「搜尋最新 AI 或醫學消息」，輸出品質會受模型能力與搜尋工具影響，甚至可能產生看似合理但不能驗證的連結。</p>
 
 <p>比較可靠的做法，是直接指定資料來源與 API endpoint。例如醫學文獻可以用 PubMed E-utilities，預印本可以用 arXiv API，新聞或產品更新則限定 RSS 或官方來源。這樣 agent 的任務就從「憑空搜尋」變成「依照明確來源抓取、整理、回報」。對醫療與研究工作流來說，這個差異非常重要。</p>
 
-<h2>五、從本機 Hermes 到雲端自動化</h2>
+<h2>從本機 Hermes 到雲端自動化</h2>
 
 <p>Hermes 的本機部署讓我看清楚 agent workflow 的結構：觸發、抓取、整理、回報、記錄。不過，如果目標是每天固定時間推送研究 brief，本機 Windows 電腦必須長開，就是一個現實限制。因此，我後來把穩定推播的版本轉成 Google Apps Script。</p>
 

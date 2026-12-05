@@ -69,11 +69,11 @@ td .up{color:var(--green);font-weight:600}td .warn{color:var(--gold);font-weight
     <div class="keywords"><b>Keywords:</b> literature review · agentic AI · MeSH · information retrieval · digital biomarkers · aging · personal knowledge management</div>
   </div>
 
-  <h2 class="sec">1. Introduction</h2>
+  <h2 class="sec">Introduction</h2>
   <p>Personal knowledge management (PKM) has three maturity levels [1]. Level 1 is storage: notes exist to be found again. Level 2 is a thinking partner: notes link and generate internal feedback. Level 3 is model revision: an output is shipped into the world, and reality answers back. Most literature-review workflows — and most tools that automate them — never leave Level 1. They retrieve; they do not force a decision, and so they do not change one.</p>
   <p>A literature review reaches Level 3 only when it terminates in an artefact a busy investigator can act on: a ranked, interpreted, benchmark-anchored digest, not a wall of abstracts. This paper describes a pipeline built around that requirement, separating the <i>mechanical</i> problem (find, de-duplicate, organize) from the <i>judgment</i> problem (score relevance, compare to the field standard, decide what matters). We then use a concrete topic to measure a trade-off that governs any such system: the tension between recall (missing nothing) and precision (surfacing only what is relevant).</p>
 
-  <h2 class="sec">2. System design</h2>
+  <h2 class="sec">System design</h2>
   <p>The pipeline is a small command-line engine (the mechanical layer) driven by an agent that supplies the judgment layer. The stages are:</p>
   <pre>search  →  dedup  →  screen  →  synthesize  →  export
 (PubMed/arXiv/vault)  (DOI→title)  (criteria)  (digest)   (workbook, chart, citations)</pre>
@@ -114,19 +114,19 @@ td .up{color:var(--green);font-weight:600}td .warn{color:var(--gold);font-weight
     <div class="caption">Figure 1. The engine is deterministic and reproducible; the agent supplies judgment. Separating the two lets the same corpus be re-scored under different criteria without re-querying.</div>
   </div>
 
-  <h3 class="sub">2.1 The mechanical engine</h3>
+  <h3 class="sub">The mechanical engine</h3>
   <p>Each source implements a common interface returning a list of records; adding a source is a drop-in. De-duplication keys on DOI when present, else a normalized title hash, and prefers the richer record on collision. Screening marks each record <i>include</i>, <i>exclude</i>, or <i>needs-review</i>. Every network call has an explicit timeout, and a single source failing (a timeout, a parse error) never aborts the others — it is reported and its results are empty. This graceful-degradation rule is a hard design constraint: a missing API key or vault path silently disables that capability rather than crashing the run.</p>
 
-  <h3 class="sub">2.2 The judgment layer</h3>
+  <h3 class="sub">The judgment layer</h3>
   <p>On top of the screened corpus, the agent assigns a 0–100 relevance score (High ≥85 / Medium 60–84 / Low &lt;60), extracts the headline quantitative result, and — critically — places every number next to a field-standard benchmark, stating whether it is above, at, or below and by how much. Benchmarks are approximate orientation values drawn from the wider literature and are always labelled as such; the layer never fabricates a statistic, marking absent values "not reported" and flagging them for follow-up.</p>
 
-  <h2 class="sec">3. Methodological contributions</h2>
-  <h3 class="sub">3.1 Per-source query overrides</h3>
+  <h2 class="sec">Methodological contributions</h2>
+  <h3 class="sub">Per-source query overrides</h3>
   <p>Bibliographic databases and preprint servers do not share a query language. A MeSH-tagged Boolean query — e.g. <code>"Wearable Electronic Devices"[MeSH] AND "Aged"[MeSH] AND ("Cognition"[MeSH] OR "Gait"[MeSH])</code> — is high-precision on PubMed but returns essentially nothing on arXiv, which expects free text. The engine therefore accepts a default query plus per-source overrides, so a single de-duplicated run can pair a precise PubMed query with a plain-text arXiv query.</p>
-  <h3 class="sub">3.2 Broad + precise merge</h3>
-  <p>Precision and recall pull in opposite directions, and — as Section 4 shows — a single query cannot maximize both. The engine can merge several prior runs into one de-duplicated corpus, enabling a deliberate strategy: run a wide keyword query for recall and a precise MeSH query for quality, then union them. Screening flags are preserved across the merge.</p>
+  <h3 class="sub">Broad + precise merge</h3>
+  <p>Precision and recall pull in opposite directions, and — as the wearables demonstration below shows — a single query cannot maximize both. The engine can merge several prior runs into one de-duplicated corpus, enabling a deliberate strategy: run a wide keyword query for recall and a precise MeSH query for quality, then union them. Screening flags are preserved across the merge.</p>
 
-  <h2 class="sec">4. Demonstration: wearables in aging neuroscience</h2>
+  <h2 class="sec">Demonstration: wearables in aging neuroscience</h2>
   <p>We ran the pipeline on "wearable devices in aging neuroscience," restricted to 2022 onward, across PubMed and arXiv, under three configurations: a broad keyword query; a precise MeSH query (with a plain arXiv override); and a merge of the two. Precision was audited by a title-level off-topic detector (pediatric, non-aging, or clearly unrelated records) and confirmed manually.</p>
 
   <div class="tbl-wrap">
@@ -165,12 +165,12 @@ td .up{color:var(--green);font-weight:600}td .warn{color:var(--gold);font-weight
 
   <p>Table 2 illustrates the judgment layer's value beyond ranking. The fall-risk model's AUC of 0.967 is, in isolation, the most impressive number in the corpus; the benchmark read flags that with a positive predictive value of 6.25% and six fall events, the AUC is an artefact of class imbalance. Conversely, the highest-value studies (dementia prediction, ActiTect) win not on a single headline number but on external validation — precisely the property a benchmark-aware read is designed to reward.</p>
 
-  <h2 class="sec">5. Discussion</h2>
+  <h2 class="sec">Discussion</h2>
   <p><b>A Level-3 machine.</b> The pipeline is, in PKM terms [1], an engine for reaching Level 3: it forces the review to terminate in shipped artefacts (this paper and its companion post among them) whose claims are exposed to scrutiny. The benchmark layer is the mechanism by which "reality answers back" inside the review itself — a claim that cannot beat its field reference, or that collapses under imbalance, is marked as such before it leaves the pipeline.</p>
   <p><b>Recall–precision is an operating choice, not a fixed property.</b> The demonstration shows both failure modes concretely: keyword search over-recalls (noise), a strict MeSH clause under-recalls (a lost top marker). The merge is not a universal answer but a defensible default when recall matters, provided an explicit judgment layer absorbs the re-admitted noise.</p>
   <p><b>Limitations.</b> (i) Benchmarks are approximate and hand-curated per topic; they orient interpretation but are not themselves systematically derived. (ii) Screening from titles and abstracts inherits their omissions — several headline statistics were "not reported" in the abstract and would require full-text retrieval. (iii) Results are a single-day snapshot of a moving literature; the pipeline is designed for scheduled re-runs, not one-shot completeness. (iv) The off-topic audit is heuristic and title-level. (v) This is a research-tooling report, not a systematic review conducted to PRISMA standards, and its findings about the wearables literature are illustrative rather than exhaustive.</p>
 
-  <h2 class="sec">6. Conclusion</h2>
+  <h2 class="sec">Conclusion</h2>
   <p>Agentic literature review benefits from separating a deterministic mechanical engine from a benchmark-aware judgment layer, and from treating precision and recall as independently controllable via per-source queries and a broad+precise merge. On wearables in aging neuroscience, this combination removed retrieval noise, surfaced stronger evidence, and — through the merge — avoided losing a top marker to an over-strict query, while keeping every interpretive claim anchored to a field reference. The design is offered as a reproducible template for turning literature monitoring into a Level-3, decision-changing practice.</p>
 
   <div class="refs">
