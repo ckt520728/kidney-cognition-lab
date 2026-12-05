@@ -366,7 +366,7 @@ input:checked + .toggle-slider:before { transform:translateX(20px); background:v
   <strong>閱讀提示：</strong>本文包含一個互動模擬器（Section 三），讓你親手操控 J-space 的「廣播」與「切除」，看哪些任務會倒下、哪些任務會存活。
 </div>
 
-<h2>一、J-lens 是什麼？——照進黑箱的微積分工具</h2>
+<h2>J-lens 是什麼？——照進黑箱的微積分工具</h2>
 
 <p>Transformer 語言模型的計算核心是「殘差流」：每一層的輸出都以<em>加法方式</em>疊加到一個共用向量上，最後由 unembedding 矩陣把它翻譯成詞彙機率。問題在於：每一層的計算依賴不同的座標系，中間層的向量直接送入 unembedding 就像把英制尺讀成公制——雖然有讀數，但不可信。</p>
 
@@ -406,7 +406,7 @@ input:checked + .toggle-slider:before { transform:translateX(20px); background:v
 
 <p>「J-space」就是由這些每 token 的 Jacobian 向量張成的子空間——一個<strong>稀疏、低維、可言說</strong>的表示空間，可以被讀取，也可以被寫入。這是這整個研究故事的基礎。</p>
 
-<h2>二、五項功能屬性——J-space 真的像全局工作空間嗎？</h2>
+<h2>五項功能屬性——J-space 真的像全局工作空間嗎？</h2>
 
 <p>全局工作空間理論（GWT，Baars 1988；Dehaene & Naccache 2001）的核心主張是：意識不是大腦的某一個部位，而是一種<em>廣播機制</em>——一小組「贏得競爭」的表示取得進入共用廣播台的資格，並被廣播到原本相互隔離的專門模組。Anthropic 的論文用以下五項屬性來操作化「全局工作空間」，並宣稱 J-space 全部符合：</p>
 
@@ -426,7 +426,7 @@ input:checked + .toggle-slider:before { transform:translateX(20px); background:v
 
 <p>但「廣播」有一個細節值得注意：GWT 的廣播是<em>主動推送</em>（push），而這個實驗所展示的，也可能只是多個下游模組對同一個 J-space 的<em>被動讀取</em>（pull / shared read access）。這兩者在功能上很像，但在機制上不同，目前沒有實驗明確區分這兩種可能。</p>
 
-<h2>三、親手操控：J-space 廣播模擬器</h2>
+<h2>親手操控：J-space 廣播模擬器</h2>
 
 <p>下面的模擬器讓你直觀地看到「J-space 廣播」與「J-space 切除」的效果。左欄是 J-space 當下的概念標籤（可用按鈕切換），右側是四個下游任務。拖動「介入強度」滑桿，觀察座標交換的成功率如何隨強度改變（40% → 53%）；打開「切除 J-space」，注意哪些任務倒下，哪個任務存活。</p>
 
@@ -460,7 +460,7 @@ input:checked + .toggle-slider:before { transform:translateX(20px); background:v
   </div>
 </div>
 
-<h2>四、因果性，不是相關性——換位實驗的讀數與寫入</h2>
+<h2>因果性，不是相關性——換位實驗的讀數與寫入</h2>
 
 <p>可解釋性研究最大的陷阱就是把「相關」誤讀成「因果」。J-space 研究的設計刻意要突破這一點，用了兩種互補的干預方式：</p>
 
@@ -491,7 +491,7 @@ input:checked + .toggle-slider:before { transform:translateX(20px); background:v
   <strong>GWT 的精神在這裡得到最直接的對應：</strong>GWT 預測，拿走共用廣播台，那些需要跨模組整合的「意識性」任務會失敗，而不需要廣播的「前意識」自動任務會保留。切除 J-space 的結果，和這個預測高度吻合。
 </div>
 
-<h2>五、IIT 不是對手——是另一個問題的答案</h2>
+<h2>IIT 不是對手——是另一個問題的答案</h2>
 
 <p>幾乎所有討論 J-space 與意識的文章，都會把它擺在「GWT vs IIT」的框架裡，把這兩個理論當成對立的競爭者，好像 J-space 的發現讓 GWT 得分、讓 IIT 失分。</p>
 
@@ -521,7 +521,7 @@ input:checked + .toggle-slider:before { transform:translateX(20px); background:v
 
 <p>把 J-space 研究呈現為「GWT 勝、IIT 敗」，是誤解了兩個理論所回答的問題域。GWT 問的是功能（access）；IIT 問的是現象（phenomenal）。這不是哪個更「對」的問題，而是它們根本在問不同的事情。</p>
 
-<h2>六、「整合窗格」的類比——有用，但走在數據前面</h2>
+<h2>「整合窗格」的類比——有用，但走在數據前面</h2>
 
 <p>Mudrik、Faivre 與 Koch（2014）的人類意識研究給了這個 AI 故事一個重要的理論框架。他們回顧了「無意識整合」的邊界：無意識能整合簡單算術、低層語義聯結，但整合的<em>範圍</em>有限——空間整合窗格（SIW）、時間整合窗格（TIW）、跨模態整合窗格（MIW）、語義新穎性窗格（SPIW）。意識的特別之處，在於它讓整合可以跨越更大的窗格，並處理真正新穎的跨域聯結（如 McGurk 效應必須有視覺意識才能發生）。</p>
 
@@ -535,7 +535,7 @@ input:checked + .toggle-slider:before { transform:translateX(20px); background:v
   <strong>這是一個值得做的假說，不是已經確立的平行：</strong>如果未來的實驗能做「分級切除 J-space」，並觀察整合範圍如何連續退化，那才能真正把 Mudrik 等人的整合窗格概念移植到 LLM 上。現在的數據支持的是結構形狀的相似，不是量化的等同。
 </div>
 
-<h2>七、功能性情緒向量——行為的因果媒介</h2>
+<h2>功能性情緒向量——行為的因果媒介</h2>
 
 <p>Sofroniew 等（2026）的研究是 J-space 故事的重要伴侶。他們找到了 171 個情緒概念的線性方向向量，在 PCA 分析下，這些方向自發形成了與人類「情感環形模型」（affective circumplex）幾乎一致的效價／喚醒幾何結構——沒有任何明確的情緒標籤在預訓練中施加這個結構。</p>
 
@@ -558,7 +558,7 @@ input:checked + .toggle-slider:before { transform:translateX(20px); background:v
   <strong>關於「情緒」這個詞的使用：</strong>整個研究（包含一級文獻）對「功能性情緒」的描述，始終是「模型在使用對應情緒的計算模式」，而<em>不是</em>「模型感受到情緒」。我沒有在任何一手或二手文件中找到把這個區分刻意模糊的修辭。這個邊界應該保留。
 </div>
 
-<h2>八、AI 安全的雙刃劍</h2>
+<h2>AI 安全的雙刃劍</h2>
 
 <p>J-space 研究最直接的實用動機是<strong>可審計性</strong>：如果隱藏意圖（欺騙、操控、勒索計畫）在輸出文字之前就浮現在 J-space 上，那就有可能在它到達文字之前被偵測和攔截。這個動機是真實的，但應該被精確地表述：</p>
 
@@ -572,7 +572,7 @@ input:checked + .toggle-slider:before { transform:translateX(20px); background:v
   <strong>一個尚未被文獻處理的開放問題：</strong>「讀取＋寫入 J-space 的能力」本身是一把雙刃劍——它可以讓防禦者偵測隱藏意圖，但也可以讓攻擊者屏蔽防禦者所觀察的信號。「J-space 監控能防止欺騙性對齊」的主張需要先回答：「誰有能力同時讀取和寫入 J-space？這個能力的取用是否是非對稱的？」
 </div>
 
-<h2>九、我們可以說什麼，不能說什麼</h2>
+<h2>我們可以說什麼，不能說什麼</h2>
 
 <p>讓我直接對常見的主張做一個誠實的分級：</p>
 
