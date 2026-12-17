@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="從 PK/PD 與台灣健保 OPAT 切入，系統比較台灣與國際 CAP、HAP/VAP、2025 IDSA cUTI 與 SSTI 指引，並以演化生物學解析 Levofloxacin 抗藥機制與 FDA/EMA 黑框安全警訊。">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Levofloxacin 在常見細菌性感染症之臨床應用與抗藥性管理 | 朱國大醫師">
+<meta property="og:description" content="跨指南實證、演化動力學與台灣 ASP / OPAT 臨床精準實踐：何時發揮 99% 口服生體可用率優勢、何時合併、何時堅守紅線。">
+<title>Levofloxacin 在常見細菌性感染症之臨床應用與抗藥性管理 | 朱國大醫師</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;700&family=Inter:wght@300;400;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<style>
+:root{--bg-primary:#0a0f1e;--bg-card:#111d3c;--bg-card2:#162248;--teal:#4dd9cf;--teal-light:#7ee8e2;--purple:#8b5cf6;--purple-light:#a78bfa;--gold:#f4a261;--red:#ef4444;--green:#22c55e;--text:#e8f4f8;--text-sec:#8ba8c4;--text-dim:#4a6580;--border:rgba(77,217,207,.15);--shadow:0 8px 32px rgba(0,0,0,.45);--radius:12px}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{font-family:'Noto Sans TC','Inter','Microsoft JhengHei',sans-serif;background:var(--bg-primary);color:var(--text);line-height:1.9;overflow-wrap:anywhere}
+a{color:var(--teal);text-decoration:none}a:hover{color:var(--teal-light)}
+.top-bar{position:sticky;top:0;z-index:100;background:rgba(10,15,30,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--border);padding:14px 0}
+.top-bar-inner{max-width:980px;margin:0 auto;padding:0 24px;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.back-link{color:var(--text-sec);font-size:.9rem;display:inline-flex;gap:8px;align-items:center}
+.back-link:hover{color:var(--teal-light)}
+.top-bar-title{font-size:.82rem;color:var(--text-dim);font-family:'JetBrains Mono','Noto Sans TC',monospace}
+.article{max-width:880px;margin:0 auto;padding:54px 24px 82px}
+.article-header{margin-bottom:32px;padding-bottom:30px;border-bottom:1px solid var(--border)}
+.article-meta{color:var(--teal);font-size:.85rem;font-family:'JetBrains Mono','Noto Sans TC',monospace;margin-bottom:14px}
+.article-title{font-size:2.15rem;line-height:1.35;margin-bottom:16px;background:linear-gradient(135deg,var(--text),var(--teal-light));-webkit-background-clip:text;background-clip:text;color:transparent}
+.article-subtitle{color:var(--text-sec);font-size:1.02rem}
+.article-author{margin-top:22px;padding-top:18px;border-top:1px solid var(--border);display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+.author-avatar{width:48px;height:48px;border-radius:50%;background:linear-gradient(135deg,#2a9d8f,var(--purple));display:flex;align-items:center;justify-content:center;font-weight:700;font-size:1.1rem;color:#fff;flex:none}
+.author-info{color:var(--text-sec);font-size:.88rem;line-height:1.65}.author-info strong{color:var(--text)}
+.article-tags{margin-top:16px;display:flex;flex-wrap:wrap;gap:8px}
+.tag{font-size:.73rem;padding:3px 12px;border-radius:20px;background:rgba(77,217,207,.08);color:var(--teal);border:1px solid rgba(77,217,207,.22)}
+.toc{background:var(--bg-card);border:1px solid var(--border);border-radius:var(--radius);padding:18px 22px;margin:24px 0 32px}
+.toc-title{font-size:.86rem;font-family:'JetBrains Mono','Noto Sans TC',monospace;color:var(--teal);margin-bottom:10px;font-weight:600}
+.toc-list{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:6px 18px;margin:0}
+.toc-list li{margin:0;font-size:.9rem}
+figure{margin:30px 0}.hero-figure{margin:0 0 30px}
+figure img{width:100%;max-width:100%;height:auto;display:block;border:1px solid var(--border);border-radius:var(--radius);background:#ffffff;box-shadow:var(--shadow)}
+figcaption{margin-top:10px;color:var(--text-sec);font-size:.85rem;text-align:left;line-height:1.7;padding:0 4px}
+figcaption strong{color:var(--text)}
+h2{font-size:1.5rem;margin:50px 0 18px;padding-bottom:10px;border-bottom:2px solid var(--teal);display:inline-block;max-width:100%;line-height:1.45;color:var(--text)}
+h3{font-size:1.16rem;color:var(--teal-light);margin:30px 0 12px}
+p{color:var(--text-sec);margin:0 0 18px}p strong,li strong{color:var(--text)}
+ul,ol{color:var(--text-sec);padding-left:24px;margin:0 0 22px}li{margin-bottom:9px}li::marker{color:var(--teal)}
+.callout{margin:24px 0;padding:18px 22px;background:var(--bg-card);border-left:4px solid var(--teal);border-radius:8px;color:var(--text-sec)}
+.callout>*:last-child{margin-bottom:0}.callout p{margin-bottom:10px}
+.callout.gold{border-left-color:var(--gold);background:rgba(244,162,97,.08)}
+.callout.purple{border-left-color:var(--purple);background:rgba(139,92,246,.08)}
+.callout.red{border-left-color:var(--red);background:rgba(239,68,68,.09)}
+.callout.notice{border-left-color:var(--text-dim);background:rgba(255,255,255,.03);font-size:.88rem}
+.lbl{display:inline-block;font-size:.72rem;font-weight:700;padding:2px 8px;border-radius:4px;margin-right:8px;vertical-align:middle}
+.lbl-author{background:rgba(139,92,246,.22);color:var(--purple-light)}
+.lbl-warn{background:rgba(239,68,68,.22);color:#fca5a5}
+.lbl-eval{background:rgba(77,217,207,.18);color:var(--teal-light)}
+.tbl-wrap{overflow-x:auto;margin:22px 0 28px;border-radius:var(--radius);border:1px solid var(--border)}
+table{width:100%;border-collapse:collapse;background:var(--bg-card);font-size:.9rem;min-width:560px}
+th{background:var(--bg-card2);color:var(--teal-light);text-align:left;padding:12px 14px;border-bottom:2px solid var(--border);font-weight:600}
+td{padding:11px 14px;border-bottom:1px solid rgba(255,255,255,.06);color:var(--text-sec);vertical-align:top;line-height:1.6}
+tr:nth-child(even) td{background:rgba(255,255,255,.02)}
+td strong{color:var(--text)}
+.cite a{color:var(--teal-light);font-family:'JetBrains Mono',monospace;font-size:.74rem;padding:0 2px}
+.badge-g{display:inline-block;padding:2px 9px;border-radius:6px;background:rgba(34,197,94,.18);color:#86efac;font-weight:700;font-size:.82rem}
+.badge-y{display:inline-block;padding:2px 9px;border-radius:6px;background:rgba(244,162,97,.2);color:#fdba74;font-weight:700;font-size:.82rem}
+.badge-r{display:inline-block;padding:2px 9px;border-radius:6px;background:rgba(239,68,68,.2);color:#fca5a5;font-weight:700;font-size:.82rem}
+/* Interactive Bedside Checker */
+.dashboard{background:var(--bg-card);border:1px solid rgba(77,217,207,.3);border-radius:var(--radius);padding:22px 24px;margin:34px 0;box-shadow:var(--shadow)}
+.dashboard h3{margin-top:0;color:var(--teal-light);display:flex;align-items:center;gap:8px}
+.dash-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:14px 0}
+.dash-field label{display:block;font-size:.84rem;color:var(--text);font-weight:600;margin-bottom:6px}
+.dash-field select{width:100%;padding:9px 12px;border-radius:8px;background:var(--bg-primary);color:var(--text);border:1px solid rgba(77,217,207,.32);font-family:inherit;font-size:.88rem}
+.dash-checks{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:12px 0}
+.dash-checks label{display:flex;align-items:flex-start;gap:8px;font-size:.85rem;color:var(--text-sec);cursor:pointer;background:rgba(255,255,255,.03);padding:8px 10px;border-radius:8px;border:1px solid rgba(255,255,255,.06)}
+.dash-checks input{margin-top:4px;accent-color:var(--teal)}
+.dash-out{margin-top:14px;padding:16px 18px;border-radius:10px;background:var(--bg-primary);border-left:4px solid var(--teal)}
+.dash-out-title{font-size:1.02rem;font-weight:700;margin-bottom:6px}
+/* Q&A */
+.qa-item{background:var(--bg-card);border:1px solid var(--border);border-radius:10px;padding:16px 20px;margin-bottom:14px}
+.qa-q{color:var(--teal-light);font-weight:700;margin-bottom:6px;font-size:.98rem}
+.qa-a{margin:0;font-size:.93rem}
+/* Checklist */
+.asp-list{list-style:none;padding:0;margin:16px 0 26px}
+.asp-list li{background:var(--bg-card);border:1px solid var(--border);border-left:4px solid var(--teal);border-radius:8px;padding:12px 16px;margin-bottom:10px}
+/* References & Footer */
+.ref-list{padding-left:22px;font-size:.86rem;line-height:1.7}
+.ref-list li{margin-bottom:8px;color:var(--text-sec)}
+footer{margin-top:52px;padding-top:24px;border-top:1px solid var(--border);font-size:.84rem;color:var(--text-dim)}
+footer p{color:var(--text-dim);margin-bottom:10px}
+.back-bottom{display:inline-block;margin-top:8px;padding:8px 16px;border-radius:8px;border:1px solid var(--border);color:var(--teal);font-weight:600}
+.back-bottom:hover{background:rgba(77,217,207,.1)}
+@media (max-width:680px){.article-title{font-size:1.65rem}.dash-grid,.dash-checks{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<nav class="top-bar">
+  <div class="top-bar-inner">
+    <a class="back-link" href="../index.html#teaching"><i class="fas fa-arrow-left"></i>回到演講與教學</a>
+    <div class="top-bar-title">Levofloxacin · 臨床感染症與抗藥性管理</div>
+  </div>
+</nav>
+
+<main class="article">
+<header class="article-header">
+  <div class="article-meta">2026 / 12 / 17 · 臨床教學筆記 · 感染症與抗生素管理（ASP）</div>
+  <h1 class="article-title">Levofloxacin 在常見細菌性感染症之臨床應用與抗藥性管理</h1>
+  <p class="article-subtitle">從 99% 口服生體可用率與台灣健保 OPAT 切入，跨指南對照社區型肺炎（CAP）、院內型肺炎（HAP/VAP）、2025 IDSA 泌尿道感染（uUTI / cUTI）與皮膚軟組織感染（SSTI），並從演化生物學看懂抗藥性危機與 FDA/EMA 安全紅線。</p>
+  <div class="article-author">
+    <div class="author-avatar">朱</div>
+    <div class="author-info"><strong>朱國大 醫師</strong><br>腎臟科暨認知神經科學研究</div>
+  </div>
+  <div class="article-tags">
+    <span class="tag">Levofloxacin</span>
+    <span class="tag">Fluoroquinolone</span>
+    <span class="tag">CAP / HAP</span>
+    <span class="tag">2025 IDSA cUTI</span>
+    <span class="tag">Antimicrobial Stewardship</span>
+    <span class="tag">台灣健保 OPAT</span>
+  </div>
+</header>
+
+<div class="callout notice" role="note">
+  <strong>醫學繼續教育整理 · 非診斷工具 · 非個別醫療建議。</strong>本文依 2026 年 12 月彙整之國際與台灣臨床指引、隨機試驗及台灣監測年報編製，並明確區隔商業產品簡報（CENRA+ / Leflodal®）與獨立實證指引。涉及 <code>CrCl &lt; 20 mL/min</code> 或透析劑量，處方前請務必核對衛福部核准仿單與各院藥典。
+</div>
+
+<div class="callout gold">
+  <p><strong>先講結論（TL;DR）：</strong>Levofloxacin 是臨床上最具「雙面刃」特質的廣效抗生素之一。它的真正強項是<strong>99% 口服生體可用率（1:1 靜脈轉口服等效）</strong>、<strong>退伍軍人桿菌首選</strong>、以及對台灣肺炎鏈球菌仍維持 <strong>94% 敏感</strong>；然而在台灣 2024 年 <em>E. coli</em> 非敏感率已達 <strong>46%</strong>（越過 2025 IDSA <strong>&gt;45% 紅線</strong>）、肺結核未排除誤用會<strong>延遲診斷 19.03 天</strong>，加上 FDA/EMA 七大失能性黑框毒性下，它的最佳定位是<strong>「精準降階、早期轉口服與高風險雙機制合併夥伴」</strong>，絕非輕症泌尿道感染或高抗藥敗血症的盲目單藥首選。</p>
+</div>
+
+<nav class="toc" aria-label="文章目錄">
+  <div class="toc-title">ARTICLE MAP · 快速導覽</div>
+  <ol class="toc-list">
+    <li><a href="#sec-pkpd">PK/PD 藥理、劑量與台灣健保 OPAT</a></li>
+    <li><a href="#sec-cap">社區型肺炎（CAP）：台美差異與 TB 紅線</a></li>
+    <li><a href="#sec-hap">院內型肺炎（HAP/VAP）與 ASP-COMPLEX</a></li>
+    <li><a href="#sec-uti">2025 IDSA 泌尿道感染（uUTI/cUTI）與短療程</a></li>
+    <li><a href="#sec-ssti">皮膚及軟組織感染（SSTI）ASP 八步驟</a></li>
+    <li><a href="#sec-evo">抗藥性演化動力學與 FDA/EMA 七大毒性</a></li>
+    <li><a href="#sec-tool">互動床邊工具與紅綠燈決策總表</a></li>
+    <li><a href="#sec-qa">常見臨床迷思破解（Q&amp;A）與七大 ASP 檢核</a></li>
+  </ol>
+</nav>
+
+<!-- SECTION 1 -->
+<h2 id="sec-pkpd">PK/PD 藥理基礎、腎功能原則與台灣健保 OPAT</h2>
+<p>Levofloxacin 屬於第三代呼吸性暨抗綠膿桿菌氟喹諾酮類（Fluoroquinolone, FQ），透過同時抑制細菌 DNA gyrase（<code>gyrA</code>）與 Topoisomerase IV（<code>parC</code>）發揮殺菌作用，僅限成人使用。其核心藥動學魅力在於高達 <strong>99% 的口服生體可用率</strong>（支援 1:1 靜脈轉口服等效轉換）、<strong>64–100% 原形尿液排泄率</strong>以及優異的肺泡與血液組織穿透力 <sup class="cite"><a href="#ref-1">[1]</a></sup><sup class="cite"><a href="#ref-12">[12]</a></sup>。</p>
+<p>就藥效學而言，Levofloxacin 屬於<strong>濃度依賴型殺菌</strong>，臨床治療目標為 <strong>C<sub>max</sub>/MIC ≥ 10</strong> 與 <strong>AUC<sub>0-24</sub>/MIC ≥ 30–125</strong> <sup class="cite"><a href="#ref-1">[1]</a></sup>。將每日劑量由 500 mg 提升至 <strong>750 mg QD</strong>，可使曲線下面積（AUC<sub>0-24</sub>）幾乎倍增，不僅加速病原清除，更能縮窄抗藥突變選擇窗，成為 5–7 天高劑量短療程的藥理基礎：</p>
+
+<div class="tbl-wrap">
+  <table>
+    <thead><tr><th>藥動學參數</th><th>500 mg QD</th><th>750 mg QD（高劑量短療程）</th><th>臨床藥理意義</th></tr></thead>
+    <tbody>
+      <tr><td><strong>峰值血中濃度（C<sub>max</sub>）</strong></td><td>5.70 ± 0.80 μg/mL</td><td><strong>8.60–12.10 μg/mL</strong></td><td>顯著拉高波峰，優化濃度依賴型殺菌</td></tr>
+      <tr><td><strong>曲線下面積（AUC<sub>0-24</sub>）</strong></td><td>44.7 ± 6.7 μg·h/mL</td><td><strong>90.7–110.0 μg·h/mL</strong></td><td>全身總暴露量倍增，支持 5–7 天短療程</td></tr>
+      <tr><td><strong>消除半衰期（t<sub>1/2</sub>）</strong></td><td>6.0–7.0 小時</td><td>6.2–8.8 小時</td><td>每日一次給藥便利性，有利門診／OPAT</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<h3>腎功能調整的關鍵守則：首劑絕不減半</h3>
+<p>成人標準劑量於 CAP（有共病門診／住院）與 HAP/VAP 抗綠膿桿菌合併夥伴皆為 <strong>750 mg IV/PO q24h</strong>，cUTI 為 <strong>500–750 mg QD</strong>。面對腎功能不全患者（<strong>CrCl 20–50 mL/min</strong> 採 750 mg 療程），臨床最常犯的錯誤是將第一劑也減量——事實上，<strong>首劑負荷劑量由分佈體積（V<sub>d</sub>）決定，必須維持完整 750 mg</strong>，後續維持劑量才依腎清除率延長間隔為 <strong>750 mg q48h</strong> <sup class="cite"><a href="#ref-12">[12]</a></sup>。必須誠實註明：本地參考文獻未轉錄 <code>CrCl &lt; 20 mL/min</code>、血液／腹膜透析及 500 mg 療程之確切腎功能切點，臨床開立前務必核對 TFDA 核准仿單與院內藥典。</p>
+
+<div class="callout purple">
+  <span class="lbl lbl-author">獨立審計</span>商業產品簡報（CENRA+ Healthcare / 佐淨菌® Leflodal®）雖完整介紹寬治療窗與 OPAT 便利性，卻<strong>完全未報告 FDA/EMA 黑框警語</strong>、將 2018 IDSA OPAT 指引誤併標為「IDSA/ATS」，且將台灣 113 年 <em>E. coli</em> <strong>54% 敏感性</strong>歸類為「有效涵蓋 cUTI」——然依 2025 IDSA 指引，當地尿液 <em>E. coli</em> FQ 抗藥率 <strong>&gt;45%</strong> 即不可假設敏感（台灣非敏感率 <strong>46%</strong> 已越線！）<sup class="cite"><a href="#ref-1">[1]</a></sup><sup class="cite"><a href="#ref-12">[12]</a></sup>。
+</div>
+
+<h3>台灣 2024 全國敏感性圖譜與健保 OPAT 獎勵方案</h3>
+<p>台灣 113 年（2024）全國監測呈現鮮明的菌種分化：革蘭氏陽性菌對 Levofloxacin 維持高度敏感（<strong><em>S. pneumoniae</em> 94%</strong>［即使血清型 15A 多重抗藥達 89%］、GAS 93%、GBS 92%、<em>E. faecalis</em> 84%）；但革蘭氏陰性菌則顯著下滑——<em>S. maltophilia</em> <strong>84%</strong>（<em>n</em>=8,398）、<em>P. aeruginosa</em> <strong>75%</strong>（<em>n</em>=64,025；FQ 類欄位 80%）、<em>H. influenzae</em> <strong>68%</strong>（<em>n</em>=1,737）、<em>K. pneumoniae</em> <strong>64%</strong>（<em>n</em>=78,631），而泌尿道最常見的 <strong><em>E. coli</em> 僅剩 54%</strong>（<em>n</em>=192,016，非敏感率 46%）<sup class="cite"><a href="#ref-12">[12]</a></sup>。</p>
+<p>在醫療系統端，健保署於民國 114/08/06（<code>健保醫字第 1140117016 號</code>）實施《全民健康保險門診靜脈抗生素治療（OPAT）獎勵方案》，並於 114/10/31（<code>1140123439 號</code>）與 115/04/29（<code>1150108185 號</code>）修訂，以<strong>特定治療代碼 <code>DA</code>、案件分類 <code>09</code></strong> 給付<strong>第 1–7 天</strong>（具體健保點數未轉錄，須依最新公告核對）。國際實證顯示，整合型 OPAT 搭配感染科審查可達 <strong>27% 停藥與 62% 轉口服</strong>、將非預期再住院率從 <strong>17.8% 降至 7.0%</strong>（<em>p</em>=0.003），並每人節省住院 <strong>3.34–6.5 天</strong>及 <strong>€7,394 / $6,154</strong> <sup class="cite"><a href="#ref-12">[12]</a></sup>。</p>
+
+<figure>
+  <img src="levofloxacin-assets/01_taiwan_amr_opat_blueprint.png" alt="台灣抗藥性監測趨勢與整合型 OPAT 策略藍圖" loading="lazy" decoding="async">
+  <figcaption><strong>圖 1｜台灣抗藥性監測趨勢與整合型 OPAT 策略藍圖。</strong>呈現台灣 <em>E. coli</em> 對 Ciprofloxacin 非敏感率 43%（對照 2024 年 Levofloxacin 非敏感率 46%）、肺炎鏈球菌血清型 15A 多重抗藥（89%，惟對 Levofloxacin 仍具 94% 敏感性）與 TB 延誤 19 天警訊，並整合國際 OPAT 效益與三大分流路徑（搭配台灣健保 <code>DA</code> 代碼獎勵方案）。</figcaption>
+</figure>
+
+<!-- SECTION 2 -->
+<h2 id="sec-cap">社區型肺炎（CAP）：台美指引差異與結核病紅線</h2>
+<p>台灣《肺炎診治指引》與 2019 ATS/IDSA 國際指引之間，有三項源自在地流行病學的關鍵分歧 <sup class="cite"><a href="#ref-2">[2]</a></sup><sup class="cite"><a href="#ref-4">[4]</a></sup>：</p>
+<ul>
+  <li><strong>HCAP 概念的存廢</strong>：IDSA/ATS 自 2016 年起正式廢除 HCAP 以防過度濫用抗 MDR 藥物；台灣雖保留 HCAP（細分 HDAP 與 NHAP），但明確主張<strong>安養中心肺炎（NHAP）不應視同院內型肺炎（HAP）</strong>，因其抗藥菌比例較低，高死亡率主要源自衰弱與共病。</li>
+  <li><strong>Macrolide 單藥在台灣失靈</strong>：台灣 <em>S. pneumoniae</em> 對 Azithromycin 抗藥性高，亞洲 <em>M. pneumoniae</em> 對巨環類抗藥率更高達 <strong>95%</strong>，因此台灣門診輕度 CAP（CRB-65 = 0–1）不宜單用 Azithromycin，非典型覆蓋更仰賴 Doxycycline 或呼吸性 FQ。此外，TSAR 監測顯示 <em>H. influenzae</em> 對 Levofloxacin 抗藥率曾由 2004 年 <strong>2.0%</strong> 升至 2010 年 <strong>24.3%</strong>（2024 年敏感性 68%）。</li>
+  <li><strong>住院分層與退伍軍人桿菌首選</strong>：非 ICU 中度 CAP 台灣以 <strong>GRADE 1B</strong> 建議 β-lactam + Macrolide 優於單藥（儘管 Garin 2014 <em>n</em>=580 與 Postma 2015 <em>n</em>=2,283 存在優效 vs. 非劣性的方法學張力）；ICU（CURB-65 4–5）採 β-lactam 併用 Macrolide 或 FQ；而<strong>退伍軍人桿菌（<em>Legionella</em>）肺炎明確以 FQ 為首選</strong>，具更低死亡率與較短住院天數（療程 <strong>7–10 天</strong>，重症或免疫不全可達 <strong>21 天</strong>，GRADE 2C）<sup class="cite"><a href="#ref-4">[4]</a></sup>。</li>
+</ul>
+
+<div class="callout red">
+  <span class="lbl lbl-warn">台灣紅線</span><strong>結核病（TB）遮蔽效應（GRADE 2C）：</strong>台灣為結核病中度負擔區（2015 年發生率 <strong>45.7/10 萬</strong>）。兩篇統合分析（共 15 篇研究）證實，確診肺結核前經驗性使用 Levofloxacin 或 Moxifloxacin 會造成<strong>平均延遲診斷 19.03 天</strong>，並顯著提高結核菌對 FQ 的抗藥風險（<strong>OR 2.7–2.81</strong>）<sup class="cite"><a href="#ref-4">[4]</a></sup>。凡見亞急性咳嗽、體重減輕或上葉浸潤，務必先完成胸部 X 光與痰液 AFB / TB PCR 排除！
+</div>
+
+<p>療程方面，<strong>2026 年 Li 等人納入 21 篇 RCT 的成人 CAP 短療程統合分析</strong>確認：≤5 天與 &gt;5 天在臨床成功率（<strong>RR = 1.00</strong>）、細菌學成功率（<strong>RR = 1.00</strong>）與全因死亡率均無差異，且 <strong>FQ 次族群短療程影像學成功率更顯著較高（RR = 1.07, <em>p</em> = 0.010）</strong>（AE 上升係由 lefamulin 驅動）<sup class="cite"><a href="#ref-5">[5]</a></sup>。台灣指引建議輕中度 <strong>5–7 天（GRADE 1B）</strong>、重度 <strong>7 天（GRADE 2C）</strong>，住院針劑 <strong>2–4 天</strong>達穩定標準即可早轉口服（平均縮短住院 <strong>3.34 天</strong>）；但<strong>肺炎鏈球菌合併菌血症</strong>原則仍維持 <strong>10–14 天</strong>。</p>
+
+<figure>
+  <img src="levofloxacin-assets/02_cap_guideline.png" alt="成人社區型肺炎（CAP）實證抗生素治療與管理策略" loading="lazy" decoding="async">
+  <figcaption><strong>圖 2｜成人社區型肺炎（CAP）實證抗生素治療與管理策略。</strong>整合 CRB-65 嚴重度分層、台灣 Azithromycin 避用警訊、5–7 天短療程、2–4 天早期靜脈轉口服，以及台灣結核病未排除使用 FQ 平均延遲診斷 19 天之紅線。</figcaption>
+</figure>
+
+<!-- SECTION 3 -->
+<h2 id="sec-hap">院內型與呼吸器相關肺炎（HAP/VAP）：台美對照與 ASP-COMPLEX</h2>
+<p>院內型肺炎最能凸顯在地監測的重要性。依台灣《肺炎診治指引》第 3-1 節（TNIS 2016），台灣 ICU 院內型肺炎前三名病原皆為革蘭氏陰性菌（<strong><em>P. aeruginosa</em>、<em>K. pneumoniae</em>、<em>A. baumannii</em></strong>），<strong><em>S. aureus</em> 僅佔約 10%</strong>——與歐美 NNIS/SENTRY 監測中 <em>S. aureus</em> 高達 <strong>30%</strong> 截然不同 <sup class="cite"><a href="#ref-3">[3]</a></sup><sup class="cite"><a href="#ref-4">[4]</a></sup>。</p>
+
+<div class="tbl-wrap">
+  <table>
+    <thead><tr><th>比較維度</th><th>台灣《肺炎診治指引》（2018）</th><th>2016 IDSA/ATS HAP/VAP 指引</th></tr></thead>
+    <tbody>
+      <tr><td><strong>ICU 優勢病原</strong></td><td><em>P. aeruginosa</em>、<em>K. pneumoniae</em>、<em>A. baumannii</em>；<strong><em>S. aureus</em> ~10%</strong></td><td><strong><em>S. aureus</em> 居首（~30%）</strong>，其次為綠膿桿菌與腸內菌</td></tr>
+      <tr><td><strong>經驗抗 MRSA 門檻</strong></td><td><strong>不建議例行給予</strong>；高風險納入 <strong>Teicoplanin（12 mg/kg/day）</strong>、Vancomycin 或 Linezolid</td><td>VAP 單位 MRSA &gt;10–20%、HAP &gt;20% 或休克啟動 Vancomycin 或 Linezolid</td></tr>
+      <tr><td><strong>Levofloxacin 定位</strong></td><td colspan="2">高死亡／休克／90 天 IV 抗生素史採<strong>雙重不同機制抗綠膿桿菌合併</strong>（骨幹 β-lactam + <strong>Levofloxacin 750 mg IV q24h</strong>，禁用雙 β-lactam）。台灣 <em>P. aeruginosa</em> 敏感性 <strong>75%</strong>，<strong>不可單藥經驗使用</strong>。</td></tr>
+      <tr><td><strong>MDRAB（台灣 ICU 71.9%）</strong></td><td>避免廣泛經驗用 colistin；確診採 <strong>IV + 吸入性 colistin</strong></td><td>建議 IV polymyxin + 吸入性 colistin；<strong>強烈反對 Tigecycline</strong> 治 <em>Acinetobacter</em></td></tr>
+      <tr><td><strong>7 天療程分歧</strong></td><td>原則 7 天，但提醒<strong>非發酵菌（<em>P. aeruginosa</em> / <em>A. baumannii</em>）</strong>復發風險，保留延長彈性</td><td>強烈建議<strong>不分致病菌一律 7 天</strong>（輔以臨床準則 + PCT，不用 CPIS）</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<figure>
+  <img src="levofloxacin-assets/03_hap_taiwan_vs_idsa.png" alt="台灣肺炎診治指引與 2016 IDSA/ATS HAP/VAP 指引對照" loading="lazy" decoding="async">
+  <figcaption><strong>圖 3｜台灣《肺炎診治指引》（2018）與 2016 IDSA/ATS HAP/VAP 指引對照。</strong>比較台灣 ICU（TNIS 2016：<em>S. aureus</em> 佔比約 10%）與美國（約 30%）之流行病學差異、高劑量 Teicoplanin 納入，以及非發酵菌 7 天療程之彈性保留。</figcaption>
+</figure>
+
+<p>在重症實務上，<strong>ASP-COMPLEX</strong> 架構強調自接觸醫療起落實 B4 原則即刻啟動經驗性治療（確保 90–95% 早期覆蓋），結合快速分子診斷（PCR / 質譜鑑定）與 CDSS 智能警示系統，能將全天候適當用藥中位時間由 <strong>2.45 小時縮短至 1.65 小時</strong>，非上班時間更從 <strong>6.43 小時大幅降至 1.24 小時（縮短延遲 80%）</strong>，並於 48–72 小時依藥敏果斷降階。</p>
+
+<figure>
+  <img src="levofloxacin-assets/04_hap_stewardship_strategy.png" alt="院內型肺炎 ASP-COMPLEX 重症抗生素管理與治療策略" loading="lazy" decoding="async">
+  <figcaption><strong>圖 4｜院內型肺炎（HAP）ASP-COMPLEX 重症抗生素管理與治療策略。</strong>強調區隔 NHAP 與 HAP、B4 即刻經驗治療、快速分子診斷與 CDSS 縮短非上班時間延遲 80%，以及 PK/PD 優化與 72 小時降階評估。</figcaption>
+</figure>
+
+<!-- SECTION 4 -->
+<h2 id="sec-uti">2025 IDSA 泌尿道感染（uUTI / cUTI）與短療程菌血症實證</h2>
+<p><strong>2025 年 IDSA 複雜性泌尿道感染（cUTI）指引</strong>（由 Barbara W. Trautner 領銜，獲 AMMI-CA、ASM、AUA、ESCMID、SAEM、SHM、SIDP 七大學會背書）徹底重塑了泌尿道感染的診斷與用藥邏輯 <sup class="cite"><a href="#ref-1">[1]</a></sup>：</p>
+
+<h3>診斷分類典範轉移與 uUTI 的 FQ 禁令</h3>
+<p>指引摒棄 2010 年以「宿主特徵」判定的舊框架，改採與歐洲 EAU 接軌的<strong>「解剖範圍與嚴重度」</strong>：只要感染侷限於膀胱、沒有發燒或菌血症等系統性症狀，<strong>即使病人是男性、高齡、糖尿病、免疫不全或攝護腺肥大（BPH），皆歸類為單純性泌尿道感染（uUTI）</strong>；且無症狀菌尿症（ASB）一律不給抗生素。反之，凡感染超出膀胱（發燒、菌血症、導管相關感染、急性腎盂腎炎、攝護腺膿瘍或結石阻塞）才屬 cUTI <sup class="cite"><a href="#ref-1">[1]</a></sup>。</p>
+<p>在 uUTI 場域，<strong>FDA 2016（顧問會以 20:1 壓倒性反對）</strong>與 <strong>EMA PRAC 2018</strong> 明令<strong>禁止將 FQ 列為第一線治療</strong>，僅保留給無其他替代療法者；況且 2018–2020 美國門診腸內菌尿液抗藥率已全面突破舊閾值（FQ <strong>21.6%</strong>、TMP-SMX <strong>22.4%</strong>、Nitrofurantoin <strong>21.6%</strong>）<sup class="cite"><a href="#ref-1">[1]</a></sup><sup class="cite"><a href="#ref-11">[11]</a></sup>。</p>
+
+<figure>
+  <img src="levofloxacin-assets/05_uuti_guideline.png" alt="單純性泌尿道感染 2025 IDSA 新定義與 FQ 安全紅線" loading="lazy" decoding="async">
+  <figcaption><strong>圖 5｜單純性泌尿道感染（uUTI）2025 IDSA 新定義與氟喹諾酮類安全紅線。</strong>確立感染侷限於膀胱且無系統性症狀即屬 uUTI（排除 ASB），並呈現門診腸內菌抗藥逾 20% 與禁止 FQ 列為第一線之安全底線。</figcaption>
+</figure>
+
+<h3>2025 IDSA cUTI 經驗性選藥「官方四步驟」</h3>
+<ol>
+  <li><strong>Step 1 評估嚴重度</strong>：合併<strong>敗血症</strong>選 3/4 代頭孢菌素、Carbapenem、Pip-tazo 或 FQ（保留新型 BL-BLIs 與傳統胺基醣苷類）；<strong>無敗血症</strong>選 3/4 代頭孢菌素、Pip-tazo 或 FQ（<strong>刻意節約 Carbapenem</strong>）。</li>
+  <li><strong>Step 2 評估個人抗藥風險因子</strong>：既往尿液培養抗藥株為最強預測因子（同類藥物 aOR：<strong>FQ 5.5–12.8</strong>、TMP-SMX 4.7–8.6、3 代頭孢 21.7）；過去 1 週至 12 個月曾暴露 FQ 之 <strong>aOR 高達 4.62–30.35</strong>。<strong>紅線標準</strong>：當地尿液 <em>E. coli</em> FQ 抗藥率 <strong>&gt;45%</strong> 即不可假設敏感（<strong>台灣 2024 年為 46% 非敏感！</strong>）。</li>
+  <li><strong>Step 3 考量病人個別安全與禁忌</strong>：檢核藥物過敏史、交互作用、腎功能與 FDA 黑框警語毒性。</li>
+  <li><strong>Step 4 僅限敗血症對照同院近 12 個月 Antibiogram</strong>：<strong>敗血性休克</strong>（Sepsis-3，院內死亡率 &gt;40%）選預測敏感率 <strong>≥90%</strong>；<strong>非休克敗血症</strong>選 <strong>≥80%</strong>（非敗血症基線死亡率 ≤5%，不常規擴譜）<sup class="cite"><a href="#ref-1">[1]</a></sup>。</li>
+</ol>
+
+<figure>
+  <img src="levofloxacin-assets/06_cuti_diagnosis_treatment.png" alt="2025 IDSA 複雜性泌尿道感染診治指引與藥動學整合" loading="lazy" decoding="async">
+  <figcaption><strong>圖 6｜2025 IDSA 複雜性泌尿道感染（cUTI）四步驟決策與 Levofloxacin 500 vs. 750 mg 藥動學整合。</strong>750 mg QD 相較 500 mg QD 使 C<sub>max</sub> 與 AUC<sub>0-24</sub> 倍增，支持 5–7 天短療程與 48–72 小時早轉口服。<em>（註：原圖內「左氧氟沙星」對應台灣臨床慣用名稱 Levofloxacin。）</em></figcaption>
+</figure>
+
+<h3>早期 IV-to-PO 轉換與 5–7 天短療程關鍵 RCT</h3>
+<p>只要滿足「臨床改善、可進食服藥、<strong>感染源已控制</strong>（如解除結石阻塞）且有確效口服藥」四大前提，早期靜脈轉口服能避免全程住院靜脈多耗 <strong>6–6.3 天</strong>（中位住院 14–17.2 天）。生體可用率是決定轉口服成敗的關鍵 <sup class="cite"><a href="#ref-6">[6]</a></sup><sup class="cite"><a href="#ref-7">[7]</a></sup><sup class="cite"><a href="#ref-8">[8]</a></sup>：</p>
+<ul>
+  <li><strong>Kutob et al. (2016, <em>n</em>=362)</strong>：高生體可用率（≥95%，如 Levofloxacin 99%）治療失敗率僅 <strong>2%</strong>，對照中度（75–94%）<strong>12%</strong>（aHR 5.9）與低度（&lt;75%）<strong>14%</strong>（aHR 7.7）<sup class="cite"><a href="#ref-8">[8]</a></sup>。</li>
+  <li><strong>Mponponsuo et al. (2022, <em>n</em>=2,012)</strong>：高生體可用率（FQ / TMP-SMX）相較傳統口服 β-lactams 降低 90 天複合不良事件（<strong>17.0% vs. 21.5%</strong>, aOR 0.74）及菌血症復發（<strong>5.4% vs. 9.4%</strong>, aOR 0.56）；傳統低劑量口服 β-lactams 復發風險較高（Punjabi 2019, <em>n</em>=2,289, <strong>OR 2.05</strong>）<sup class="cite"><a href="#ref-8">[8]</a></sup>。</li>
+  <li><strong>高劑量優化口服 β-lactams</strong>（Geyer 2023 / McAlister 2022 / Bjork 2023）：若避用 FQ，採 <strong>Amoxicillin 1000 mg q8h</strong>、<strong>Amox-clav 875–1000 mg q8h</strong> 或 <strong>Cephalexin 1000 mg q6h</strong> 可達相當療效。<strong>明確避用</strong>：<strong>Cefdinir</strong>（吸收 25%、尿排 13–23%）、<strong>Nitrofurantoin</strong> 與初始單用口服 <strong>Fosfomycin</strong>（FOREST 2023 <em>n</em>=108 復發 <strong>15.0% vs. 4.3%</strong>, <em>p</em>=0.03）<sup class="cite"><a href="#ref-8">[8]</a></sup>。</li>
+</ul>
+
+<div class="tbl-wrap">
+  <table>
+    <thead><tr><th>實證研究 / 統合分析</th><th>研究設計與對象</th><th>核心療效結果</th><th>方法學備註</th></tr></thead>
+    <tbody>
+      <tr><td><strong>2025 IDSA cUTI 統合分析</strong> <sup class="cite"><a href="#ref-1">[1]</a></sup></td><td>cUTI（含 GNB 菌血症）：FQ <strong>5–7 天</strong>（中度確定性）／非 FQ <strong>7 天</strong>（極低確定性）</td><td>臨床治癒 <strong>RR 1.00 (RD 0%)</strong>；微生物治癒 RR 0.99；180d 復發 RD 0.5%；再住院 RR 0.99</td><td>15 篇中 10 篇為 FDA 登錄非劣性試驗（死亡率 ≤1%）；菌血症次族群 <em>n</em>=91</td></tr>
+      <tr><td><strong>Yahav et al. (2018)</strong> <sup class="cite"><a href="#ref-6">[6]</a></sup></td><td>3 中心 RCT（<em>n</em>=604）；穩定 ≥48h、源頭已控 GNB 菌血症（68% UTI）：7d vs. 14d</td><td>90 天複合終點 <strong>45.8% vs. 48.3%</strong>（RD −2.6%，非劣性界值 10%）；更快恢復基線功能</td><td>排除未控制感染源與重度免疫抑制</td></tr>
+      <tr><td><strong>von Dach et al. (2020)</strong> <sup class="cite"><a href="#ref-7">[7]</a></sup></td><td>瑞士 3 中心 RCT（<em>n</em>=504）；發酵性 GNB 退燒 24h：CRP 導引（中位 7d）vs. 固定 7d vs. 14d</td><td>30 天臨床失敗率 <strong>2.4% vs. 6.6% vs. 5.5%</strong>（均非劣於 14 天）</td><td>CRP 組方案違背達 21%（34/164），天數跨距 5–28 天</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<p><strong>不可套用 5–7 天短療程之排除情境</strong>：男性發燒性 UTI 懷疑<strong>急性細菌性攝護腺炎</strong>（需 10–14 天）、懷孕／哺乳、腎膿瘍、慢性細菌性攝護腺炎、未解除完全尿路阻塞、腎造瘻管、近 7 天泌尿道手術／碎石術、重度免疫抑制，以及 <em>S. aureus</em>、非發酵菌或肺炎鏈球菌菌血症（10–14 天）<sup class="cite"><a href="#ref-1">[1]</a></sup><sup class="cite"><a href="#ref-6">[6]</a></sup>。</p>
+
+<figure>
+  <img src="levofloxacin-assets/07_cuti_clinical_decision.png" alt="2025 IDSA 複雜性泌尿道感染臨床決策指引摘要" loading="lazy" decoding="async">
+  <figcaption><strong>圖 7｜2025 IDSA 複雜性泌尿道感染（cUTI）短療程與早期轉口服臨床決策摘要。</strong>強調感染源控制後之 5–7 天短療程（RR 1.00）與高生體可用率早轉口服。<em>（補充說明：2025 IDSA 官方經驗性四步驟完整順序為：① 嚴重度 → ② 抗藥風險與台灣 &gt;45% 紅線 → ③ 病人個別安全與 FQ 黑框毒性 → ④ 僅限敗血症對照當地 Antibiogram［休克 ≥90%、非休克 ≥80%］。）</em></figcaption>
+</figure>
+
+<!-- SECTION 5 -->
+<h2 id="sec-ssti">皮膚及軟組織感染（SSTI）：台灣 ASP 八步驟與 FQ 邊界</h2>
+<p>台灣《抗生素管理手冊（草案）》將 SSTI 列為院內四大核心 ASP 介入感染症之一，透過三階段八步驟把關：第一階段要求確認為真正細菌性感染（區分蜂窩性組織炎與非感染性發炎）、給藥前採檢並完整記帳部位與劑量；第二階段明定<strong>清潔手術傷口預防性用藥首選第一代頭孢菌素（Cefazolin）</strong>（劃刀前 30–60 分鐘給藥、手術逾 4 小時追加，<strong>非 FQ 適應症</strong>），門診經驗性處方落實<strong>三日原則（上限 7 天）</strong>並於 <strong>72 小時</strong>依培養結果升降階；第三階段由藥師審核腎功能劑量天數並攔截高風險 FQ 處方 <sup class="cite"><a href="#ref-9">[9]</a></sup>。</p>
+<p>必須誠實說明：本地參考文獻未收錄 IDSA SSTI 單獨專篇，但藥理與 ASP 邊界極為清楚——典型非化膿性蜂窩性組織炎以抗鏈球菌／MSSA β-lactam 為主；化膿性病灶首重切開引流（I&amp;D）並評估 MRSA 覆蓋（<strong>Levofloxacin 絕非 MRSA 首選且極易快速誘導抗藥</strong>）。Levofloxacin 僅保留於已證實具感受性之多重菌／G(-) 感染，或嚴重 β-lactam 過敏且無更安全替代方案之特定情境。</p>
+
+<figure>
+  <img src="levofloxacin-assets/08_ssti_workflow.png" alt="皮膚及軟組織感染合理用藥與處方管理檢核流程" loading="lazy" decoding="async">
+  <figcaption><strong>圖 8｜皮膚及軟組織感染（SSTI）合理用藥與處方管理檢核流程。</strong>呈現台灣《抗生素管理手冊（草案）》三階段八步驟：治療前確診與採檢、清潔手術預防首選 Cefazolin、門診三日原則與 72 小時評估，以及藥師審核腎功能與高風險 FQ 警示。</figcaption>
+</figure>
+
+<!-- SECTION 6 -->
+<h2 id="sec-evo">抗藥性演化動力學與 FDA/EMA 七大黑框毒性</h2>
+<p>為何台灣 <em>S. pneumoniae</em> 對 Levofloxacin 仍維持 94% 敏感，而 <em>E. coli</em> 卻已跌至 54%？借鏡德國生物學家 Monika Offenberger《<em>Von Nautilus und Sapiens</em>》的演化框架——「生命如灌木向四面八方生長，而非朝向進步的階梯（<em>Gleich einem Busch...</em>）；一切演化皆源自突變的隨機本質」——我們能以四步驟看懂病房裡的達爾文演化 <sup class="cite"><a href="#ref-10">[10]</a></sup>：</p>
+<ol>
+  <li><strong>隨機自發突變（用藥前即已存在）</strong>：細菌 DNA 複製必然出錯，接觸藥物前即於 <code>gyrA</code> / <code>parC</code> 之 <strong>QRDR（Quinolone 抗藥決定區）</strong>出現預存點突變；藥物並不「製造」突變。</li>
+  <li><strong>抗生素即極端環境選擇壓</strong>：如同 Peter &amp; Rosemary Grant 於 1976–1978 年 Daphne Major 島乾旱觀察中地雀（600 隻雄鳥僅 150 隻存活，後代鳥喙增大 4–5%），不當 FQ 暴露迅速清除敏感株並篩留預存突變株。</li>
+  <li><strong>競爭釋放（<em>konkurrenzlos</em>）與突變選擇窗（MSW）</strong>：敏感競爭者消失後，抗藥株指數擴增。當體內藥物濃度落於 <strong>MIC 與防突變濃度（MPC）之間（MSW）</strong>最易富集單步抗藥突變株；臨床必須以高劑量達 C<sub>max</sub>/MIC ≥10 <strong>超越 MPC</strong>，或於高風險 HAP 採<strong>雙機制合併療法</strong>關閉選擇窗。</li>
+  <li><strong>質體水平基因轉移（PMQR）</strong>：革蘭氏陰性腸內菌可跨種水平傳遞質體攜帶之 <strong><code>qnr</code></strong>（靶點保護）、<strong><code>aac(6')-Ib-cr</code></strong>（酵素修飾）與<strong>外排幫浦</strong>，抬升基礎 MIC 並大幅降低取得高階 QRDR 突變之門檻，直接驅動台灣 94% vs. 54% 的劇烈分化 <sup class="cite"><a href="#ref-10">[10]</a></sup>。</li>
+</ol>
+
+<figure>
+  <img src="levofloxacin-assets/09_resistance_evolution.png" alt="Levofloxacin 抗藥性之分子機制與演化動力學示意" loading="lazy" decoding="async">
+  <figcaption><strong>圖 9｜Levofloxacin 抗藥性之分子機制與演化動力學示意。</strong>解析 QRDR 階梯式突變、PMQR 與突變選擇窗（MSW：<strong>臨床須以高劑量超越 MPC 或雙機制合併療法關閉選擇窗，方能抑制抗藥突變株生長</strong>）。<em>（註：原圖內「左氧氟沙星」「耐藥」「氨基糖苷類」「聯合用藥」「佔記生態位」對應台灣臨床用語為 Levofloxacin、抗藥、胺基醣苷類、合併療法、佔據生態位。）</em></figcaption>
+</figure>
+
+<h3>FDA（2016）與 EMA PRAC（2018）七大失能性／潛在不可逆不良反應</h3>
+<p>處方 Levofloxacin 前，務必與病人或團隊核對以下七大監管警訊毒性 <sup class="cite"><a href="#ref-11">[11]</a></sup>：① <strong>肌腱炎與肌腱斷裂</strong>（高齡與類固醇併用高風險）；② <strong>不可逆周邊神經病變</strong>；③ <strong>中樞神經系統（CNS）毒性</strong>；④ <strong>主動脈瘤破裂與剝離</strong>（風險增約 <strong>2.14 倍</strong>）；⑤ <strong>血糖異常</strong>（高齡糖尿病患尤須警覺）；⑥ <strong>hERG 阻斷與 QTc 延長</strong>（風險排序：Moxifloxacin &gt; Levofloxacin &gt; Ciprofloxacin）；⑦ <strong>困難梭狀桿菌腸炎（CDI）與微生態破壞</strong>。此外，院內積極<strong>剔除虛假 Penicillin 過敏標籤</strong>，是減少不必要 FQ 暴露的最高槓桿 ASP 策略之一。</p>
+
+<figure>
+  <img src="levofloxacin-assets/10_fq_clinical_stewardship.png" alt="氟喹諾酮類多系統毒性、國際監管限制與院內藥事管理策略" loading="lazy" decoding="async">
+  <figcaption><strong>圖 10｜氟喹諾酮類多系統毒性、國際監管限制與院內藥事管理策略。</strong>整合主動脈剝離（2.14 倍）、肌腱斷裂、QTc 風險排序、CDI 與 48–72 小時評估／去過敏標籤機制。<em>（註：原圖括號內大陸藥名及個別用語，於台灣臨床均統一採用英文學名與衛福部／FDA 驗證之「肌腱炎與肌腱斷裂」「困難梭狀桿菌」「單純性泌尿道感染」。）</em></figcaption>
+</figure>
+
+<!-- SECTION 7: INTERACTIVE TOOL + TRAFFIC LIGHT -->
+<h2 id="sec-tool">互動床邊決策檢核器與紅綠燈定位總表</h2>
+
+<section class="dashboard" aria-label="Levofloxacin 臨床決策與 2025 cUTI 四步驟快速檢核器">
+  <h3><i class="fas fa-stethoscope"></i> 互動工具：Levofloxacin 臨床情境與 2025 cUTI 快速檢核器</h3>
+  <p style="font-size:.86rem;margin-bottom:10px;">選擇臨床感染症場景並勾選病人關鍵風險因子，即時對照台灣與 2025 IDSA 指引定位（僅供教學模擬，非個別醫囑）：</p>
+  <div class="dash-grid">
+    <div class="dash-field">
+      <label for="simScenario">1. 選擇臨床感染症場景</label>
+      <select id="simScenario">
+        <option value="uuti">單純性泌尿道感染（uUTI：侷限膀胱、無發燒）</option>
+        <option value="cuti_sepsis" selected>複雜性泌尿道感染（cUTI：合併敗血症／休克）</option>
+        <option value="cuti_stepdown">cUTI / GNB 菌血症（培養已證實敏感、源頭已控）</option>
+        <option value="cap">社區型肺炎（CAP：台灣成人門診／住院）</option>
+        <option value="legionella">退伍軍人桿菌（Legionella）肺炎</option>
+        <option value="hap">高風險院內型肺炎（HAP/VAP：休克／高死亡風險）</option>
+        <option value="ssti">皮膚及軟組織感染（SSTI：典型蜂窩性組織炎／手術預防）</option>
+      </select>
+    </div>
+    <div class="dash-field">
+      <label for="simRenal">2. 腎功能狀態（CrCl）</label>
+      <select id="simRenal">
+        <option value="normal" selected>CrCl &gt; 50 mL/min（標準腎功能）</option>
+        <option value="mod">CrCl 20–50 mL/min（中度腎不全）</option>
+        <option value="low">CrCl &lt; 20 mL/min 或透析中</option>
+      </select>
+    </div>
+  </div>
+  <div class="dash-checks">
+    <label><input type="checkbox" id="chkTb"> 疑似肺結核（TB）尚未完成 CXR / 痰液排除</label>
+    <label><input type="checkbox" id="chkFqExp" checked> 過去 12 個月內曾使用 FQ 或檢出抗藥株（aOR 4.62–30.35）</label>
+    <label><input type="checkbox" id="chkProstate"> 男性發燒性 UTI 懷疑急性細菌性攝護腺炎／未解除阻塞</label>
+    <label><input type="checkbox" id="chkBoxWarn"> 合併黑框高風險（高齡併類固醇、主動脈瘤、QTc 延長）</label>
+  </div>
+  <div class="dash-out" id="dashOut" role="status" aria-live="polite"></div>
+</section>
+
+<div class="tbl-wrap">
+  <table>
+    <thead><tr><th>決策燈號</th><th>核心臨床情境</th><th>建議劑量、療程與執行前提</th></tr></thead>
+    <tbody>
+      <tr>
+        <td><span class="badge-g">🟢 綠燈｜明確優勢</span></td>
+        <td>① 已證實敏感菌降階／早期 IV-to-PO（cUTI、GNB 菌血症）<br>② <strong>退伍軍人桿菌（<em>Legionella</em>）肺炎</strong><br>③ <strong>已排除 TB</strong> 之有共病 CAP 或重度 β-lactam 過敏</td>
+        <td><strong>750 mg IV/PO QD</strong>（生體可用率 99%）；CAP 5–7d、<em>Legionella</em> 7–10d（重症 21d）、源頭已控 cUTI/GNB 菌血症 5–7d。</td>
+      </tr>
+      <tr>
+        <td><span class="badge-y">🟡 黃燈｜條件合併</span></td>
+        <td>① 高風險 HAP/VAP <strong>雙重抗綠膿桿菌夥伴</strong>（禁單藥經驗）<br>② 排除 12 月 FQ 暴露且本院抗藥未越線之<strong>非休克 cUTI</strong><br>③ 已證實敏感 G(-)/多重菌之特定 SSTI 或 OPAT 銜接</td>
+        <td>HAP 採 <strong>750 mg IV q24h + 抗綠膿 β-lactam</strong>，48–72h 降階；台灣健保 OPAT 代碼 <code>DA</code> / 案件 <code>09</code>（第 1–7 天）。</td>
+      </tr>
+      <tr>
+        <td><span class="badge-r">🔴 紅燈｜禁止／避用</span></td>
+        <td>① <strong>uUTI 第一線</strong>（FDA 20:1 / EMA 禁令）與 ASB<br>② 台灣<strong>疑似肺結核未排除</strong>之肺炎<br>③ 台灣敗血性 cUTI 盲目單藥（<em>E. coli</em> 46% 非敏感）<br>④ MRSA 感染、典型蜂窩性組織炎、清潔手術預防（用 Cefazolin）</td>
+        <td>避開 19.03 天 TB 延遲與七大黑框毒性；敗血性休克須對照同院近 12 月 Antibiogram 選 <strong>≥90% 敏感</strong>針劑。</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+<!-- SECTION 8: Q&A + ASP CHECKLIST -->
+<h2 id="sec-qa">常見臨床迷思破解（Q&amp;A）與台灣 ASP 七大把關清單</h2>
+
+<div class="qa-item">
+  <div class="qa-q">Q1：糖尿病或攝護腺肥大（BPH）的男性膀胱炎，沒有發燒，還算複雜性 UTI 嗎？需要開 Levofloxacin 嗎？</div>
+  <p class="qa-a"><strong>不再歸類為 cUTI，且禁止一線使用 FQ！</strong>依 2025 IDSA 指引，只要感染侷限於膀胱、沒有發燒或菌血症等系統性症狀，即使男性、高齡、糖尿病或 BPH 都屬於 <strong>uUTI</strong>，應避開 FQ 改選非 FQ 口服方案（僅男女療程天數不同）。</p>
+</div>
+<div class="qa-item">
+  <div class="qa-q">Q2：台灣 113 年監測 <em>E. coli</em> 對 Levofloxacin 敏感性仍有 54%，急診遇到敗血性腎盂腎炎可以先單用嗎？</div>
+  <p class="qa-a"><strong>強烈反對。</strong>54% 敏感意味著 <strong>46% 非敏感</strong>，已越過 2025 IDSA 明定「當地 <em>E. coli</em> 抗藥 &gt;45% 不可假設敏感」紅線；且敗血性休克須選用當地 Antibiogram 預測敏感率 <strong>≥90%</strong>（非休克敗血症 ≥80%）之針劑。Levofloxacin 應保留到血尿培養證實敏感後作為早期轉口服（IV-to-PO）的王牌！</p>
+</div>
+<div class="qa-item">
+  <div class="qa-q">Q3：腎功能 CrCl 35 mL/min 的病人開立 Levofloxacin 750 mg，第一劑應該先減半成 375 mg 嗎？</div>
+  <p class="qa-a"><strong>不可減半！</strong>首劑負荷劑量取決於分佈體積（V<sub>d</sub>）而非腎清除率，為了在治療初期迅速達到 C<sub>max</sub>/MIC ≥10，CrCl 20–50 mL/min 患者<strong>首劑必須維持完整 750 mg</strong>，後續維持劑量再延長間隔為 <strong>750 mg q48h</strong>。（<code>CrCl &lt; 20 mL/min</code> 或透析則須查核 TFDA 仿單與院內藥典。）</p>
+</div>
+<div class="qa-item">
+  <div class="qa-q">Q4：革蘭氏陰性菌血症（尿路來源）第 3 天已退燒且解除結石阻塞，若不想用 FQ，可以轉口服 β-lactam 嗎？</div>
+  <p class="qa-a"><strong>可以，但必須採高劑量優化方案！</strong>傳統低劑量口服 β-lactam 復發風險高於 FQ（Punjabi 2019, OR 2.05），但若使用 <strong>Amoxicillin 1000 mg q8h</strong>、<strong>Amox-clav 875–1000 mg q8h</strong> 或 <strong>Cephalexin 1000 mg q6h</strong>，研究證實療效與 FQ/TMP-SMX 相當。切記<strong>明確避用 Cefdinir、Nitrofurantoin 與初始單用口服 Fosfomycin</strong>。</p>
+</div>
+<div class="qa-item">
+  <div class="qa-q">Q5：院內型肺炎（HAP/VAP）是否所有致病菌都能 7 天停藥？</div>
+  <p class="qa-a"><strong>台美指引在此存在實務分歧。</strong>2016 IDSA/ATS 強烈建議不分菌種一律 7 天並搭配 PCT 評估；但 2018 台灣《肺炎診治指引》引述統合分析警語，提醒<strong>非葡萄糖發酵革蘭氏陰性桿菌（<em>P. aeruginosa</em>、<em>A. baumannii</em>）</strong>僅給 7 天復發率可能較高，建議依宿主免疫與臨床反應保留延長彈性。</p>
+</div>
+
+<h3>台灣 ASP 與健保 OPAT 七大臨床把關清單</h3>
+<ul class="asp-list">
+  <li><strong>① 確認細菌感染並先採檢</strong>：區分蜂窩性組織炎與非感染發炎，嚴格排除無症狀菌尿症（ASB），投藥前完成適當培養。</li>
+  <li><strong>② 台灣結核病（TB）排檢紅線</strong>：懷疑 TB 者先完成 CXR 與痰液 AFB / TB PCR，避開 19.03 天延遲診斷與 OR 2.7–2.81 抗藥風險。</li>
+  <li><strong>③ 核對 12 個月 FQ 暴露史與本院 Antibiogram</strong>：確認個人暴露（aOR 4.62–30.35）與台灣 <em>E. coli</em> 46% 紅線；敗血性休克 ≥90%、非休克敗血症 ≥80%。</li>
+  <li><strong>④ 安全篩檢、首劑不減量與剔除虛假 Penicillin 過敏標籤</strong>：評估七大黑框毒性、落實 CrCl 20–50 首劑 750 mg，去過敏標籤以減少被迫用 FQ。</li>
+  <li><strong>⑤ 48–72 小時動態再評估與降階</strong>：配合藥師審核、CDSS 智能警示（非上班時間減延遲 80%）與感染科會診（27% 停藥／62% 轉口服）。</li>
+  <li><strong>⑥ 早期 IV-to-PO 與短療程停藥</strong>：CAP 5–7 天（2–4 天轉口服）、HAP 7 天（非發酵菌彈性）、源頭已控 cUTI/GNB 菌血症 5–7 天（排除急性攝護腺炎）。</li>
+  <li><strong>⑦ 銜接台灣健保 OPAT 獎勵方案</strong>：以特定治療代碼 <code>DA</code>、案件分類 <code>09</code>（第 1–7 天）推動門診／急診／早期出院分流；能安全口服則優先 1:1 轉銜。</li>
+</ul>
+
+<!-- REFERENCES -->
+<h2 id="references">參考文獻與官方規範</h2>
+<ol class="ref-list">
+  <li id="ref-1">Trautner BW, et al. 2025 IDSA Clinical Practice Guideline for Complicated Urinary Tract Infections (endorsed by AMMI-CA, ASM, AUA, ESCMID, SAEM, SHM, SIDP). <em>Clinical Infectious Diseases</em> 2025.</li>
+  <li id="ref-2">Metlay JP, Waterer GW, Long AC, et al. Diagnosis and Treatment of Adults with Community-acquired Pneumonia: An Official Clinical Practice Guideline of the ATS and IDSA. <em>Am J Respir Crit Care Med</em> 2019.</li>
+  <li id="ref-3">Kalil AC, Metersky ML, Klompas M, et al. Management of Adults With Hospital-acquired and Ventilator-associated Pneumonia: 2016 Clinical Practice Guidelines by the IDSA and ATS. <em>Clinical Infectious Diseases</em> 2016.</li>
+  <li id="ref-4">台灣胸腔暨重症加護醫學會、台灣感染症醫學會：《台灣肺炎診治指引》（2018；含第二章 CAP/HCAP、第三章 HAP/VAP、TNIS 2016 與 TSAR 監測數據）。</li>
+  <li id="ref-5">Li et al. Short-Course vs. Longer-Course Antibiotic Therapy for Adult Community-Acquired Pneumonia: Systematic Review and Meta-Analysis of 21 Randomized Controlled Trials (2026).</li>
+  <li id="ref-6">Yahav D, Franceschini E, Koppel F, et al. Seven Versus 14 Days of Antibiotic Therapy for Uncomplicated Gram-negative Bacteremia: A Noninferiority Randomized Controlled Trial (<em>n</em>=604). <em>Clinical Infectious Diseases</em> 2018.</li>
+  <li id="ref-7">von Dach E, Albrich WC, Brunel AS, et al. Effect of C-Reactive Protein-Guided Antibiotic Treatment Duration, 7-Day Treatment, or 14-Day Treatment on 30-Day Clinical Failure Rate in Patients With Uncomplicated Gram-Negative Bacteremia (<em>n</em>=504). <em>JAMA</em> 2020.</li>
+  <li id="ref-8">GNB 菌血症早期 IV-to-PO 與生體可用率實證：Kutob LF et al. (2016, <em>n</em>=362)、Punjabi C et al. (2019, <em>n</em>=2,289)、Mponponsuo K et al. (2022, <em>n</em>=2,012)、Geyer 2023 / McAlister 2022 / Bjork 2023，及 Sojo-Dorado J et al. (FOREST post-hoc analysis, 2023, <em>n</em>=108).</li>
+  <li id="ref-9">衛生福利部疾病管制署：《台灣抗生素管理手冊（草案）》（含 SSTI 三階段八步驟、清潔手術 Cefazolin 預防與門診三日原則）。</li>
+  <li id="ref-10">Offenberger M. <em>Von Nautilus und Sapiens. Einführung in die Evolutionstheorie</em> (dtv)；結合 2026-12-17 Levofloxacin 抗藥性與生物演化機制分析（QRDR / MSW / PMQR）。</li>
+  <li id="ref-11">U.S. Food and Drug Administration (FDA) Fluoroquinolone Boxed Warning Update (2016; Advisory Committee 20:1 vote) &amp; European Medicines Agency (EMA) PRAC Restrictions (2018).</li>
+  <li id="ref-12">台灣 113 年（2024）全國抗生素抗藥性監測年報、中央健康保險署《全民健康保險門診靜脈抗生素治療（OPAT）獎勵方案》（健保醫字第 1140117016 / 1140123439 / 1150108185 號），以及 CENRA+ Healthcare《中化抗生素介紹_r1.pdf》（佐淨菌® / Leflodal®）獨立實證審計。</li>
+</ol>
+
+<footer>
+  <p><strong>免責聲明：</strong>本文為醫療專業繼續教育與實證文獻整理，<strong>非診斷工具，非個別醫療建議</strong>。臨床處方決策仍須依個別病人腎功能、過敏史、本院即時 Antibiogram 與衛福部最新核准仿單綜合判斷。本文部分結構與視覺排程由人工智慧（AI）協助整理並經跨指引人工覆核，建議臨床使用前核對原始指引全文。</p>
+  <p><a class="back-bottom" href="../index.html#teaching">← 回到演講教學列表</a></p>
+</footer>
+</main>
+
+<script>
+(function () {
+  var sc = document.getElementById('simScenario');
+  var ren = document.getElementById('simRenal');
+  var tb = document.getElementById('chkTb');
+  var exp = document.getElementById('chkFqExp');
+  var pros = document.getElementById('chkProstate');
+  var warn = document.getElementById('chkBoxWarn');
+  var out = document.getElementById('dashOut');
+  if (!sc || !out) return;
+
+  function update() {
+    var s = sc.value, r = ren.value;
+    var badge = '🟡 黃燈｜條件評估', color = '#f4a261', title = '', body = [];
+
+    if (s === 'uuti') {
+      badge = '🔴 紅燈｜禁止第一線使用 FQ'; color = '#ef4444';
+      title = '2025 IDSA uUTI：嚴禁將 Levofloxacin 列為第一線';
+      body.push('感染侷限膀胱且無系統症狀（含男性、高齡、DM、BPH）即屬 uUTI；FDA（20:1）與 EMA 嚴禁一線用 FQ，請依當地藥敏改選非 FQ 口服方案（ASB 不給藥）。');
+    } else if (s === 'cuti_sepsis') {
+      if (exp.checked) {
+        badge = '🔴 紅燈｜排除經驗性 FQ'; color = '#ef4444';
+        title = '2025 IDSA cUTI 四步驟：不可經驗性單用 Levofloxacin';
+        body.push('台灣 2024 E. coli 非敏感率 46%（越過 >45% 紅線）且具近 12 個月 FQ 暴露史（aOR 4.62–30.35）。請依本院近 12 月 Antibiogram 選用敏感率 ≥90%（休克）或 ≥80%（非休克敗血症）之靜脈藥物，並立即控制感染源。');
+      } else {
+        badge = '🔴 紅燈｜台灣生態不宜單藥經驗用'; color = '#ef4444';
+        title = '台灣 E. coli 非敏感 46% 已越線：敗血性 cUTI 須對照 Antibiogram';
+        body.push('即使無暴露史，當地尿液 E. coli FQ 抗藥 >45% 即不可假設敏感。建議先選 ≥90%（休克）或 ≥80%（敗血症）之靜脈針劑，待培養證實敏感後再降階轉口服。');
+      }
+    } else if (s === 'cuti_stepdown') {
+      if (pros.checked) {
+        badge = '🟡 黃燈｜可轉口服，但不可縮短至 5–7 天'; color = '#f4a261';
+        title = '培養證實敏感可善用 99% 生體可用率，但須延長療程／先解阻塞';
+        body.push('若懷疑急性細菌性攝護腺炎，療程須維持 10–14 天；若有未解除結石阻塞，須先完成源頭控制。');
+      } else {
+        badge = '🟢 綠燈｜最佳優勢場域（降階早轉口服）'; color = '#22c55e';
+        title = '確認敏感且源頭已控：Levofloxacin 750 mg PO QD，總療程 5–7 天';
+        body.push('99% 生體可用率（Kutob 2016 失敗率僅 2%）＋ 5–7 天短療程（2025 IDSA RR 1.00；Yahav 2018），可顯著縮短住院 6–6.3 天。');
+      }
+    } else if (s === 'cap') {
+      if (tb.checked) {
+        badge = '🔴 紅燈｜台灣肺結核排檢紅線'; color = '#ef4444';
+        title = '疑似 TB 未排除前禁止經驗性開立呼吸性 FQ（GRADE 2C）';
+        body.push('台灣未排除結核即開立 FQ 平均延遲診斷 19.03 天並推升結核 FQ 抗藥（OR 2.7–2.81）。請先送痰液 AFB / TB PCR，改用 β-lactam + Macrolide（GRADE 1B）。');
+      } else {
+        badge = '🟢 綠燈｜已排除 TB 之有共病 CAP 適用'; color = '#22c55e';
+        title = 'Levofloxacin 750 mg IV/PO QD（5–7 天短療程，2–4 天可早轉口服）';
+        body.push('台灣肺炎鏈球菌維持 94% 敏感，且避開 Azithromycin 單藥高抗藥陷阱；2026 統合分析（21 RCTs）確認 ≤5 天臨床成功率 RR=1.00。');
+      }
+    } else if (s === 'legionella') {
+      badge = '🟢 綠燈｜退伍軍人桿菌首選'; color = '#22c55e';
+      title = 'Levofloxacin 750 mg IV/PO QD（7–10 天；重症／免疫不全至 21 天）';
+      body.push('相較 Macrolide 具更低死亡率與較短住院天數（GRADE 2C）。');
+    } else if (s === 'hap') {
+      badge = '🟡 黃燈｜僅作雙重抗綠膿桿菌合併夥伴'; color = '#f4a261';
+      title = '抗綠膿 β-lactam ＋ Levofloxacin 750 mg IV q24h（48–72h 降階）';
+      body.push('台灣 P. aeruginosa 敏感性 75%，不可單藥經驗使用；不例行抗 MRSA（TNIS S. aureus ~10%）。原則 7 天，非發酵菌依台灣指引保留延長彈性。');
+    } else if (s === 'ssti') {
+      badge = '🔴 紅燈｜非典型蜂窩性組織炎／MRSA／手術預防首選'; color = '#ef4444';
+      title = '清潔手術預防首選 Cefazolin；典型 SSTI 優先 β-lactam 與引流';
+      body.push('依台灣 ASP 八步驟落實門診 ≤3 天原則與 72 小時評估；Levofloxacin 僅保留於證實敏感之多重菌／G(-) SSTI 或重度過敏無替代時。');
+    }
+
+    if (r === 'mod') {
+      body.push('<strong>腎功能劑量提醒（CrCl 20–50 mL/min）：</strong>採 750 mg 療程時，<strong>首劑維持完整負荷劑量 750 mg</strong>，後續改為 <strong>750 mg q48h</strong>。');
+    } else if (r === 'low') {
+      body.push('<strong>腎功能劑量提醒（CrCl &lt; 20 mL/min 或透析）：</strong>本教學工具來源未轉錄此區間確切切點，開立前務必查對衛福部核准仿單與院內藥典！');
+    }
+    if (warn.checked) {
+      body.push('<strong>FDA/EMA 黑框毒性提醒：</strong>病人具高風險因子（肌腱斷裂／主動脈瘤 2.14 倍／QTc／血糖異常），請優先評估非 FQ 替代方案或檢視是否可剔除虛假 Penicillin 過敏標籤。');
+    }
+
+    out.style.borderLeftColor = color;
+    out.innerHTML = '<div class="dash-out-title" style="color:' + color + ';">' + badge + ' — ' + title + '</div>' +
+                    body.map(function (t) { return '<p style="margin:6px 0 0;font-size:.88rem;color:#cbd5e1;">' + t + '</p>'; }).join('');
+  }
+
+  [sc, ren, tb, exp, pros, warn].forEach(function (el) { el.addEventListener('change', update); });
+  update();
+})();
+</script>
+</body>
+</html>
