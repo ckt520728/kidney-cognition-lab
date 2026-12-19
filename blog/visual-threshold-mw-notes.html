@@ -1,0 +1,1255 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Scholz et al. (2026) Communications Psychology 論文手寫風格研讀筆記：239 位受試者、12 項視覺搜尋實驗揭露未標記標準試次（80%）表現逼近心智漫遊（OFF）而非專注（ON），且偏差隨刺激複雜度降低而加劇。">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Kidney &amp; Cognition Lab｜朱國大醫師">
+<meta property="og:url" content="https://kidney-cognition-lab.vercel.app/blog/visual-threshold-mw-notes.html">
+<meta property="og:title" content="視覺閾值估計為何被心智漫遊系統性低估？｜Scholz et al. (2026) 手寫研讀筆記本">
+<meta property="og:description" content="8 頁互動手寫筆記本 + 6 張原論文高解析圖表 + A4 PDF 下載：解析 239 人 12 項視覺搜尋實驗如何顛覆傳統心理物理學假設。">
+<meta property="og:image" content="https://kidney-cognition-lab.vercel.app/blog/visual-threshold-mw-assets/og-preview.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="視覺閾值估計為何被心智漫遊系統性低估？｜Scholz et al. (2026) 手寫研讀筆記本">
+<meta name="twitter:description" content="8 頁互動手寫筆記本 + 原論文圖表 + A4 PDF 下載。">
+<meta name="twitter:image" content="https://kidney-cognition-lab.vercel.app/blog/visual-threshold-mw-assets/og-preview.png">
+<title>視覺閾值估計與心智漫遊偏差｜Scholz et al. (2026) 手寫研讀筆記</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Klee+One:wght@400;600&family=LXGW+WenKai+TC:wght@400;700&family=Patrick+Hand&display=swap" rel="stylesheet">
+<style>
+:root {
+  --desk-bg: #1e242c;
+  --header-bg: #141922;
+  --header-border: #2c3647;
+  --paper-bg: #fdfaf0;
+  --rule-blue: rgba(147, 197, 253, 0.34);
+  --margin-red: rgba(220, 38, 38, 0.42);
+  --ink-blue: #18345e;
+  --ink-red: #b91c1c;
+  --ink-green: #166534;
+  --ink-muted: #475569;
+  --hl-yellow: rgba(253, 224, 71, 0.56);
+  --sticky-yellow: #fef9c3;
+  --sticky-mint: #dcfce7;
+  --sticky-rose: #fee2e2;
+  --sticky-sky: #e0f2fe;
+  --font-head: 'LXGW WenKai TC', 'Klee One', 'Patrick Hand', 'DFKai-SB', cursive, sans-serif;
+  --font-body: 'LXGW WenKai TC', 'Klee One', 'Caveat', 'Microsoft JhengHei', sans-serif;
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  background:
+    radial-gradient(circle at 20% 10%, rgba(77, 217, 207, 0.06), transparent 40%),
+    radial-gradient(circle at 80% 90%, rgba(244, 162, 97, 0.05), transparent 40%),
+    var(--desk-bg);
+  font-family: var(--font-body);
+  color: var(--ink-blue);
+  min-height: 100vh;
+  line-height: 1.58;
+}
+
+/* ===== Dark App Header ===== */
+.app-header {
+  position: sticky;
+  top: 0;
+  z-index: 200;
+  background: var(--header-bg);
+  border-bottom: 1px solid var(--header-border);
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.35);
+}
+
+.header-top {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 12px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.brand h1 {
+  font-family: var(--font-head);
+  font-size: 1.22rem;
+  color: #f8fafc;
+  letter-spacing: 0.02em;
+}
+
+.brand p {
+  font-size: 0.8rem;
+  color: #94a3b8;
+  margin-top: 2px;
+}
+
+.header-actions {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.btn {
+  appearance: none;
+  border: 1px solid #3b4a62;
+  background: #232d3f;
+  color: #e2e8f0;
+  padding: 7px 14px;
+  border-radius: 8px;
+  font-family: var(--font-body);
+  font-size: 0.84rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.15s, border-color 0.15s, transform 0.1s;
+}
+
+.btn:hover { background: #2d3a52; border-color: #64748b; }
+.btn-primary { background: #0f766e; border-color: #14b8a6; color: #ffffff; }
+.btn-primary:hover { background: #0d9488; }
+
+/* ===== Page Tabs ===== */
+.tab-bar {
+  background: #18202c;
+  border-top: 1px solid #263142;
+  padding: 8px 16px;
+  overflow-x: auto;
+  scrollbar-width: thin;
+}
+
+.tab-list {
+  max-width: 1120px;
+  margin: 0 auto;
+  display: flex;
+  gap: 6px;
+  flex-wrap: nowrap;
+}
+
+.tab-btn {
+  flex: 0 0 auto;
+  border: 1px solid transparent;
+  background: rgba(255, 255, 255, 0.04);
+  color: #94a3b8;
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-family: var(--font-body);
+  font-size: 0.79rem;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: all 0.15s;
+}
+
+.tab-btn:hover { background: rgba(255, 255, 255, 0.09); color: #e2e8f0; }
+.tab-btn.active {
+  background: #fdfaf0;
+  color: #b91c1c;
+  font-weight: 700;
+  border-color: #f59e0b;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
+}
+
+/* ===== Notebook Desk & Sheets ===== */
+.notebook-stage {
+  max-width: 900px;
+  margin: 26px auto 48px;
+  padding: 0 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.sheet {
+  position: relative;
+  width: 210mm;
+  max-width: 100%;
+  min-height: 286mm;
+  margin: 0 auto;
+  background-color: var(--paper-bg);
+  background-image:
+    linear-gradient(90deg, transparent 54px, var(--margin-red) 54px, var(--margin-red) 55.5px, transparent 55.5px),
+    repeating-linear-gradient(to bottom, transparent 0px, transparent 25px, var(--rule-blue) 25px, var(--rule-blue) 26px);
+  background-position: 0 0, 0 18px;
+  border-radius: 4px 10px 10px 4px;
+  box-shadow:
+    0 18px 40px rgba(0, 0, 0, 0.45),
+    inset 14px 0 18px -12px rgba(0, 0, 0, 0.16);
+  padding: 20px 26px 36px 72px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  overflow: hidden;
+}
+
+/* Left Binder Rings */
+.sheet::before {
+  content: "";
+  position: absolute;
+  top: 22px;
+  bottom: 22px;
+  left: 12px;
+  width: 26px;
+  background-image:
+    radial-gradient(circle at 18px 18px, #252c36 5.5px, #94a3b8 6.5px, transparent 7.5px),
+    linear-gradient(90deg, #475569 0%, #cbd5e1 45%, #334155 100%);
+  background-size: 26px 46px, 16px 6px;
+  background-repeat: repeat-y, repeat-y;
+  background-position: 0 0, 0 15px;
+  pointer-events: none;
+  opacity: 0.92;
+}
+
+body.paged-mode .sheet { display: none; }
+body.paged-mode .sheet.active { display: flex; }
+
+/* ===== Typography & Page Header ===== */
+.sheet-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 14px;
+  border-bottom: 2.5px solid rgba(185, 28, 28, 0.72);
+  padding-bottom: 8px;
+  margin-bottom: 11px;
+}
+
+.page-title {
+  font-family: var(--font-head);
+  font-size: 1.36rem;
+  font-weight: 700;
+  color: var(--ink-red);
+  line-height: 1.28;
+}
+
+.section-sym {
+  font-size: 1.46rem;
+  margin-right: 4px;
+  color: #991b1b;
+}
+
+.side-note {
+  flex: 0 0 auto;
+  max-width: 225px;
+  font-size: 0.75rem;
+  color: var(--ink-green);
+  line-height: 1.38;
+  text-align: right;
+  transform: rotate(-1.1deg);
+  border-left: 2px dashed rgba(22, 101, 52, 0.4);
+  padding-left: 8px;
+}
+
+.subhead {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 10px 0 6px;
+}
+
+.sub-num {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 26px;
+  height: 26px;
+  border-radius: 52% 48% 54% 46% / 48% 54% 46% 52%;
+  border: 2px solid var(--ink-red);
+  color: var(--ink-red);
+  font-family: var(--font-head);
+  font-size: 0.74rem;
+  font-weight: 700;
+  flex-shrink: 0;
+  background: rgba(254, 226, 226, 0.45);
+}
+
+.subhead h2 {
+  font-family: var(--font-head);
+  font-size: 1.02rem;
+  color: var(--ink-red);
+  border-bottom: 2px solid rgba(185, 28, 28, 0.48);
+  padding-bottom: 1px;
+  border-radius: 0 0 8px 3px;
+}
+
+p, li {
+  font-size: 0.84rem;
+  color: var(--ink-blue);
+  line-height: 1.54;
+}
+
+ul.notes-list {
+  padding-left: 18px;
+  margin: 4px 0 7px;
+}
+
+ul.notes-list li {
+  margin-bottom: 3.5px;
+}
+
+code {
+  font-family: Consolas, 'Courier New', monospace;
+  font-size: 0.9em;
+  background: rgba(30, 58, 138, 0.08);
+  padding: 0 3px;
+  border-radius: 3px;
+  color: #1e3a8a;
+}
+
+/* Highlight & Hand-drawn Red Circle */
+.hl {
+  background: linear-gradient(104deg, rgba(253, 224, 71, 0) 0.9%, var(--hl-yellow) 2.4%, rgba(253, 224, 71, 0.65) 95%, rgba(253, 224, 71, 0) 99%);
+  padding: 0 3px;
+  border-radius: 3px;
+  font-weight: 700;
+}
+
+.red-circle {
+  display: inline-block;
+  color: var(--ink-red);
+  font-weight: 700;
+  padding: 1px 8px;
+  border: 2px solid #dc2626;
+  border-radius: 58% 42% 53% 47% / 46% 56% 44% 54%;
+  background: rgba(254, 226, 226, 0.25);
+  transform: rotate(-0.8deg);
+  margin: 0 2px;
+}
+
+.ink-green { color: var(--ink-green); font-weight: 700; }
+.ink-red { color: var(--ink-red); font-weight: 700; }
+
+/* ===== Visual Elements ===== */
+.grid-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin: 7px 0;
+}
+
+.grid-3 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+  margin: 7px 0;
+}
+
+.card-left {
+  background: rgba(255, 255, 255, 0.72);
+  border: 1px solid rgba(30, 58, 138, 0.22);
+  border-left: 4.5px solid #1d4ed8;
+  border-radius: 4px 8px 8px 4px;
+  padding: 7px 10px;
+}
+
+.card-left.teal { border-left-color: #0d9488; background: rgba(240, 253, 250, 0.78); }
+.card-left.red { border-left-color: #dc2626; background: rgba(254, 242, 242, 0.8); }
+.card-left.amber { border-left-color: #d97706; background: rgba(255, 251, 235, 0.85); }
+.card-left.green { border-left-color: #15803d; background: rgba(240, 253, 244, 0.82); }
+
+.card-title {
+  font-family: var(--font-head);
+  font-size: 0.84rem;
+  font-weight: 700;
+  margin-bottom: 3px;
+  color: #0f172a;
+}
+
+/* Sticky Note */
+.sticky {
+  background: var(--sticky-yellow);
+  border: 1.5px solid #eab308;
+  border-radius: 3px 10px 4px 8px;
+  padding: 7px 11px;
+  margin: 7px 0;
+  box-shadow: 3px 3px 0 rgba(180, 145, 20, 0.22);
+  position: relative;
+}
+
+.sticky.mint { background: var(--sticky-mint); border-color: #22c55e; box-shadow: 3px 3px 0 rgba(22, 163, 74, 0.18); }
+.sticky.rose { background: var(--sticky-rose); border-color: #ef4444; box-shadow: 3px 3px 0 rgba(220, 38, 38, 0.18); }
+.sticky.sky { background: var(--sticky-sky); border-color: #0284c7; box-shadow: 3px 3px 0 rgba(2, 132, 199, 0.18); }
+
+.sticky-label {
+  display: inline-block;
+  font-family: var(--font-head);
+  font-size: 0.77rem;
+  font-weight: 700;
+  color: var(--ink-red);
+  margin-bottom: 2px;
+}
+
+/* Dashed Example / Case Box */
+.case-box {
+  border: 2px dashed #1e40af;
+  background: rgba(239, 246, 255, 0.56);
+  border-radius: 8px;
+  padding: 7px 11px;
+  margin: 7px 0;
+}
+
+.case-box.warn {
+  border-color: #b91c1c;
+  background: rgba(254, 242, 242, 0.58);
+}
+
+.case-tag {
+  display: inline-block;
+  background: #1e40af;
+  color: #fff;
+  font-size: 0.71rem;
+  font-weight: 700;
+  padding: 1px 7px;
+  border-radius: 4px;
+  margin-bottom: 4px;
+}
+
+.case-box.warn .case-tag { background: #b91c1c; }
+
+/* Sketchy Hand-Ruled Table */
+table.sketch-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 6px 0;
+  font-size: 0.76rem;
+  background: rgba(255, 255, 255, 0.76);
+  border: 2px solid #334155;
+  border-radius: 4px;
+}
+
+table.sketch-table th {
+  background: rgba(30, 58, 138, 0.11);
+  color: var(--ink-red);
+  font-family: var(--font-head);
+  font-weight: 700;
+  text-align: left;
+  padding: 4.5px 6px;
+  border: 1.5px solid #475569;
+}
+
+table.sketch-table td {
+  padding: 4px 6px;
+  border: 1px dashed #64748b;
+  color: var(--ink-blue);
+  vertical-align: top;
+  line-height: 1.42;
+}
+
+/* Flow Boxes & Arrows */
+.flow-row {
+  display: flex;
+  align-items: stretch;
+  gap: 5px;
+  margin: 7px 0;
+  flex-wrap: nowrap;
+}
+
+.flow-step {
+  flex: 1;
+  background: rgba(255, 255, 255, 0.82);
+  border: 1.8px solid #1e3a8a;
+  border-radius: 7px;
+  padding: 6px 7px;
+  font-size: 0.75rem;
+  line-height: 1.38;
+}
+
+.flow-step > strong:first-child { color: var(--ink-red); display: block; margin-bottom: 2px; font-size: 0.77rem; }
+.flow-step strong { color: var(--ink-red); }
+.flow-arrow {
+  display: flex;
+  align-items: center;
+  font-weight: 700;
+  color: var(--ink-red);
+  font-size: 1rem;
+  flex-shrink: 0;
+}
+
+/* Taped Infographic Clipping */
+.clipping {
+  position: relative;
+  margin: 7px 0 6px;
+  background: #ffffff;
+  border: 1.5px solid #94a3b8;
+  border-radius: 5px;
+  padding: 5px 6px 4px;
+  box-shadow: 0 3px 10px rgba(15, 23, 42, 0.12);
+}
+
+.clipping::before {
+  content: "";
+  position: absolute;
+  top: -7px;
+  left: 50%;
+  transform: translateX(-50%) rotate(-1.5deg);
+  width: 68px;
+  height: 14px;
+  background: rgba(253, 224, 71, 0.58);
+  border: 1px solid rgba(202, 138, 4, 0.35);
+}
+
+.clipping img {
+  max-width: 100%;
+  width: auto;
+  max-height: 245px;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+  border-radius: 3px;
+  object-fit: contain;
+}
+
+.clipping.tall img {
+  max-height: 295px;
+}
+
+.clipping figcaption {
+  font-size: 0.71rem;
+  color: #334155;
+  margin-top: 4px;
+  line-height: 1.36;
+  padding: 0 3px;
+}
+
+.clip-pair {
+  display: grid;
+  grid-template-columns: 1.25fr 1fr;
+  gap: 8px;
+  margin: 6px 0;
+}
+
+.clip-pair .clipping { margin: 0; }
+.clip-pair .clipping img { max-height: 185px; }
+
+/* Checklist with Tick Boxes */
+.checklist {
+  list-style: none;
+  padding-left: 0;
+  margin: 5px 0;
+}
+
+.checklist li {
+  display: flex;
+  align-items: flex-start;
+  gap: 7px;
+  margin-bottom: 4px;
+  font-size: 0.79rem;
+  line-height: 1.44;
+}
+
+.checklist input[type="checkbox"] {
+  margin-top: 3px;
+  width: 14px;
+  height: 14px;
+  accent-color: #b91c1c;
+  flex-shrink: 0;
+  cursor: pointer;
+}
+
+/* Quote Box */
+.quote-box {
+  border-left: 4px solid #166534;
+  background: rgba(220, 252, 231, 0.45);
+  padding: 6px 10px;
+  margin: 6px 0;
+  font-style: italic;
+  font-size: 0.8rem;
+  line-height: 1.48;
+}
+
+.quote-src {
+  display: block;
+  text-align: right;
+  font-style: normal;
+  font-size: 0.73rem;
+  color: var(--ink-green);
+  margin-top: 2px;
+}
+
+/* Formula Pill */
+.formula-pill {
+  display: inline-block;
+  font-family: 'Times New Roman', Georgia, serif;
+  font-style: italic;
+  font-weight: 700;
+  background: rgba(255, 255, 255, 0.9);
+  border: 1.5px solid #334155;
+  border-radius: 6px;
+  padding: 2px 9px;
+  color: #0f172a;
+  font-size: 0.86rem;
+}
+
+/* Sheet Footer */
+.sheet-footer {
+  margin-top: 8px;
+  padding-top: 5px;
+  border-top: 1px dashed rgba(30, 58, 138, 0.28);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.73rem;
+  color: var(--ink-muted);
+}
+
+.page-num {
+  font-family: var(--font-head);
+  font-weight: 700;
+  color: var(--ink-red);
+}
+
+/* Paged Navigation Bar at Bottom */
+.pager-controls {
+  max-width: 900px;
+  margin: -18px auto 36px;
+  padding: 0 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+body:not(.paged-mode) .pager-controls { display: none; }
+
+/* ===== Exact A4 Print Settings ===== */
+@page {
+  size: A4 portrait;
+  margin: 0;
+}
+
+@media print {
+  body {
+    background: #ffffff !important;
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+  .app-header, .tab-bar, .pager-controls { display: none !important; }
+  .notebook-stage {
+    max-width: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    gap: 0 !important;
+  }
+  .sheet, body.paged-mode .sheet {
+    display: flex !important;
+    width: 210mm !important;
+    height: 297mm !important;
+    min-height: 297mm !important;
+    max-height: 297mm !important;
+    margin: 0 !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+    padding: 12mm 11mm 10mm 19mm !important;
+    page-break-after: always !important;
+    break-after: page !important;
+    overflow: hidden !important;
+  }
+  .sheet:last-child {
+    page-break-after: auto !important;
+    break-after: auto !important;
+  }
+  .page-title { font-size: 1.2rem !important; }
+  .subhead { margin: 8px 0 4px !important; }
+  .subhead h2 { font-size: 0.94rem !important; }
+  p, li { font-size: 0.75rem !important; line-height: 1.42 !important; }
+  table.sketch-table { font-size: 0.69rem !important; }
+  table.sketch-table th, table.sketch-table td { padding: 3.5px 5px !important; }
+  .clipping img { max-height: 215px !important; }
+  .clipping.tall img { max-height: 270px !important; }
+  .clip-pair .clipping img { max-height: 165px !important; }
+  .clipping figcaption { font-size: 0.64rem !important; line-height: 1.3 !important; }
+  .grid-2 { display: grid !important; grid-template-columns: 1fr 1fr !important; gap: 8px !important; }
+  .grid-3 { display: grid !important; grid-template-columns: repeat(3, 1fr) !important; gap: 7px !important; }
+  .clip-pair { display: grid !important; grid-template-columns: 1.25fr 1fr !important; gap: 8px !important; }
+  .flow-row { display: flex !important; flex-direction: row !important; gap: 5px !important; }
+  .flow-arrow { transform: none !important; }
+  .quote-box { font-size: 0.73rem !important; padding: 5px 8px !important; }
+  .checklist li { font-size: 0.73rem !important; margin-bottom: 3px !important; }
+}
+
+@media screen and (max-width: 780px) {
+  .sheet { padding: 16px 14px 32px 54px; min-height: auto; }
+  .grid-2, .grid-3, .clip-pair { grid-template-columns: 1fr; }
+  .flow-row { flex-direction: column; }
+  .flow-arrow { justify-content: center; transform: rotate(90deg); }
+}
+</style>
+</head>
+<body class="paged-mode">
+
+<!-- ===== Dark Header Bar ===== -->
+<header class="app-header">
+  <div class="header-top">
+    <div class="brand">
+      <h1>Visual Threshold Estimation Is Biased by Phases of Inattention｜手寫研讀筆記本</h1>
+      <p>Scholz, Reichert, Schmid, Weischner, Knight &amp; Dürschmid · Communications Psychology (2026) 4:176 · N = 239</p>
+    </div>
+    <div class="header-actions">
+      <a class="btn" href="../index.html#teaching" style="text-decoration:none;">← 返回首頁</a>
+      <a class="btn" href="./visual-threshold-mw-assets/Visual_Threshold_MW_Handwritten_Notes.pdf" target="_blank" rel="noopener" style="text-decoration:none;">下載 A4 PDF</a>
+      <button type="button" class="btn" id="toggleViewBtn">切換：單頁捲動（Single Page）</button>
+      <button type="button" class="btn btn-primary" id="printBtn">列印 / 匯出 A4 PDF</button>
+    </div>
+  </div>
+  <nav class="tab-bar" aria-label="筆記頁籤">
+    <div class="tab-list" id="tabList">
+      <button type="button" class="tab-btn active" data-page="1">Page 1：研究核心與視覺階層</button>
+      <button type="button" class="tab-btn" data-page="2">Page 2：12 項範式與經驗取樣</button>
+      <button type="button" class="tab-btn" data-page="3">Page 3：評分分佈與反應時間</button>
+      <button type="button" class="tab-btn" data-page="4">Page 4：心理計量曲線與閾值</button>
+      <button type="button" class="tab-btn" data-page="5">Page 5：刺激複雜度與貝氏檢定</button>
+      <button type="button" class="tab-btn" data-page="6">Page 6：閾上準確率與解耦辯證</button>
+      <button type="button" class="tab-btn" data-page="7">Page 7：自評悖論與方法學警示</button>
+      <button type="button" class="tab-btn" data-page="8">Page 8：限制、檢核清單與文獻</button>
+    </div>
+  </nav>
+</header>
+
+<main class="notebook-stage" id="notebookStage">
+
+<!-- ==================== PAGE 1 ==================== -->
+<section class="sheet active" data-page="1">
+  <div>
+    <div class="sheet-header">
+      <h1 class="page-title"><span class="section-sym">§</span>1. 研究背景、核心張力與腹側視覺階層假說 🧠</h1>
+      <div class="side-note">Scholz et al. (2026)<br><em>Commun. Psychol.</em> 4:176<br>N = 239 · 12 項行為實驗</div>
+    </div>
+
+    <div class="subhead"><span class="sub-num">1.1</span><h2>傳統視覺閾值測量的隱含盲點</h2></div>
+    <ul class="notes-list">
+      <li><strong>常規假設</strong>：視覺知覺閾值（visual perception threshold）通常需累積數千次長時間試次，藉此擬合心理計量函數（psychometric function），並<span class="hl">預設受試者全程維持專注（ON state）</span>——但這項基本假設過去從未經過實證檢驗。</li>
+      <li><strong>生理與認知現實</strong>：跨物種（人類、猴子、齧齒類）大腦狀態會隨時間波動；人類日常生活中高達 <strong>50%</strong> 清醒時間處於心智漫遊（mind wandering, MW / OFF state；Killingsworth &amp; Gilbert, 2010）。</li>
+      <li><strong>核心發現搶先看</strong>：在所有 12 項實驗中，佔多數的 80% 未標記標準試次（Unlabeled trials），其閾值與閾上準確率皆呈現 <span class="red-circle">Unlabeled 逼近 OFF 狀態，而非 ON 狀態</span>，且此偏差隨刺激複雜度降低而加劇。</li>
+    </ul>
+
+    <div class="subhead"><span class="sub-num">1.2</span><h2>腹側視覺路徑（Ventral Visual Stream）複雜度梯度</h2></div>
+    <p style="margin-bottom:4px;">特徵導向注意力（feature-based attention）可藉由縮小接受野（receptive field）改善基本特徵知覺；接受野越大的高階視覺區，對注意力狀態波動的耐受度可能越高：</p>
+    <div class="flow-row">
+      <div class="flow-step">
+        <strong>① 初級視覺皮質 V1</strong>
+        對方向、空間頻率、對比具高度選擇性 → <strong>光柵（Grating）</strong><br>
+        <span class="ink-red">MW 影響最大</span>
+      </div>
+      <div class="flow-arrow">→</div>
+      <div class="flow-step">
+        <strong>② 中階皮質 V2 / V4</strong>
+        整合局部邊緣為輪廓曲率特徵 → <strong>曲率（Curvature）</strong><br>
+        <span class="ink-red">顯著閾值偏移</span>
+      </div>
+      <div class="flow-arrow">→</div>
+      <div class="flow-step">
+        <strong>③ 色彩專化區 V4</strong>
+        對色度與色彩恆常性具專化反應 → <strong>色彩（Color）</strong><br>
+        <span class="ink-green">中度偏移</span>
+      </div>
+      <div class="flow-arrow">→</div>
+      <div class="flow-step">
+        <strong>④ 下顳葉皮質 IT</strong>
+        臉孔專化神經元表徵社會與身分訊息 → <strong>臉孔（Faces）</strong><br>
+        <span class="ink-green">幾近不受 MW 影響</span>
+      </div>
+    </div>
+
+    <div class="subhead"><span class="sub-num">1.3</span><h2>兩大核心檢驗問題與研究假設</h2></div>
+    <div class="grid-2">
+      <div class="card-left teal">
+        <div class="card-title">問題一：專注狀態是否實質提升視覺表現？</div>
+        <p>若注意力強化知覺處理，則受試者自評處於 <strong>ON-task</strong> 試次的準確率應顯著高於 <strong>OFF-task</strong> 試次，且其知覺閾值（75% 正確率所需刺激強度）應顯著更低。</p>
+      </div>
+      <div class="card-left red">
+        <div class="card-title">問題二：80% 標準未標記試次偏向 ON 或 OFF？</div>
+        <p>若傳統閾值實驗真能忠實反映視覺系統最大知覺能力，則未插入探針的 <strong>Unlabeled 試次</strong>表現理應貼近 ON-task；反之，若逼近 OFF-task，代表<span class="hl">標準程序系統性低估真實視覺能力</span>。</p>
+      </div>
+    </div>
+
+    <div class="quote-box">
+      “Our findings demonstrate that averaging across all available trials—without accounting for attentional fluctuations—yields unreliable estimates of visual thresholds, with estimation errors increasing as stimulus complexity decreases.”
+      <span class="quote-src">— Scholz et al., <em>Communications Psychology</em> (2026) 4:176, Introduction, p. 2</span>
+    </div>
+
+    <div class="sticky">
+      <span class="sticky-label">核心洞察｜Research Takeaway</span>
+      <p>本研究將視覺心理物理學最基本的「刺激複雜度階層（4 種範式）」與「作業要求（偵測、整體區辨、局部區辨）」交叉，首次在 <strong>N = 239</strong> 大樣本下證明：<span class="red-circle">不校正心智漫遊的標準閾值估計存在系統性偏差</span>，且簡單基礎刺激（如 Gabor 光柵）首當其衝。</p>
+    </div>
+  </div>
+  <div class="sheet-footer">
+    <span>Scholz et al. (2026) 視覺閾值與心智漫遊 · 背景與假說</span>
+    <span class="page-num">— 第 1 頁 / 共 8 頁 —</span>
+  </div>
+</section>
+
+<!-- ==================== PAGE 2 ==================== -->
+<section class="sheet" data-page="2">
+  <div>
+    <div class="sheet-header">
+      <h1 class="page-title"><span class="section-sym">§</span>2. 實驗設計：4 類刺激 × 3 指令 × 經驗取樣 👁️</h1>
+      <div class="side-note">每人 1,620 試次（15 blocks）<br>330 題專注探針（20%）<br>全程約 1.5 小時</div>
+    </div>
+
+    <div class="subhead"><span class="sub-num">2.1</span><h2>樣本規模、檢定力分析與硬體配置</h2></div>
+    <ul class="notes-list">
+      <li><strong>受試者</strong>：<strong>N = 239</strong>（156 女性、82 男性、1 非二元，平均年齡 <strong>24.63 歲</strong>），招募自德國馬格德堡大學（Otto-von-Guericke University Magdeburg），酬勞 8€/小時或學分；經倫理委員會核准（案號 <code>34/21</code>），遵循赫爾辛基宣言；<strong>本研究未預先註冊</strong>，且未蒐集社經地位與族群資料。</li>
+      <li><strong>統計檢定力</strong>：G*Power 敏感度分析（固定效應 ANOVA，df = 3, α = .05, 4×3×3 = 36 組）顯示 N = 239 具 <strong>80% 檢定力</strong>偵測 <span class="hl">f ≥ 0.22（η<sub>p</sub>² ≈ .046）</span>，遠敏感於既有 MW 文獻效應量（η<sub>p</sub>² ≈ .19–.53；Kam et al., 2022）。</li>
+      <li><strong>硬體呈現</strong>：MATLAB R2013a + Psychophysics Toolbox；14 吋螢幕（1920×1200, 60 Hz）、視距 70 cm、灰底；每試次在凝視十字下方左右各呈現一組 3×3 陣列（共 <strong>18 個刺激</strong>：1 目標 + 17 干擾物），呈現時間 <strong>100 ms</strong>。</li>
+    </ul>
+
+    <figure class="clipping">
+      <img src="./visual-threshold-mw-assets/fig1_paradigm.png" alt="Fig. 1 Experimental paradigm">
+      <figcaption><strong>Fig. 1 原圖摘錄（p. 2）</strong>：<strong>(A)</strong> 四種範式之干擾物（左欄）與最大左／右偏移目標（中、右欄），由上至下依序為光柵、曲率、色彩、像素打亂人台臉孔。<strong>(B)</strong> 單試次時序：凝視 750 ± 250 ms → 18 刺激搜尋畫面 100 ms → 按鍵作答（QWERTZ 鍵盤 F / J）→ 20% 試次接續 1–5 專注度評分。</figcaption>
+    </figure>
+
+    <div class="subhead"><span class="sub-num">2.2</span><h2>四種刺激範式（15 階強度）與三種任務指令</h2></div>
+    <table class="sketch-table">
+      <thead>
+        <tr><th style="width:15%;">刺激範式</th><th style="width:45%;">物理刺激參數與 15 階目標偏移設計</th><th style="width:40%;">三種任務指令（跨四範式一致）</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><strong>1. 光柵</strong><br>(Orientation)</td><td>Gabor patch（80×80 px 高斯濾波，~0.81° va）；干擾物垂直排列；目標傾角 <strong>1°–24.8°</strong>（15 階，每階 1.7°）。</td><td rowspan="4"><strong>• 偵測（Detection）</strong>：僅 50% 試次出現目標，判斷有（F）／無（J）。<br><strong>• 整體區辨（Global）</strong>：100% 出現目標，判斷在左側（F）或右側（J）陣列。<br><strong>• 局部區辨（Local）</strong>：100% 出現目標，判斷目標特徵朝左（F）或朝右（J）（如傾斜方向、彎曲方向、粉紅側、凝視方向）。<br><span class="ink-green">※ 每 block 固定單一偏移強度，15 blocks 隨機排序；正式前含 22 練習試次。</span></td></tr>
+        <tr><td><strong>2. 曲率</strong><br>(Curvature)</td><td>遮蔽半圓產生之黑弧線（~0.98° va）；干擾物直徑 45 px；目標直徑 <strong>30–44 px</strong>（15 等階，直徑越小越彎）。</td></tr>
+        <tr><td><strong>3. 色彩</strong><br>(Color)</td><td>雙半圓（垂直間距 0.1° va、總高 0.76° va、3 px 高斯濾波）；干擾物兩側皆紅（RGB 152,0,15）；目標單側偏粉（15 色階）。</td></tr>
+        <tr><td><strong>4. 臉孔</strong><br>(Faces)</td><td>中性人台臉 24.5° 側拍並鏡像（1.3°×0.73° va，橢圓遮髮耳）；干擾物打亂 90% 像素；目標打亂 <strong>30–86%</strong>（15 階）。</td></tr>
+      </tbody>
+    </table>
+
+    <div class="grid-2">
+      <div class="card-left amber">
+        <div class="card-title">經驗取樣法（Experience Sampling）設計</div>
+        <p>於 <strong>20% 試次</strong>（330 題，每 block 22 題）以 500 Hz / 85 dB / 200 ms 聲音觸發；左手五指按 1（完全 OFF）至 5（完全 ON：拇指=5 至小指=1）。兩探針間至少隔 1 試次（僅 7% 為最小間隔）。</p>
+      </div>
+      <div class="card-left teal">
+        <div class="card-title">嚴格單試次歸屬原則（避免狀態混染）</div>
+        <p><span class="red-circle">僅標記探針緊鄰前 1 試次</span>！平均兩探針間隔 <strong>3.59 s</strong>（最長約 15 s），而前作（Schmid et al., 2026）已證明 MW 可在探針後約 <strong>2 s</strong> 內重現，故 80% 未標記試次保留作為 Unlabeled 對照組。</p>
+      </div>
+    </div>
+  </div>
+  <div class="sheet-footer">
+    <span>Scholz et al. (2026) 視覺閾值與心智漫遊 · 實驗範式與取樣設計</span>
+    <span class="page-num">— 第 2 頁 / 共 8 頁 —</span>
+  </div>
+</section>
+
+<!-- ==================== PAGE 3 ==================== -->
+<section class="sheet" data-page="3">
+  <div>
+    <div class="sheet-header">
+      <h1 class="page-title"><span class="section-sym">§</span>3. 四階段分析管線、注意力分佈與反應時間 ⏱️</h1>
+      <div class="side-note">評分歸類：1–2 = OFF<br>3 = 模糊排除 · 4–5 = ON<br>貝氏 prior：Cauchy (0.7071)</div>
+    </div>
+
+    <div class="subhead"><span class="sub-num">3.1</span><h2>四階段統計管線與探針間距核對（Table 1）</h2></div>
+    <div class="flow-row">
+      <div class="flow-step">
+        <strong>I. 注意力分佈</strong>
+        擬合二次函數 <span class="formula-pill">q = ax² + bx + c</span>，以位移參數 <code>b</code>（&gt;0 偏 ON）做 4×3 ANOVA。
+      </div>
+      <div class="flow-arrow">→</div>
+      <div class="flow-step">
+        <strong>II. 反應時間</strong>
+        將 1–2 歸為 OFF、4–5 歸為 ON、排除中間值 3，執行 4×3×3 ANOVA。
+      </div>
+      <div class="flow-arrow">→</div>
+      <div class="flow-step">
+        <strong>III. 閾值估計</strong>
+        刺激量尺線性正規化至 [0,1]，擬合心理計量函數取 <strong>75% 閾值</strong>並跨實驗中心化。
+      </div>
+      <div class="flow-arrow">→</div>
+      <div class="flow-step">
+        <strong>IV. 閾上準確率</strong>
+        以 Unlabeled 平均閾值界定閾上試次，比較 ON/OFF/Unlabeled 並計算 <strong>BF<sub>10</sub></strong>。
+      </div>
+    </div>
+
+    <table class="sketch-table">
+      <thead>
+        <tr><th>Table 1｜相鄰專注探針間隔試次數（跨受試者平均）</th><th>Gratings（光柵）</th><th>Curvatures（曲率）</th><th>Colors（色彩）</th><th>Faces（臉孔）</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><strong>最小 / 平均 / 最大間隔試次數</strong></td><td>1 / <strong>4.87</strong> / 21.33</td><td>1 / <strong>4.79</strong> / 23.83</td><td>1 / <strong>5.00</strong> / 19.66</td><td>1 / <strong>4.46</strong> / 17.88</td></tr>
+      </tbody>
+    </table>
+
+    <div class="clip-pair">
+      <figure class="clipping">
+        <img src="./visual-threshold-mw-assets/fig3_rating_distribution.png" alt="Fig. 3 Frequency distribution of ratings">
+        <figcaption><strong>Fig. 3 原圖（p. 5）</strong>：1–5 專注評分機率分佈與二次函數擬合。(A) 四刺激範式、(B) 三指令條件下，受試者位移參數 <em>b</em> 皆顯著偏向右側（自評偏 ON），且跨實驗無差異。</figcaption>
+      </figure>
+      <figure class="clipping">
+        <img src="./visual-threshold-mw-assets/fig4_reaction_times.png" alt="Fig. 4 Reaction times across paradigms">
+        <figcaption><strong>Fig. 4 原圖（p. 6）</strong>：各範式下 ON / Unlabeled / OFF（由左至右）反應時間箱型圖與 Trial Type 主效應 F 值（彩柱）；僅 Color 達顯著（OFF 較快）。</figcaption>
+      </figure>
+    </div>
+
+    <div class="subhead"><span class="sub-num">3.2</span><h2>結果 I（評分分佈）與結果 II（反應時間）關鍵數據</h2></div>
+    <div class="grid-2">
+      <div class="card-left green">
+        <div class="card-title">I. 注意力狀態自評分佈：跨實驗高度一致</div>
+        <ul class="notes-list">
+          <li><strong>總體評分機率</strong>：1 (<strong>8.2%</strong>)、2 (<strong>19.53%</strong>)、3 (<strong>27.5%</strong>)、4 (<strong>29.82%</strong>)、5 (<strong>14.96%</strong>)——極端值最少，整體偏向 ON。</li>
+          <li><strong>位移參數 b 皆 &gt; 0（全 p &lt; 0.0001）</strong>：Grating <em>M</em><sub>b</sub>=.27 (<em>d</em>=1.09)、Curvature .33 (<em>d</em>=1.59)、Color .23 (<em>d</em>=0.84)、Faces .23 (<em>d</em>=0.92)；Detection .26、Global .25、Local .30。</li>
+          <li><strong>跨條件無差異</strong>：Stimulus F(3,228)=1.98 (p=.117)、Instruction F(2,228)=.85 (p=.426)、交互作用 F(6,228)=.69 (p=.651)。<span class="hl">確認後續表現差異非因各實驗 MW 頻率不同所致</span>。</li>
+        </ul>
+      </div>
+      <div class="card-left teal">
+        <div class="card-title">II. 反應時間（RT）：速度與準確率的權衡</div>
+        <ul class="notes-list">
+          <li><strong>刺激類型主效應</strong>：F(3,684) = <strong>65.86</strong>, p &lt; 0.0001, η<sub>p</sub>² = <strong>0.22</strong>（95% CI [0.19, 0.26]）；Grating 與 Face 反應快於 Curvature 與 Color。</li>
+          <li><strong>指令主效應</strong>：F(2,684) = <strong>37.19</strong>, p &lt; 0.0001, η<sub>p</sub>² = 0.09；Global (<strong>468.6 ± 111.4 ms</strong>) 快於 Detection (532.4 ms, <em>d</em>=0.56) 與 Local (545.5 ms, <em>d</em>=0.66)。</li>
+          <li><strong>試次類型效應微弱</strong>：整體 F(2,684) = 3.1 (p = 0.0458, η<sub>p</sub>² = 0.01)；分實驗檢定<strong>僅 Color 顯著</strong>（F(2,177)=3.06, p=.049；ON 慢於 OFF, t(118)=2.65, p=.0089, <em>d</em>=0.49）。</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="sticky sky">
+      <span class="sticky-label">機制解讀｜為何 MW 反而沒有變慢？</span>
+      <p>不同於多數 pop-out 研究報告 MW 伴隨反應變慢，本研究反見 ON 試次略慢趨勢，呼應 Andrillon et al. (2021)：<span class="red-circle">心智漫遊期呈現更高衝動性與自動化動作反應</span>（犧牲準確率換取速度），與「心智空白（mind blanking）」之遲緩截然不同。</p>
+    </div>
+  </div>
+  <div class="sheet-footer">
+    <span>Scholz et al. (2026) 視覺閾值與心智漫遊 · 評分分佈與反應時間</span>
+    <span class="page-num">— 第 3 頁 / 共 8 頁 —</span>
+  </div>
+</section>
+
+<!-- ==================== PAGE 4 ==================== -->
+<section class="sheet" data-page="4">
+  <div>
+    <div class="sheet-header">
+      <h1 class="page-title"><span class="section-sym">§</span>4. 核心結果 III：心理計量曲線與視覺閾值位移 📉</h1>
+      <div class="side-note">75% 正確率界定閾值<br>ON (0.44) &lt; OFF (0.52)<br>Unlabeled (0.53) ≈ OFF</div>
+    </div>
+
+    <div class="subhead"><span class="sub-num">4.1</span><h2>跨範式心理計量函數標準化與閾值中心化</h2></div>
+    <ul class="notes-list">
+      <li><strong>量尺統一與曲線擬合</strong>：各實驗目標強度先線性轉換至 <code>[0, 1]</code>，再以 4 參數心理計量函數 <span class="formula-pill">p = a + b / (1 + x/c)<sup>d</sup></span> 擬合每人每狀態曲線，取 <strong>75% 反應準確率</strong>對應之刺激強度作為視覺閾值（數值越低代表視覺靈敏度越高）。</li>
+      <li><strong>中心化處理</strong>：各實驗減去跨受試者與指令之平均閾值並加 <code>0.5</code>，以消除不同刺激物理難度基準差，同時<strong>完整保留 ON、OFF 與 Unlabeled 三狀態間的相對差異</strong>。</li>
+    </ul>
+
+    <figure class="clipping tall">
+      <img src="./visual-threshold-mw-assets/fig2_psychometric_thresholds.png" alt="Fig. 2 Psychometric functions and thresholds">
+      <figcaption><strong>Fig. 2 原圖摘錄（p. 4，N = 239）</strong>：<strong>(A)</strong> 四種視覺範式 × 三種任務指令之群組平均心理計量曲線（陰影為受試者間標準誤 SEM）。<strong>(B)</strong> 各條件之估計閾值箱型圖：每組三條由上至下依序為 <strong>OFF（上）、Unlabeled（中）、ON（下）</strong>；可見 ON 試次閾值普遍左移（較低），而 Unlabeled 與 OFF 高度重疊。</figcaption>
+    </figure>
+
+    <div class="subhead"><span class="sub-num">4.2</span><h2>4 × 3 × 3 ANOVA 視覺閾值主效應彙整</h2></div>
+    <table class="sketch-table">
+      <thead>
+        <tr><th style="width:20%;">分析因子</th><th style="width:28%;">ANOVA 檢定結果</th><th style="width:52%;">事後成對比較與均值（M ± SD）</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>任務指令</strong><br>(Instruction)</td>
+          <td><strong>F(2, 684) = 28.28</strong><br>p &lt; 0.001, η<sub>p</sub>² = <strong>0.08</strong><br>95% CI [0.06, 0.09]</td>
+          <td><strong>Global Discrimination 閾值最低</strong>（<em>M</em> = <strong>0.44</strong> ± 0.11），顯著低於 Detection（0.52 ± 0.14; t(481)=5.96, p&lt;.001, <em>d</em>=0.54）與 Local（0.54 ± 0.18; t(481)=6.62, p&lt;.001, <em>d</em>=0.60）。Detection vs Local 僅呈邊際趨勢（p=0.08, <em>d</em>=-0.16）。</td>
+        </tr>
+        <tr>
+          <td><strong>試次類型</strong><br>(Trial Type)</td>
+          <td><strong>F(2, 684) = 29.32</strong><br>p &lt; 0.001, η<sub>p</sub>² = <strong>0.08</strong><br>95% CI [0.06, 0.10]</td>
+          <td>• <strong>ON (0.44 ± 0.14) vs. OFF (0.52 ± 0.17)</strong>：t(478) = 5.44, p &lt; 0.001, <strong><em>d</em> = -0.49</strong> [-0.68, -0.32]<br>• <strong>ON (0.44) vs. Unlabeled (0.53 ± 0.12)</strong>：t(478) = 7.13, p &lt; 0.001, <strong><em>d</em> = -0.65</strong> [-0.84, -0.47]<br>• <strong>OFF (0.52) vs. Unlabeled (0.53)</strong>：t(478) = 0.6, <strong>p = 0.52（無顯著差異）</strong>, <em>d</em> = -0.06 [-0.24, 0.12]</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="sticky rose">
+      <span class="sticky-label">核心顛覆｜標準實驗正在測量「分心時的視覺閾值」</span>
+      <p>跨 12 項實驗彙整後，ON 與 Unlabeled 之間存在中大型效應差（<span class="red-circle">Cohen's d = -0.65, p &lt; 0.001</span>），但 OFF 與 Unlabeled 統計上完全無差異（p = 0.52）。這代表傳統未區分注意力狀態的心理物理實驗，所估得之閾值<strong>實質上偏向 OFF-state 而非真實 ON-state 感知上限</strong>。</p>
+    </div>
+  </div>
+  <div class="sheet-footer">
+    <span>Scholz et al. (2026) 視覺閾值與心智漫遊 · 心理計量曲線與閾值</span>
+    <span class="page-num">— 第 4 頁 / 共 8 頁 —</span>
+  </div>
+</section>
+
+<!-- ==================== PAGE 5 ==================== -->
+<section class="sheet" data-page="5">
+  <div>
+    <div class="sheet-header">
+      <h1 class="page-title"><span class="section-sym">§</span>5. 複雜度梯度：簡單特徵受創、臉孔具抗性 🎯</h1>
+      <div class="side-note">單因子 ANOVA F 值梯度：<br>Grating / Curvature ≈ 9.2<br>→ Color 7.45 → Faces 2.91</div>
+    </div>
+
+    <div class="subhead"><span class="sub-num">5.1</span><h2>跨範式閾值分佈與單調遞減之效應梯度（Fig. 5）</h2></div>
+    <p>進一步將四類視覺刺激各自執行單因子 ANOVA（因子：ON / OFF / Unlabeled）並搭配 Bonferroni 校正事後檢定與貝氏因子（BF<sub>10</sub>），揭露出清晰的<strong>視覺階層敏感度梯度</strong>：</p>
+
+    <figure class="clipping">
+      <img src="./visual-threshold-mw-assets/fig5_threshold_distributions.png" alt="Fig. 5 Threshold distributions across trial types and paradigms">
+      <figcaption><strong>Fig. 5 原圖摘錄（p. 6，N = 239）</strong>：<strong>(A)</strong> 彙整閾值散佈：ON 顯著低於 Unlabeled 與 OFF（***p &lt; 0.001），而 Unlabeled 與 OFF 無差異（n.s., p = 0.527）。<strong>(B)</strong> 分範式檢定：彩柱高度代表單因子 ANOVA 之 F 值，由簡單（grating / curvature）至複雜（faces）呈現明顯下降；箱型圖由左至右依序為 ON、Unlabeled、OFF。</figcaption>
+    </figure>
+
+    <div class="subhead"><span class="sub-num">5.2</span><h2>四大視覺範式之閾值統計與貝氏因子完整對照</h2></div>
+    <table class="sketch-table">
+      <thead>
+        <tr><th style="width:14%;">刺激範式<br>（階層）</th><th style="width:24%;">One-way ANOVA<br>（Trial Type 主效應）</th><th style="width:16%;">ON vs.<br>Unlabeled</th><th style="width:16%;">ON vs.<br>OFF</th><th style="width:30%;">OFF vs. Unlabeled<br>（雙尾 t 檢定 + 貝氏因子 BF<sub>10</sub>）</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>1. 光柵</strong><br>(V1 基礎)</td>
+          <td><strong>F(2,177) = 9.15</strong><br>p &lt; 0.001, η<sub>p</sub>² = <strong>0.09</strong><br>95% CI [0.06, 0.15]</td>
+          <td><span class="ink-red">顯著差異</span><br>（過校正）</td>
+          <td><span class="ink-red">顯著差異</span><br>（過校正）</td>
+          <td>t(118) = 1.38, p = 0.1715, <em>d</em> = -0.13 [-0.30, 0.05]<br><strong>BF<sub>10</sub> = 1.20</strong>（證據未定 / anecdotal）</td>
+        </tr>
+        <tr>
+          <td><strong>2. 曲率</strong><br>(V2 / V4)</td>
+          <td><strong>F(2,171) = 9.33</strong><br>p &lt; 0.001, η<sub>p</sub>² = <strong>0.09</strong><br>95% CI [0.06, 0.15]</td>
+          <td><span class="ink-red">顯著差異</span><br>（過校正）</td>
+          <td><span class="ink-red">顯著差異</span><br>（過校正）</td>
+          <td>t(114) = 0.69, p = 0.5486, <em>d</em> = 0.06 [-0.12, 0.23]<br><span class="hl">BF<sub>10</sub> = 0.21</span>（<strong>中度支持虛無假設 H<sub>0</sub></strong>）</td>
+        </tr>
+        <tr>
+          <td><strong>3. 色彩</strong><br>(V4 專化)</td>
+          <td><strong>F(2,177) = 7.45</strong><br>p &lt; 0.001, η<sub>p</sub>² = <strong>0.08</strong><br>95% CI [0.05, 0.13]</td>
+          <td><span class="ink-red">顯著差異</span><br>（過校正）</td>
+          <td>校正後<br>未達顯著</td>
+          <td>t(118) = 0.93, p = 0.3535, <em>d</em> = 0.09 [-0.09, 0.26]<br><span class="hl">BF<sub>10</sub> = 0.27</span>（<strong>中度支持虛無假設 H<sub>0</sub></strong>）</td>
+        </tr>
+        <tr>
+          <td><strong>4. 臉孔</strong><br>(IT 高階)</td>
+          <td>F(2,183) = 2.91<br><strong>p = 0.057（僅趨勢）</strong><br>η<sub>p</sub>² = 0.03 [0.01, 0.07]</td>
+          <td>未通過<br>Bonferroni</td>
+          <td>未校正亦<br><span class="ink-green">無差異</span></td>
+          <td>t(122) = 1.06, p = 0.2890, <em>d</em> = 0.10 [-0.08, 0.28]<br><strong>BF<sub>10</sub> = 0.46</strong>（偏向 H<sub>0</sub> / anecdotal）</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="case-box">
+      <span class="case-tag">神經計算推論｜為何簡單特徵最怕心智漫遊？</span>
+      <ul class="notes-list">
+        <li><strong>早期皮質小接受野的注意力依賴</strong>：V1 / V2 處理光柵與曲率時，需依賴特徵導向注意力精細調控小接受野神經元選擇性（Luck &amp; Hillyard, 1994；Posner &amp; Gilbert, 1999；Martinez-Trujillo &amp; Treue, 2004）；一旦進入 MW 狀態，注意力資源退卻即立刻拉高感知閾值。</li>
+        <li><strong>四範式全數無 OFF vs. Unlabeled 差異</strong>：即便在未校正下，四種刺激的 OFF 與 Unlabeled 皆無顯著差別（p = 0.17–0.55），其中曲率與色彩更獲貝氏因子明確支持兩者等效，強化了 <span class="red-circle">標準程序偏向反映 OFF 表現</span> 的結論。</li>
+      </ul>
+    </div>
+  </div>
+  <div class="sheet-footer">
+    <span>Scholz et al. (2026) 視覺閾值與心智漫遊 · 複雜度梯度與貝氏檢定</span>
+    <span class="page-num">— 第 5 頁 / 共 8 頁 —</span>
+  </div>
+</section>
+
+<!-- ==================== PAGE 6 ==================== -->
+<section class="sheet" data-page="6">
+  <div>
+    <div class="sheet-header">
+      <h1 class="page-title"><span class="section-sym">§</span>6. 閾上準確率與「知覺解耦假說」再檢驗 🔍</h1>
+      <div class="side-note">刺激 × 試次交互作用顯著<br>F(6,684) = 2.37, p = .0283<br>非全有或全無感官斷線</div>
+    </div>
+
+    <div class="subhead"><span class="sub-num">6.1</span><h2>閾上表現（Suprathreshold Accuracy）分析結果</h2></div>
+    <ul class="notes-list">
+      <li><strong>界定方式</strong>：取各實驗 Unlabeled 試次之群組平均閾值，凡刺激強度高於該閾值者皆歸為閾上試次，分別計算 ON、OFF 與 Unlabeled 平均正確率。</li>
+      <li><strong>4×3×3 ANOVA 主效應與交互作用</strong>：刺激類型 <strong>F(3,684) = 19.54</strong>（p&lt;.001, η<sub>p</sub>²=0.08；Curvature <strong>0.88</strong> ± .06 低於 Grating 0.92、Color 0.93、Faces 0.91，p<sub>Bonf</sub>=.0083）；試次類型 <strong>F(2,684) = 33.17</strong>（p&lt;.001, η<sub>p</sub>²=0.09）；<span class="hl">刺激類型 × 試次類型交互作用達顯著（F(6,684) = 2.37, p = 0.0283, η<sub>p</sub>² = 0.02）</span>。</li>
+    </ul>
+
+    <figure class="clipping">
+      <img src="./visual-threshold-mw-assets/fig6_suprathreshold_accuracy.png" alt="Fig. 6 Suprathreshold performance across trial types and paradigms">
+      <figcaption><strong>Fig. 6 原圖摘錄（p. 7，N = 239）</strong>：<strong>(A)</strong> 整體閾上準確率：ON 優於 Unlabeled 與 OFF，而 OFF 與 Unlabeled 差距極小。<strong>(B)</strong> 分範式單因子 ANOVA 呈現劇烈遞減梯度：<strong>Grating F(2,177) = 23.54</strong> (p&lt;.001, η<sub>p</sub>²=<strong>0.21</strong>) → <strong>Curvature F(2,171) = 7.14</strong> (p=.001, η<sub>p</sub>²=0.08) → <strong>Color F(2,177) = 3.61</strong> (p=.029, η<sub>p</sub>²=0.04) → <strong>Faces F(2,183) = 2.89</strong> (p=.058, n.s., η<sub>p</sub>²=0.03)。</figcaption>
+    </figure>
+
+    <div class="subhead"><span class="sub-num">6.2</span><h2>挑戰傳統「完全知覺解耦假說（Perceptual Decoupling）」</h2></div>
+    <p style="margin-bottom:5px;">主流觀點認為 MW 涉及與外界的全面知覺解耦以保護內在思緒（Schooler et al., 2011），但本研究兩大證據證明 <span class="red-circle">MW 造成的是漸進式知覺偏移，而非全有或全無斷線</span>：</p>
+    <div class="grid-2">
+      <div class="card-left teal">
+        <div class="card-title">證據一：OFF 狀態仍維持高水準閾上正確率</div>
+        <p>即便在自評心智漫遊期間，受試者在閾上試次依然展現清楚且遠高於猜測水準的準確率（整體範圍約 <strong>88–93%</strong>），顯示視覺系統並未陷入隨機反應或完全斷開外界輸入。</p>
+      </div>
+      <div class="card-left green">
+        <div class="card-title">證據二：資源分配架構與 SART 文獻高度吻合</div>
+        <p>符合 Long et al. (2025, <em>PNAS</em>) 資源分配模型：<strong>低負荷刺激</strong>（光柵、曲率）剩餘認知資源多、易讓 MW 介入而傷及表現；<strong>高負荷刺激</strong>（臉孔）本身即佔用注意力資源，一如 Letter SART 易受 MW 影響（Smallwood et al., 2004）而 Face SART 則不受影響（Denkova et al., 2018）。</p>
+      </div>
+    </div>
+
+    <div class="sticky mint">
+      <span class="sticky-label">貝氏統計亮點｜閾上表現同樣證實 Unlabeled ≈ OFF</span>
+      <p>分範式事後比較重現與閾值完全一致的格局：ON vs. Unlabeled 在光柵、曲率、色彩皆顯著（臉孔未過校正）；ON vs. OFF 僅光柵與曲率顯著。更重要的是，Unlabeled vs. OFF 的貝氏因子在 <strong>Curvature（BF<sub>10</sub> = 0.15）</strong>與 <strong>Faces（BF<sub>10</sub> = 0.19）</strong>皆提供<span class="hl">支持虛無假設的實質證據</span>。</p>
+    </div>
+  </div>
+  <div class="sheet-footer">
+    <span>Scholz et al. (2026) 視覺閾值與心智漫遊 · 閾上準確率與解耦辯證</span>
+    <span class="page-num">— 第 6 頁 / 共 8 頁 —</span>
+  </div>
+</section>
+
+<!-- ==================== PAGE 7 ==================== -->
+<section class="sheet" data-page="7">
+  <div>
+    <div class="sheet-header">
+      <h1 class="page-title"><span class="section-sym">§</span>7. 自評悖論解析與經驗取樣方法學警示 ⚠️</h1>
+      <div class="side-note">關鍵疑問：為何大家自評多為 ON，<br>整體行為卻更接近 OFF？</div>
+    </div>
+
+    <div class="subhead"><span class="sub-num">7.1</span><h2>解開「自評偏 ON，行為偏 OFF」悖論的三重機制</h2></div>
+    <p style="margin-bottom:5px;">Fig. 3 顯示受試者自評 ON 的比例高於 OFF（44.78% vs. 27.73%），但 Unlabeled 行為卻緊貼 OFF——這只有在<strong>受試者實際處於 OFF 狀態的頻率高於其自評回報</strong>時才會發生：</p>
+    <div class="flow-row">
+      <div class="flow-step">
+        <strong>① 社會期許與中間值迴避</strong>
+        當受試者不確定自己是否專心時，受社會期許偏誤（social desirability）影響，傾向選中間值 <code>3</code>（佔 27.5%）或略偏 ON，低報了實際分心。
+      </div>
+      <div class="flow-arrow">→</div>
+      <div class="flow-step">
+        <strong>② 無探針中斷助長 MW</strong>
+        稀疏隨機探針雖減少對 MW 的干擾（Seli et al., 2013），但反面意涵是：<strong>缺乏探針提醒的長段 Unlabeled 試次反而更易滑入 MW</strong>。
+      </div>
+      <div class="flow-arrow">→</div>
+      <div class="flow-step">
+        <strong>③ 秒級快速狀態切換</strong>
+        注意力在 ~2 秒內即可重新進入 MW（Schmid et al., 2026），導致 80% Unlabeled 試次累積大量未被探針捕捉到的 OFF 片段。
+      </div>
+    </div>
+
+    <div class="subhead"><span class="sub-num">7.2</span><h2>方法學地雷：切勿將探針前「多個試次」全歸同一狀態！</h2></div>
+    <div class="case-box warn">
+      <span class="case-tag">方法學警示｜Multi-Trial Averaging Contamination</span>
+      <p>許多既有 EEG／行為研究為了增加可用試次數，習慣將探針前固定 <em>N</em> 個試次、數秒區間（Dong et al., 2021；Jin et al., 2023；Wamsley &amp; Summer, 2020），或採非對稱標記（如 Arnau et al., 2020 將 MW 探針與前 2 試次標為 OFF、其餘全標 ON）納入平均。本研究證明：<span class="red-circle">大視窗平均會優先將實質 OFF 試次混入 ON 類別</span>，進而人為縮小 ON 與 OFF 差距並<strong>嚴重低估 MW 對知覺的真實衝擊</strong>！</p>
+    </div>
+
+    <div class="subhead"><span class="sub-num">7.3</span><h2>原文關鍵金句摘錄（Verbatim Quotations）</h2></div>
+    <div class="quote-box">
+      “We emphasize that our findings do not imply that Unlabeled trials are equivalent to OFF-task states. Instead, they suggest that the influence of OFF-task periods is sufficiently strong that performance in Unlabeled trials more closely resembles OFF- than ON-task performance.”
+      <span class="quote-src">— Scholz et al., Discussion, p. 8（精準釐清 Unlabeled 具高度異質性，不等同於純 OFF）</span>
+    </div>
+    <div class="quote-box">
+      “Future psychophysiological studies should treat attentional fluctuations as a potential source of bias rather than mere noise, basing threshold estimates on periods of confirmed task engagement and monitoring attentional state via probes, behavioral markers, or neural measures (e.g., EEG/MEG) to better disentangle sensory limitations from transient lapses of attention.”
+      <span class="quote-src">— Scholz et al., Limitations, p. 8（對未來心理物理與神經生理實驗之核心建議）</span>
+    </div>
+
+    <div class="sticky">
+      <span class="sticky-label">方法論啟示｜「偏差（Bias）」而非「隨機雜訊（Noise）」</span>
+      <p>過去實驗設計常將分心視為可透過「增加試次數平均抵銷」的零均值隨機雜訊；本研究徹底改寫此觀念——<span class="hl">心智漫遊是單向拉高閾值、拉低準確率的系統性偏差</span>，拉長實驗時間只會讓 MW 更頻繁，無法靠堆疊試次消除。</p>
+    </div>
+  </div>
+  <div class="sheet-footer">
+    <span>Scholz et al. (2026) 視覺閾值與心智漫遊 · 自評悖論與方法學警示</span>
+    <span class="page-num">— 第 7 頁 / 共 8 頁 —</span>
+  </div>
+</section>
+
+<!-- ==================== PAGE 8 ==================== -->
+<section class="sheet" data-page="8">
+  <div>
+    <div class="sheet-header">
+      <h1 class="page-title"><span class="section-sym">§</span>8. 研究限制、實務檢核清單、證據邊界與文獻 📋</h1>
+      <div class="side-note">收稿：2026-04-14<br>接受：2026-11-12<br>CC BY 4.0 · 程式碼全開源</div>
+    </div>
+
+    <div class="subhead"><span class="sub-num">8.1</span><h2>三大研究限制與主文證據邊界</h2></div>
+    <div class="grid-3">
+      <div class="card-left amber">
+        <div class="card-title">① 程序特定性</div>
+        <p>不代表視覺閾值構念本身無效；結論限定於本研究所採之刺激材料與閾值估計流程，仍待其他自適應階梯法驗證。</p>
+      </div>
+      <div class="card-left red">
+        <div class="card-title">② 事後表現歸因偏誤</div>
+        <p>受試者察覺犯錯後可能回溯自評為 OFF（Polychroni et al., 2025）；但高正確率條件與臉孔實驗仍有同等 OFF 比例卻無表現受損，顯示無法單以此解釋。</p>
+      </div>
+      <div class="card-left teal">
+        <div class="card-title">③ 臉孔的社會顯著性混淆</div>
+        <p>臉孔不僅複雜，亦具獨特生物與社會顯著性（Haxby et al., 2000）；未來需測試<strong>非社會性高複雜度刺激</strong>以區分複雜度與社會性。</p>
+      </div>
+    </div>
+    <p style="font-size:0.75rem;margin:3px 0 6px;"><span class="ink-red">※ 主文 PDF 未涵蓋項目聲明</span>：補充表 S1–S7（各實驗試次數、反應時間、閾值與閾上精確數值及事後檢定細節）置於期刊線上補充資料；本研究未預先註冊、未蒐集社經地位／族群變項，亦未同步記錄 EEG/MEG 或眼動指標。</p>
+
+    <div class="subhead"><span class="sub-num">8.2</span><h2>視覺心理物理實驗防偏檢核清單（Lab Design Checklist）</h2></div>
+    <ul class="checklist">
+      <li><input type="checkbox" id="c1"><label for="c1"><strong>將注意力波動視為系統偏差</strong>：規劃低階視覺刺激（光柵、曲率、對比、色彩）長時程閾值實驗時，勿假設受試者全程 ON-task。</label></li>
+      <li><input type="checkbox" id="c2"><label for="c2"><strong>導入稀疏隨機專注探針</strong>：參考約 20% 試次比例並維持最小間距，兼顧狀態追蹤與避免過密探針破壞自然注意力動態。</label></li>
+      <li><input type="checkbox" id="c3"><label for="c3"><strong>嚴格限縮時間歸屬視窗</strong>：以探針「緊鄰前 1 試次」作保守標記，切忌將探針前多試次或數秒窗口直接混入 ON 組平均。</label></li>
+      <li><input type="checkbox" id="c4"><label for="c4"><strong>明確排除模糊中間評分</strong>：若採 5 點量表，分析 ON vs. OFF 應妥善處理中間值（3）並檢核社會期許偏誤與事後歸因偏誤。</label></li>
+      <li><input type="checkbox" id="c5"><label for="c5"><strong>整合客觀行為或神經指標</strong>：後續研究可結合即時行為標記或 EEG/MEG 腦狀態監測，在「確認專注」區段估計真實感官極限。</label></li>
+    </ul>
+
+    <div class="subhead"><span class="sub-num">8.3</span><h2>原始出處、開源重現與關鍵參考文獻</h2></div>
+    <table class="sketch-table">
+      <thead>
+        <tr><th style="width:15%;">類別／年份</th><th style="width:41%;">文獻／開源資源</th><th style="width:44%;">核心關聯要點</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><strong>主論文<br>2026</strong></td><td>Scholz A, Reichert C, Schmid P, Weischner T, Knight RT, Dürschmid S. <em>Commun. Psychol.</em> 4:176</td><td>DOI: <a href="https://doi.org/10.1038/s44271-026-00573-x" target="_blank" rel="noopener"><code>10.1038/s44271-026-00573-x</code></a>（<a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>；原圖摘錄自本文 Open Access 圖表）。</td></tr>
+        <tr><td><strong>開源重現</strong></td><td>Zenodo <code>10.5281/zenodo.24005080</code> &amp; GitHub <code>AnneScholz/Visual_Threshold_Estimation_Mindwandering</code></td><td>提供預處理資料與完整 MATLAB 程式碼，可重現全部統計與主圖。</td></tr>
+        <tr><td><strong>2010 / 2011</strong></td><td>Killingsworth &amp; Gilbert (<em>Science</em>); Schooler et al. (<em>TiCS</em>)</td><td>MW 佔日常清醒時間最高 50%；提出知覺解耦假說（本文修正為漸進式偏移）。</td></tr>
+        <tr><td><strong>2021 / 2025</strong></td><td>Andrillon et al. (<em>Nat. Commun.</em>); Long, Northoff &amp; Fu (<em>PNAS</em>)</td><td>MW 衝動性與較快反應時間；任務難度調控 MW 之資源分配架構。</td></tr>
+        <tr><td><strong>2025 / 2026</strong></td><td>Polychroni et al. (<em>Clin. Psychol. Sci.</em>); Schmid et al. (<em>Sci. Rep.</em> 16:14689)</td><td>表現回饋影響回溯自評之探討；腦狀態時間動力學證明 MW 可在 ~2 s 內再現。</td></tr>
+      </tbody>
+    </table>
+
+    <div class="sticky sky">
+      <span class="sticky-label">一句話總結｜Bottom Line</span>
+      <p>欲準確量測人類真實視覺感官極限，必須<span class="red-circle">將心智漫遊視為系統偏差而非雜訊</span>，並依刺激複雜度階層對注意力狀態進行即時監控與校正。</p>
+    </div>
+  </div>
+  <div class="sheet-footer">
+    <span>Scholz et al. (2026) 視覺閾值與心智漫遊 · 限制、檢核與文獻</span>
+    <span class="page-num">— 第 8 頁 / 共 8 頁 —</span>
+  </div>
+</section>
+
+</main>
+
+<div class="pager-controls" id="pagerControls">
+  <button type="button" class="btn" id="prevPageBtn">← 上一頁</button>
+  <span id="pagerIndicator" style="color:#cbd5e1;font-size:0.88rem;font-weight:700;">第 1 頁 / 共 8 頁</span>
+  <button type="button" class="btn" id="nextPageBtn">下一頁 →</button>
+</div>
+
+<script>
+(function () {
+  var currentPage = 1;
+  var pagedMode = true;
+  var body = document.body;
+  var sheets = document.querySelectorAll('.sheet');
+  var totalPages = sheets.length;
+  var tabs = document.querySelectorAll('.tab-btn');
+  var toggleBtn = document.getElementById('toggleViewBtn');
+  var printBtn = document.getElementById('printBtn');
+  var prevBtn = document.getElementById('prevPageBtn');
+  var nextBtn = document.getElementById('nextPageBtn');
+  var indicator = document.getElementById('pagerIndicator');
+
+  function showPage(n) {
+    currentPage = Math.max(1, Math.min(totalPages, n));
+    sheets.forEach(function (s) {
+      var p = parseInt(s.getAttribute('data-page'), 10);
+      s.classList.toggle('active', p === currentPage);
+    });
+    tabs.forEach(function (t) {
+      var p = parseInt(t.getAttribute('data-page'), 10);
+      t.classList.toggle('active', p === currentPage);
+    });
+    if (indicator) indicator.textContent = '第 ' + currentPage + ' 頁 / 共 ' + totalPages + ' 頁';
+    if (pagedMode) {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    } else {
+      var target = document.querySelector('.sheet[data-page="' + currentPage + '"]');
+      if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+  }
+
+  tabs.forEach(function (tab) {
+    tab.addEventListener('click', function () {
+      showPage(parseInt(tab.getAttribute('data-page'), 10));
+    });
+  });
+
+  toggleBtn.addEventListener('click', function () {
+    pagedMode = !pagedMode;
+    body.classList.toggle('paged-mode', pagedMode);
+    toggleBtn.textContent = pagedMode
+      ? '切換：單頁捲動（Single Page）'
+      : '切換：分頁檢視（Paged View）';
+  });
+
+  printBtn.addEventListener('click', function () { window.print(); });
+  prevBtn.addEventListener('click', function () { showPage(currentPage - 1); });
+  nextBtn.addEventListener('click', function () { showPage(currentPage + 1); });
+
+  document.addEventListener('keydown', function (e) {
+    if (!pagedMode) return;
+    if (e.key === 'ArrowRight' || e.key === 'PageDown') showPage(currentPage + 1);
+    if (e.key === 'ArrowLeft' || e.key === 'PageUp') showPage(currentPage - 1);
+  });
+
+  showPage(1);
+})();
+</script>
+</body>
+</html>
