@@ -5,6 +5,15 @@
   "framework": null,
   "routes": [
     {
+      "src": "/icmol(?:/(.*))?",
+      "status": 307,
+      "headers": { "Location": "/kidney-cognition-lab/icmol/$1" }
+    },
+    {
+      "src": "/kidney-cognition-lab/(.*)",
+      "dest": "/$1"
+    },
+    {
       "src": "/(.*)",
       "dest": "/$1"
     }
