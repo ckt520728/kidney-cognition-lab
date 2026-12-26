@@ -2,29 +2,30 @@
 <html lang="zh-Hant"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ICMOL 2026｜多模態研究引擎 · Kidney &amp; Cognition Lab</title>
-<meta name="description" content="六種合成研究案例、AlphaFold 蛋白質 3D 結構，以及 FragPipe 與 TMT-Integrator 蛋白質體分析。">
+<meta name="description" content="升級版 ICMOL 介紹：多模態研究流程、AlphaFold 蛋白質 3D 結構對齊呈現、FragPipe 與 TMT-Integrator 蛋白質體分析。">
 <link rel="canonical" href="https://kidney-cognition-lab.vercel.app/blog/icmol-2026-research-engine.html">
 <meta property="og:type" content="website"><meta property="og:locale" content="zh_TW">
-<meta property="og:title" content="ICMOL 2026｜多模態研究引擎">
-<meta property="og:description" content="操作六種合成研究案例，旋轉 AlphaFold 蛋白質結構，並匯入 FragPipe 與 TMT-Integrator 結果。">
+<meta property="og:title" content="ICMOL 2026｜多模態研究引擎（升級版）">
+<meta property="og:description" content="從資料配對、品質檢核到模型比較，再到蛋白質的 3D 結構：3D protein 表現已與 AlphaFold database 結構對齊。">
 <meta property="og:url" content="https://kidney-cognition-lab.vercel.app/blog/icmol-2026-research-engine.html">
-<meta property="og:image" content="https://kidney-cognition-lab.vercel.app/kidney-cognition-lab/icmol/share.png">
-<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image" content="https://kidney-cognition-lab.vercel.app/kidney-cognition-lab/icmol/structures/PTX3.png">
 <style>
-*{box-sizing:border-box}body{margin:0;color:#e8f4f8;background:#0a0f1e;font:1rem/1.75 system-ui,"Microsoft JhengHei",sans-serif}main{max-width:65rem;margin:auto;padding:clamp(1.3rem,5vw,3.7rem)}a{color:#7ee8e2}.back{display:inline-block;margin-bottom:1.6rem}.hero{background:#111d3c;border:1px solid #294956;border-radius:1.25rem;padding:clamp(1.2rem,4vw,3rem)}.eyebrow{margin:0;color:#7ee8e2;font-size:.94rem;font-weight:700}h1{font-size:clamp(2rem,6vw,3.45rem);margin:.38em 0;line-height:1.17}.lead{font-size:1.1rem;max-width:43rem;color:#c6dce8}.button{display:inline-block;background:#83e0d3;color:#102f34;font-weight:750;text-decoration:none;padding:.65rem 1rem;border-radius:.55rem;margin:.35rem .5rem .35rem 0}.secondary{background:transparent;color:#a0f0e5;border:1px solid #598884}.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;margin-top:1.25rem}.cards article{background:#122143;border:1px solid #294956;border-radius:.9rem;padding:1.15rem}.cards h2{margin:0 0 .5rem;color:#a3eddf;font-size:1.17rem}.cards p,footer{color:#b4cbdc}.cards p{margin:0}footer{margin-top:1.5rem;font-size:.92rem}:focus-visible{outline:3px solid #f0bc71;outline-offset:4px}@media(max-width:610px){.cards{grid-template-columns:1fr}}
+*{box-sizing:border-box}body{margin:0;color:#e8f4f8;background:#0a0f1e;font:1rem/1.75 system-ui,"Microsoft JhengHei",sans-serif}main{max-width:65rem;margin:auto;padding:clamp(1.3rem,5vw,3.7rem)}a{color:#7ee8e2}.back{display:inline-block;margin-bottom:1.6rem}.hero{background:#111d3c;border:1px solid #294956;border-radius:1.25rem;padding:clamp(1.2rem,4vw,3rem)}.eyebrow{margin:0;color:#7ee8e2;font-size:.94rem;font-weight:700}h1{font-size:clamp(2rem,6vw,3.45rem);margin:.38em 0;line-height:1.17}.lead{font-size:1.1rem;max-width:43rem;color:#c6dce8}.button{display:inline-block;background:#83e0d3;color:#102f34;font-weight:750;text-decoration:none;padding:.65rem 1rem;border-radius:.55rem;margin:.35rem .5rem .35rem 0}.secondary{background:transparent;color:#a0f0e5;border:1px solid #598884}.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;margin-top:1.25rem}.cards article{background:#122143;border:1px solid #294956;border-radius:.9rem;padding:1.15rem}.cards h2{margin:0 0 .5rem;color:#a3eddf;font-size:1.17rem}.cards p,footer{color:#b4cbdc}.cards p{margin:0}figure{margin:1.25rem 0 0}figure img{width:100%;border-radius:.9rem;border:1px solid #294956}figcaption{color:#8ba8c4;font-size:.92rem;margin-top:.4rem}footer{margin-top:1.5rem;font-size:.92rem}:focus-visible{outline:3px solid #f0bc71;outline-offset:4px}@media(max-width:610px){.cards{grid-template-columns:1fr}}
 </style></head>
 <body><main>
 <a class="back" href="../index.html#teaching">返回 Kidney &amp; Cognition Lab｜演講與教學</a>
 <section class="hero">
-<p class="eyebrow">2026 / 12 / 22 更新 · 多模態分析 × 研究教學</p>
+<p class="eyebrow">2026 / 12 / 26 更新 · 多模態分析 × 研究教學（升級版）</p>
 <h1>ICMOL 2026<br>多模態研究引擎</h1>
-<p class="lead">操作原版四步驟：匯入資料、配對與品質檢查、實驗設定、結果比較。公開版可切換六種研究案例，對照內建範例與 GitHub 驗收資料。</p>
+<p class="lead">從資料配對、品質檢核到模型比較，再到蛋白質的 3D 結構，看不同模態的資料如何進入同一個研究流程。本次升級已把 3D protein 的表現與 AlphaFold database 的 3D 結構對齊呈現。</p>
 <a class="button" href="../icmol/">開啟互動研究引擎</a>
-<a class="button secondary" href="../icmol/structures/">查看蛋白質 3D 結構</a>
+<a class="button secondary" href="../icmol/structures/">探索 3D 結構</a>
+<a class="button secondary" href="../icmol/fragpipe/">FragPipe / TMT 分析</a>
+<figure><img src="../icmol/structures/PTX3.png" alt="PTX3 的 AlphaFold 預測結構，飄帶圖依 pLDDT 著色"><figcaption>PTX3 的 AlphaFold DB 預測結構，顏色代表信心（pLDDT）。</figcaption></figure>
 </section>
-<div class="cards"><article><h2>AlphaFold 蛋白質 3D 結構</h2><p>以飄帶圖呈現 PTX3、FGF19、IL-17A，也可輸入 UniProt 代號載入其他蛋白。可查看 pLDDT 與 PAE，並標示質譜偵測到的胜肽。</p></article>
-<article><h2>FragPipe 與 TMT-Integrator</h2><p>匯入 FragPipe 結果，檢查批次效應、比較兩組蛋白，再連到 3D 結構。檔案只在瀏覽器內計算，不會上傳。彙整功能為教學版，論文請引用 FragPipe 官方報表。</p></article>
-<article><h2>六種研究案例</h2><p>類風濕性關節炎、腎細胞癌質譜、透析血漿 miRNA、透析尿液 miRNA、多模態腦年齡、七模態整合。展示原 Python 引擎的合成資料輸出，不在網頁重新訓練模型。</p></article>
-<article><h2>判讀範圍</h2><p>3D 圖引用公開的 AlphaFold DB 預測結構，不代表患者實測，也不加入研究案例的預測模型。MS3D 仍為合成質譜示範。</p></article></div>
-<footer>免登入。請勿匯入病歷或可識別的個人資料。僅供研究與教學，不作臨床決策。</footer>
+<div class="cards"><article><h2>多模態分析流程</h2><p>依「匯入資料、配對與 QC、實驗設定、結果比較」四步操作。可切換內建範例和驗收資料，每個選項都對應原 Python 引擎的固定輸出，六種研究案例：類風濕性關節炎、腎細胞癌質譜、透析血漿 miRNA、透析尿液 miRNA、多模態腦年齡、七模態整合。</p></article>
+<article><h2>AlphaFold 3D 結構（已對齊）</h2><p>旋轉 PTX3、FGF19、IL-17A 或任一 UniProt 蛋白的預測結構，查看 pLDDT 與 PAE，並把質譜偵測到的胜肽標示在與 AlphaFold database 對齊的 3D 結構上。</p></article>
+<article><h2>FragPipe 與 TMT-Integrator</h2><p>匯入 FragPipe 結果，檢查批次效應、比較兩組蛋白，再把偵測到的胜肽標示在 3D 結構上。檔案只在瀏覽器內計算，不會上傳；彙整功能為教學版，論文請引用 FragPipe 官方報表。</p></article>
+<article><h2>MS3D 體液質譜與判讀範圍</h2><p>查看模擬質譜峰與胜肽定位；DEMO 座標為人工建立，不是 AlphaFold 預測。3D 圖引用公開的 AlphaFold DB 預測結構，不代表患者實測，也不加入研究案例的預測模型。</p></article></div>
+<footer>研究與教學示範，非臨床驗證或個別建議。分析案例沿用原 Python 引擎以合成資料產生的輸出。免登入，請勿匯入病歷或可識別的個人資料。</footer>
 </main></body></html>
